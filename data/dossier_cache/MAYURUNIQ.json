@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Mayur Uniquoters Limited engages in the manufacture and sale of coated textile fabrics in India, the United States, South Africa, and internationally. Its products include artificial leather, PU/PVC synthetic leather, and other products. The company's products are used in footwear, furnishings, automotive OEM, automotive replacement, and automotive exports markets. Mayur Uniquoters Limited was incorporated in 1992 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2997.8,
-  "pe_ratio": 13.36,
+  "market_cap_cr": 2951.3,
+  "pe_ratio": 13.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 281.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:41:15.512062",
-  "provider_reported_pb_ratio": 2.45,
-  "statements_retrieved_at": "2026-12-01T05:41:15.512062",
+  "retrieval_time": "2026-12-01T07:50:19.656500",
+  "provider_reported_pb_ratio": 2.41,
+  "statements_retrieved_at": "2026-12-01T07:50:19.656500",
   "retained_fields": []
 }

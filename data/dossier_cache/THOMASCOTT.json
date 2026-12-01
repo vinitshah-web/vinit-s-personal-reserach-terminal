@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Thomas Scott (India) Limited manufactures and trades in textile and textile related products in India. The company offers formal and casual wear, as well as semiformal wear, such as casual business shirts, jackets, ethnic wear, trousers, and other related products. It sells its products under the Hammersmith, Bang & Scott, Italian Gold, and Thomas Scott brand names. The company was incorporated in 2010 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 499.08,
-  "pe_ratio": 21.57,
+  "market_cap_cr": 499.3,
+  "pe_ratio": 21.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 104.08,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:04:48.739751",
+  "retrieval_time": "2026-12-01T08:11:45.884306",
   "provider_reported_pb_ratio": 3.23,
-  "statements_retrieved_at": "2026-12-01T06:04:48.739751",
+  "statements_retrieved_at": "2026-12-01T08:11:45.884306",
   "retained_fields": []
 }

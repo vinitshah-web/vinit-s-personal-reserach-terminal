@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Ajmera Realty & Infra India Limited, together with its subsidiaries, engages in the real estate development business. The company constructs and develops residential and commercial projects, including apartments, schools, retail and malls, and commercial spaces, as well as land development projects. It serves individuals, families, corporations, institutions, and government bodies. The company was founded in 1968 and is based in Mumbai, India. Ajmera Realty & Infra India Limited operates as a subsidiary of Ariil Trust.",
   "business_summary_reason": null,
-  "market_cap_cr": 3121.57,
-  "pe_ratio": 21.32,
+  "market_cap_cr": 3112.91,
+  "pe_ratio": 20.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 74.63,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:08:05.729867",
-  "provider_reported_pb_ratio": 2.13,
-  "statements_retrieved_at": "2026-12-01T05:08:05.729867",
+  "retrieval_time": "2026-12-01T07:22:05.937510",
+  "provider_reported_pb_ratio": 2.12,
+  "statements_retrieved_at": "2026-12-01T07:22:05.937510",
   "retained_fields": []
 }

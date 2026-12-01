@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "ICICI Prudential Asset Management Company Limited, an asset management company, provides a range of investment solutions. The company manages mutual and alternative funds; and offers portfolio management and advisory services to offshore clients. It provides savings and investment products across various financial asset classes structured to a range of its clients' objectives and risk appetites. The company serves individual investors and institutional investors comprising banks, insurance companies, corporates, and government entities. ICICI Prudential Asset Management Company Limited was incorporated in 1993 and is based in Mumbai, India. ICICI Prudential Asset Management Company Limited operates as a subsidiary of ICICI Bank Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 145890.29,
-  "pe_ratio": 41.28,
+  "market_cap_cr": 146616.85,
+  "pe_ratio": 40.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 108.07,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:31:12.430586",
-  "provider_reported_pb_ratio": 27.31,
-  "statements_retrieved_at": "2026-12-01T05:31:12.430586",
+  "retrieval_time": "2026-12-01T07:41:39.913435",
+  "provider_reported_pb_ratio": 27.45,
+  "statements_retrieved_at": "2026-12-01T07:41:39.913435",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Supreme Petrochem Limited engages in the manufacture and sale of polystyrene, expandable polystyrene, masterbatches and compounds of styrenics and other polymers, and extruded polystyrene insulation board in India and internationally. Supreme Petrochem Limited was incorporated in 1989 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 12964.51,
-  "pe_ratio": 24.06,
+  "market_cap_cr": 13104.6,
+  "pe_ratio": 24.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 136.0,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:00:57.378444",
-  "provider_reported_pb_ratio": 5.07,
-  "statements_retrieved_at": "2026-12-01T06:00:57.378444",
+  "retrieval_time": "2026-12-01T08:07:59.861974",
+  "provider_reported_pb_ratio": 5.12,
+  "statements_retrieved_at": "2026-12-01T08:07:59.861974",
   "retained_fields": []
 }

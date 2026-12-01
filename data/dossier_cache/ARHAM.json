@@ -6,7 +6,7 @@
   "business_summary": "Arham Technologies Limited manufactures and sells LED smart televisions in India. It also offers ceiling, BLDC, pedestal, table, and exhaust fans; and washing machine, mixer grinder, and air cooler under the STARSHINE brand. The company was incorporated in 2013 and is based in Raipur, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 32.05,
+  "pe_ratio": 31.67,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.58,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:10:17.950073",
-  "provider_reported_pb_ratio": 3.86,
-  "statements_retrieved_at": "2026-12-01T05:10:17.950073",
+  "retrieval_time": "2026-12-01T07:23:56.373500",
+  "provider_reported_pb_ratio": 3.82,
+  "statements_retrieved_at": "2026-12-01T07:23:56.373500",
   "retained_fields": []
 }

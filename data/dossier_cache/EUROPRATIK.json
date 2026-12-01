@@ -5,8 +5,8 @@
   "industry": "Building Materials",
   "business_summary": "Euro Pratik Sales Limited sells and markets decorative wall panels and laminates. It offers wall panels, translucent panels and highlighters, adhesives, interior films, and designer laminates. The company was founded in 2003 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1946.81,
-  "pe_ratio": 22.23,
+  "market_cap_cr": 1935.36,
+  "pe_ratio": 21.92,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 34.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:23:34.920094",
-  "provider_reported_pb_ratio": 5.51,
-  "statements_retrieved_at": "2026-12-01T05:23:34.920094",
+  "retrieval_time": "2026-12-01T07:35:13.871729",
+  "provider_reported_pb_ratio": 5.48,
+  "statements_retrieved_at": "2026-12-01T07:35:13.871729",
   "retained_fields": []
 }

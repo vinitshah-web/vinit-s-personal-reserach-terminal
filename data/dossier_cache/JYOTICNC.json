@@ -5,14 +5,14 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Jyoti CNC Automation Limited engages in the manufacture and sale of metal cutting computer numerical control machines in India, rest of Asia, Europe, the Middle East, North America, South America, and Africa. The company's product portfolio includes CNC turning centers, CNC turn mill centers, CNC vertical machining centers, CNC horizontal machining centers, CNC 5 axis machining centers, and CNC multi-tasking machines. It serves the aerospace, agriculture, automobile, diamond and jewellery, die and mould, electronics manufacturing services, general engineering, tele-communication, infrastructure, medical, oil and gas, power, pumps and valves, and railway industries. The company was incorporated in 1989 and is based in Rajkot, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 25455.47,
-  "pe_ratio": 84.41,
+  "market_cap_cr": 25407.71,
+  "pe_ratio": 82.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 93.97,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 22.7423,
-  "fifty_two_week_high": 1134.6,
+  "fifty_two_week_high": 1145.0,
   "fifty_two_week_low": 580.1,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:35:19.635098",
-  "provider_reported_pb_ratio": 11.91,
-  "statements_retrieved_at": "2026-12-01T05:35:19.635098",
+  "retrieval_time": "2026-12-01T07:45:13.774549",
+  "provider_reported_pb_ratio": 11.89,
+  "statements_retrieved_at": "2026-12-01T07:45:13.774549",
   "retained_fields": []
 }

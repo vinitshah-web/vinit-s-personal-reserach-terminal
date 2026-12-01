@@ -5,8 +5,8 @@
   "industry": "Utilities - Renewable",
   "business_summary": "NTPC Green Energy Limited engages in the renewable energy generation business in India. The company has a portfolio of 26,544 MWs solar and wind power projects. It also offers consultancy services, project management, and supervision services. The company was incorporated in 2022 and is based in New Delhi, India. NTPC Green Energy Limited is a subsidiary of NTPC Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 69256.01,
-  "pe_ratio": 106.74,
+  "market_cap_cr": 69222.3,
+  "pe_ratio": 106.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.59,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:47:00.055153",
+  "retrieval_time": "2026-12-01T07:55:19.225485",
   "provider_reported_pb_ratio": 3.64,
-  "statements_retrieved_at": "2026-12-01T05:47:00.055153",
+  "statements_retrieved_at": "2026-12-01T07:55:19.225485",
   "retained_fields": []
 }

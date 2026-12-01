@@ -5,8 +5,8 @@
   "industry": "Footwear & Accessories",
   "business_summary": "Super Tannery Limited, together with its subsidiaries, manufactures, sells, and exports leather products in India. The company offers leather for automotive and furniture upholstery, safety, bags, belts, and sporting goods, as well as accessories. It also provides equestrian products under the Equestria brand. The company was founded in 1953 and is based in Kanpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 80.87,
-  "pe_ratio": 8.61,
+  "market_cap_cr": 80.76,
+  "pe_ratio": 8.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.51,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:02:32.648176",
+  "retrieval_time": "2026-12-01T08:09:34.171658",
   "provider_reported_pb_ratio": 0.71,
-  "statements_retrieved_at": "2026-12-01T06:02:32.648176",
+  "statements_retrieved_at": "2026-12-01T08:09:34.171658",
   "retained_fields": []
 }

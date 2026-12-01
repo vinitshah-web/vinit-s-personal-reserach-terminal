@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Techno Electric & Engineering Company Limited provides engineering, procurement, and construction (EPC) services to the power generation, transmission, and distribution sectors in India and internationally. The company operates gas insulated, hybrid, and EHV substations; and offers STATCOM installation services, as well as engages in flue gas desulphurization projects business. It also provides metering infrastructure and IT enabled services. In addition, the company is involved in generation of wind power; agro business; and operating data centers. Techno Electric & Engineering Company Limited was incorporated in 1963 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 10490.22,
-  "pe_ratio": 21.71,
+  "market_cap_cr": 10512.9,
+  "pe_ratio": 21.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 372.68,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:04:16.404337",
-  "provider_reported_pb_ratio": 2.42,
-  "statements_retrieved_at": "2026-12-01T06:04:16.404337",
+  "retrieval_time": "2026-12-01T08:11:15.021444",
+  "provider_reported_pb_ratio": 2.43,
+  "statements_retrieved_at": "2026-12-01T08:11:15.021444",
   "retained_fields": []
 }

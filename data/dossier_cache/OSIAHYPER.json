@@ -6,7 +6,7 @@
   "business_summary": "Osia Hyper Retail Limited operates a supermarket chain under the Osia Hypermart name in India. The company's store products include menswear, women's wear, kid's wear, footwear, cosmetics, perfumes and handbags, bags and luggages, household accessories, lingerie, gifts, FMCG products, crockery, handicrafts, utensils, and handlooms, as well as grocery products, fruits, and vegetables. The company was formerly known as Mapple Exim Limited and changed its name to Osia Hyper Retail Limited in September 2017. Osia Hyper Retail Limited was incorporated in 2013 and is headquartered in Ahmedabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": 25.84,
-  "pe_ratio": 1.13,
+  "pe_ratio": 1.16,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 24.54,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:48:17.993698",
+  "retrieval_time": "2026-12-01T07:56:26.829981",
   "provider_reported_pb_ratio": 0.06,
-  "statements_retrieved_at": "2026-12-01T05:48:17.993698",
+  "statements_retrieved_at": "2026-12-01T07:56:26.829981",
   "retained_fields": []
 }

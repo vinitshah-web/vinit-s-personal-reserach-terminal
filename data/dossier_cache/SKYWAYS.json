@@ -5,8 +5,8 @@
   "industry": "Integrated Freight & Logistics",
   "business_summary": "Skyways Air Services Limited operates as a logistics and freight forwarding service provider. The company offers freight forwarding, trucking, warehousing, customs brokerage, technology driven express cargo, and parcel delivery, as well as value-added services domestic and international markets. It also provides live animal transport and dangerous goods logistics services. The company was incorporated in 1984 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1739.91,
-  "pe_ratio": 22.29,
+  "market_cap_cr": 1714.91,
+  "pe_ratio": 21.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 57.96,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:59:58.351878",
-  "provider_reported_pb_ratio": 2.07,
-  "statements_retrieved_at": "2026-12-01T05:59:58.351878",
+  "retrieval_time": "2026-12-01T08:07:02.029471",
+  "provider_reported_pb_ratio": 2.04,
+  "statements_retrieved_at": "2026-12-01T08:07:02.029471",
   "retained_fields": []
 }

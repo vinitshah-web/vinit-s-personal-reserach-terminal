@@ -5,11 +5,11 @@
   "industry": "Entertainment",
   "business_summary": "Balaji Telefilms Limited, together with its subsidiaries, engages in the television content business in India and internationally. The company operates through the Commissioned Programmes, Films, and Digital segments. Its Commissioned Programmes segment provides television serials to channels and digital content to OTT platforms. The Films segment is involved in the production and / or distribution of motion pictures and films. Its Digital segment offers subscription-based sale of digital content. In addition, the company provides Kutingg, a vertical short-format OTT; AstroGuide, an astrology application; Balaji Studio, an agile production platform; and Hoonur, a talent management vertical. Balaji Telefilms Limited was incorporated in 1994 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1267.91,
+  "market_cap_cr": 1263.52,
   "pe_ratio": 81.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
-  "book_value": 55.74,
+  "book_value": 51.22,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 12.1902,
   "fifty_two_week_high": 131.0,
@@ -93,8 +93,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:12:41.410681",
-  "provider_reported_pb_ratio": 1.87,
-  "statements_retrieved_at": "2026-12-01T05:12:41.410681",
-  "retained_fields": []
+  "retrieval_time": "2026-12-01T07:25:59.095469",
+  "provider_reported_pb_ratio": 2.02,
+  "statements_retrieved_at": "2026-12-01T07:25:59.095469",
+  "retained_fields": [
+    "pe_ratio"
+  ],
+  "previous_retrieval_time": "2026-12-01T05:12:41.410681"
 }

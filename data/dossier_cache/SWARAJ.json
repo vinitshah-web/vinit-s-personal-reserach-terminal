@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Swaraj Suiting Limited manufacturing ecosystem spans cotton processing, spinning, weaving, yarn dyeing, denim, synthetic, and cotton fabrics. It also engages in the trade of yarn, dyes, grey, and finished fabric, as well as weaving on a job work basis. The company was incorporated in 2003 and is based in Bhilwara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1115.52,
-  "pe_ratio": 16.89,
+  "market_cap_cr": 1136.89,
+  "pe_ratio": 17.21,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 140.82,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:02:56.973519",
-  "provider_reported_pb_ratio": 2.95,
-  "statements_retrieved_at": "2026-12-01T06:02:56.973519",
+  "retrieval_time": "2026-12-01T08:09:57.276361",
+  "provider_reported_pb_ratio": 3.0,
+  "statements_retrieved_at": "2026-12-01T08:09:57.276361",
   "retained_fields": []
 }

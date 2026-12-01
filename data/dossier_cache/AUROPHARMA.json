@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Aurobindo Pharma Limited, a pharmaceutical company, develops, manufactures, and commercializes generic pharmaceuticals in India, the United States, Europe, and internationally. The company manufactures a range of finished formulation products in various forms, such as oral solids, liquids, injectables for generic pharmaceuticals, branded specialty pharmaceuticals, and active pharmaceutical ingredients for CNS, anti-retroviral, cardiovascular, antibiotics, gastroenterology, anti-diabetics, and anti-allergic therapeutic areas. It also provides ointments, creams, gels, powders, transdermal, and lotions; antiretroviral drugs for PLHIV & CLHIV; and injectable products, including Penems, Penicillin, Cephalosporin, ophthalmic, inhalation, oncology, and hormone products. The company was incorporated in 1986 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 105461.02,
-  "pe_ratio": 26.54,
+  "market_cap_cr": 106093.94,
+  "pe_ratio": 26.7,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 684.73,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:11:38.284012",
-  "provider_reported_pb_ratio": 2.68,
-  "statements_retrieved_at": "2026-12-01T05:11:38.284012",
+  "retrieval_time": "2026-12-01T07:25:04.609914",
+  "provider_reported_pb_ratio": 2.69,
+  "statements_retrieved_at": "2026-12-01T07:25:04.609914",
   "retained_fields": []
 }

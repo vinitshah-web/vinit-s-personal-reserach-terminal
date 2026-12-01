@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "UTI Asset Management Company (P) Ltd. is a privately owned investment manager. It manages mutual funds for its clients. The firm invests in money market, fixed income, and public equity markets of India. It employs in-house research while making its investments. UTI Asset Management Company (P) Ltd. was incorporated on November 14, 2002 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 10897.75,
-  "pe_ratio": 22.71,
+  "market_cap_cr": 10917.67,
+  "pe_ratio": 22.75,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 343.25,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:07:08.974221",
+  "retrieval_time": "2026-12-01T08:14:02.056973",
   "provider_reported_pb_ratio": 2.47,
-  "statements_retrieved_at": "2026-12-01T06:07:08.974221",
+  "statements_retrieved_at": "2026-12-01T08:14:02.056973",
   "retained_fields": []
 }

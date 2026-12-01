@@ -5,8 +5,8 @@
   "industry": "Integrated Freight & Logistics",
   "business_summary": "Shadowfax Technologies Limited operates as a technology-led third-party logistics company in India. The company offers express forward parcel delivery; reverse pickup logistics and hand-in-hand exchange; prime delivery; quick commerce; food and on-demand delivery, mobility, and other logistics services. It serves enterprise clients including horizontal and non-horizontal e-commerce, quick commerce, food marketplace, on-demand mobility companies, and D2C companies. Shadowfax Technologies Limited was incorporated in 2015 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18390.36,
-  "pe_ratio": 72.97,
+  "market_cap_cr": 18413.92,
+  "pe_ratio": 73.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 32.22,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:57:42.078365",
-  "provider_reported_pb_ratio": 9.69,
-  "statements_retrieved_at": "2026-12-01T05:57:42.078365",
+  "retrieval_time": "2026-12-01T08:04:44.917458",
+  "provider_reported_pb_ratio": 9.71,
+  "statements_retrieved_at": "2026-12-01T08:04:44.917458",
   "retained_fields": []
 }

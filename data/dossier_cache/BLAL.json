@@ -5,7 +5,7 @@
   "industry": "Shell Companies",
   "business_summary": "BEML Land Assets Limited engages in real estate business in India. It leases out properties in Bangalore and Mysore. The company was incorporated in 2021 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 689.63,
+  "market_cap_cr": 688.76,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T05:14:38.204251",
-  "provider_reported_pb_ratio": 678.69,
-  "statements_retrieved_at": "2026-12-01T05:14:38.204251",
+  "retrieval_time": "2026-12-01T07:27:37.490116",
+  "provider_reported_pb_ratio": 677.83,
+  "statements_retrieved_at": "2026-12-01T07:27:37.490116",
   "retained_fields": []
 }

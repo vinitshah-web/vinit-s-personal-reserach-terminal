@@ -5,8 +5,8 @@
   "industry": "Lodging",
   "business_summary": "Leela Palaces Hotels & Resorts Limited operates in the hospitality industry in India. The company owns, operates, and manages hotels and resorts under The Leela brand name. It also offers gift cards. The company was formerly known as Schloss Bangalore Limited and changed its name to Leela Palaces Hotels & Resorts Limited in September 2025. The company was founded in 1986 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 23672.6,
-  "pe_ratio": 39.18,
+  "market_cap_cr": 23550.71,
+  "pe_ratio": 38.98,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 196.17,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T06:04:42.999884",
-  "provider_reported_pb_ratio": 3.61,
-  "statements_retrieved_at": "2026-12-01T06:04:42.999884",
+  "retrieval_time": "2026-12-01T08:11:40.470627",
+  "provider_reported_pb_ratio": 3.59,
+  "statements_retrieved_at": "2026-12-01T08:11:40.470627",
   "retained_fields": []
 }
