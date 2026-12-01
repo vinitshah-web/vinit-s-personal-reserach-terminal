@@ -5,7 +5,7 @@
   "industry": "Credit Services",
   "business_summary": "Capital Trust Limited, a non-banking finance company, provides structured business loans to shopkeepers and traders in India. It also offers secured and unsecured capital business loans; and gold loans. The company was incorporated in 1985 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 66.5,
+  "market_cap_cr": 72.76,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:25:54.116308",
-  "provider_reported_pb_ratio": 1.08,
-  "statements_retrieved_at": "2026-11-28T00:25:54.116308",
+  "retrieval_time": "2026-12-01T05:16:08.203101",
+  "provider_reported_pb_ratio": 1.18,
+  "statements_retrieved_at": "2026-12-01T05:16:08.203101",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Medical Instruments & Supplies",
   "business_summary": "Laxmi Dental Limited manufactures and sells dental products in India, the United States, the United Kingdom, and internationally. The company provides custom-made crowns, bridges, clear aligners, thermoforming sheets, aligner related products, and pediatric dental products. It serves dental clinics, dental companies, and dentist. The company was incorporated in 2004 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1061.57,
-  "pe_ratio": 32.81,
+  "market_cap_cr": 1031.25,
+  "pe_ratio": 31.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 48.05,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:47:50.689799",
-  "provider_reported_pb_ratio": 4.01,
-  "statements_retrieved_at": "2026-11-28T00:47:50.689799",
+  "retrieval_time": "2026-12-01T05:38:16.290005",
+  "provider_reported_pb_ratio": 3.9,
+  "statements_retrieved_at": "2026-12-01T05:38:16.290005",
   "retained_fields": []
 }

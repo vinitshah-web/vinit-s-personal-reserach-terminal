@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Apoorva Leasing Finance and Investment Company Limited engages in the trading in shares in India. The company invests in equity, debentures, bond, mutual funds, etc. It also offers financial and derivative services; and engages in investment activities. Apoorva Leasing Finance and Investment Company Limited was incorporated in 1983 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 48.4,
-  "pe_ratio": 161.53,
+  "market_cap_cr": 48.02,
+  "pe_ratio": 184.92,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 50.05,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:19:48.149479",
+  "retrieval_time": "2026-12-01T05:09:59.506184",
   "provider_reported_pb_ratio": 0.48,
-  "statements_retrieved_at": "2026-11-28T00:19:48.149479",
+  "statements_retrieved_at": "2026-12-01T05:09:59.506184",
   "retained_fields": []
 }

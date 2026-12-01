@@ -5,14 +5,14 @@
   "industry": "Financial Conglomerates",
   "business_summary": "Anand Rathi Share and Stock Brokers Limited provides stock brokerage services in India and internationally. The company offers equities, derivatives, alternative investment funds, IPOs, mutual funds, portfolio management services, investment basket, margin trading facility, NRI investing, commodities, currencies, fixed income, and insurance products. It also provides TradeMobi, an online app for trading and account related services; TradeXpress, a web-based platform to execute trades and access real-time market data; AR Invest; and Algozy for algorithmic trading strategies. The company was formerly known as Navratan Capital and Securities Limited and changed its name to Anand Rathi Share and Stock Brokers Limited in January 2008. Anand Rathi Share and Stock Brokers Limited was incorporated in 1991 and is based in Mumbai, India. Anand Rathi Share and Stock Brokers Limited operates as a subsidiary of Anand Rathi Financial Services Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 3216.12,
-  "pe_ratio": 19.96,
+  "market_cap_cr": 3191.83,
+  "pe_ratio": 19.81,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 219.3,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 6.3111,
-  "fifty_two_week_high": 717.05,
+  "fifty_two_week_high": 714.3,
   "fifty_two_week_low": 416.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:20:23.205264",
-  "provider_reported_pb_ratio": 2.32,
-  "statements_retrieved_at": "2026-11-28T00:20:23.205264",
+  "retrieval_time": "2026-12-01T05:10:33.879179",
+  "provider_reported_pb_ratio": 2.31,
+  "statements_retrieved_at": "2026-12-01T05:10:33.879179",
   "retained_fields": []
 }

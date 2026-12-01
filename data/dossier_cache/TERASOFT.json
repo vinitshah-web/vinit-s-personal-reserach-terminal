@@ -5,14 +5,14 @@
   "industry": "Information Technology Services",
   "business_summary": "Tera Software Limited provides IT and integrated related products and services worldwide. It operates through Integrated Solutions, Technical Division, Projects Division, and Others segments. The company offers E-governance and development of enterprise information system for tax/GST, public distribution system, tax automation, registration of land record, road transport and vehicle registration authorities, total revenue management and spot billing system, fiber network infrastructure, modern record room preparation, AADHAR enrolment, creation of national population register, common service centres, and IT infrastructure, smart metering, and other services. It provides cutting-edge technologies, such as IoT and data analytics to smart cities solutions, which includes traffic, fleet, licensing plates, security, building control, water distribution, sanitation, transit, and street lightings. Tera Software Limited was incorporated in 1994 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 379.36,
-  "pe_ratio": 13.81,
+  "market_cap_cr": 375.42,
+  "pe_ratio": 13.66,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 127.15,
-  "dividend_yield_pct": 0.4015,
+  "dividend_yield_pct": 0.4062,
   "shares_outstanding_cr": 1.2512,
-  "fifty_two_week_high": 559.0,
+  "fifty_two_week_high": 524.95,
   "fifty_two_week_low": 193.82,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T01:13:41.773819",
-  "provider_reported_pb_ratio": 2.38,
-  "statements_retrieved_at": "2026-11-28T01:13:41.773819",
+  "retrieval_time": "2026-12-01T06:04:26.861041",
+  "provider_reported_pb_ratio": 2.36,
+  "statements_retrieved_at": "2026-12-01T06:04:26.861041",
   "retained_fields": []
 }

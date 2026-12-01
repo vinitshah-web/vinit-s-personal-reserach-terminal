@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "IVP Limited engages in the manufacture and distributes chemicals in India. The company offers polyurethane systems for footwear; adhesives for flexible packaging industry; and foundry chemicals, coatings, composites, refractory, powder, and insulation resin products. IVP Limited was incorporated in 1929 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 170.37,
-  "pe_ratio": 5.3,
+  "market_cap_cr": 167.8,
+  "pe_ratio": 5.22,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 169.13,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:43:18.291593",
-  "provider_reported_pb_ratio": 0.98,
-  "statements_retrieved_at": "2026-11-28T00:43:18.291593",
+  "retrieval_time": "2026-12-01T05:33:46.368181",
+  "provider_reported_pb_ratio": 0.96,
+  "statements_retrieved_at": "2026-12-01T05:33:46.368181",
   "retained_fields": []
 }

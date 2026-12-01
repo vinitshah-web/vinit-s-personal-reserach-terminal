@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Precot Limited manufactures and sells yarn and technical textile products in India and internationally. It offers hygienic products, such as cotton pads and balls, exfoliating pads, cotton wool rolls, cotton spunlace rolls, and absorbent cotton fiber. The company also provides cotton yarns and threads for weaving, knitting, crocheting, sewing, and textile production. Its products are used for cosmetic and personal hygiene use. Precot Limited was incorporated in 1962 and is based in Coimbatore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 843.0,
-  "pe_ratio": 16.5,
+  "market_cap_cr": 872.04,
+  "pe_ratio": 17.07,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 400.61,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T01:00:22.403683",
-  "provider_reported_pb_ratio": 1.75,
-  "statements_retrieved_at": "2026-11-28T01:00:22.403683",
+  "retrieval_time": "2026-12-01T05:50:52.880279",
+  "provider_reported_pb_ratio": 1.81,
+  "statements_retrieved_at": "2026-12-01T05:50:52.880279",
   "retained_fields": []
 }

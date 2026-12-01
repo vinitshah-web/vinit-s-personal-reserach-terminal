@@ -5,7 +5,7 @@
   "industry": "Engineering & Construction",
   "business_summary": "JITF Infralogistics Limited, through its subsidiaries, develops urban infrastructure and water infrastructure in India. The company operates through the Water Infrastructure, Urban Infrastructure, and Trading Activity segments. It also engages in trade of steel; management of municipal solid waste and generation of energy from municipal solid waste; and power generation and supply, as well as waste to power activities. JITF Infralogistics Limited was incorporated in 2008 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 578.2,
+  "market_cap_cr": 595.43,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.5704,
   "fifty_two_week_high": 433.15,
-  "fifty_two_week_low": 222.35,
+  "fifty_two_week_low": 208.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:44:10.694020",
-  "provider_reported_pb_ratio": -1.2,
-  "statements_retrieved_at": "2026-11-28T00:44:10.694020",
+  "retrieval_time": "2026-12-01T05:34:38.157537",
+  "provider_reported_pb_ratio": -1.23,
+  "statements_retrieved_at": "2026-12-01T05:34:38.157537",
   "retained_fields": []
 }

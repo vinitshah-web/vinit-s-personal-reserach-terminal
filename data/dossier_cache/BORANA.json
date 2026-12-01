@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Borana Weaves Limited engages in the manufacture and sale of textiles in India. The company offers synthetic grey fabrics; yarn; microfilament woven fabrics; and greige polyester woven fabrics for apparel and garments, home textiles, and tent fabrics applications. Borana Weaves Limited was incorporated in 2020 and is based in Surat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 655.63,
-  "pe_ratio": 9.57,
+  "market_cap_cr": 660.48,
+  "pe_ratio": 9.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 105.67,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T00:24:56.866151",
-  "provider_reported_pb_ratio": 2.33,
-  "statements_retrieved_at": "2026-11-28T00:24:56.866151",
+  "retrieval_time": "2026-12-01T05:15:12.311030",
+  "provider_reported_pb_ratio": 2.35,
+  "statements_retrieved_at": "2026-12-01T05:15:12.311030",
   "retained_fields": []
 }

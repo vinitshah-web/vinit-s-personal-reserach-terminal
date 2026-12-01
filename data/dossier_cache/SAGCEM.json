@@ -5,7 +5,7 @@
   "industry": "Building Materials",
   "business_summary": "Sagar Cements Limited manufactures and sells cement in India. It offers ordinary Portland, Portland Pozzolana, sulphate resistant Portland, composite cement, and Portland slag cement, as well as ground granulated blast furnace slag. The company was incorporated in 1981 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1831.61,
+  "market_cap_cr": 1859.05,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-11-28T01:04:38.229590",
-  "provider_reported_pb_ratio": 0.96,
-  "statements_retrieved_at": "2026-11-28T01:04:38.229590",
+  "retrieval_time": "2026-12-01T05:55:15.575869",
+  "provider_reported_pb_ratio": 0.97,
+  "statements_retrieved_at": "2026-12-01T05:55:15.575869",
   "retained_fields": []
 }
