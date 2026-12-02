@@ -5,8 +5,8 @@
   "industry": "Health Information Services",
   "business_summary": "Fabtech Technologies Limited operates as a biopharma engineering company that provides aseptic manufacturing facilities internationally. The company offers designing, engineering, procurement, installation, and testing of pharmaceutical equipment. It serves pharmaceuticals, biotech, and healthcare companies. The company was founded in 2001 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 613.95,
-  "pe_ratio": 16.21,
+  "market_cap_cr": 605.91,
+  "pe_ratio": 15.7,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 109.44,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:35:26.372427",
-  "provider_reported_pb_ratio": 1.26,
-  "statements_retrieved_at": "2026-12-01T07:35:26.372427",
+  "retrieval_time": "2026-12-02T13:00:41.330686",
+  "provider_reported_pb_ratio": 1.25,
+  "statements_retrieved_at": "2026-12-02T13:00:41.330686",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Medical Instruments & Supplies",
   "business_summary": "Dr. Agarwal's Health Care Limited engages in running, owning, and managing eye care hospitals, opticals, pharmacies, etc. and related services in India and internationally. It offers femto cataracts, lenticular procedure, retinal surgeries, anterior segment reconstruction, and corneal transplants, as well as refractive and other surgeries. The company also develops, designs, manufactures, imports, and exports healthcare devices, which include ophthalmic diagnostic devices, such as auto perimeter, optical biometers, and ophthalmoscopes. In addition, the company offers consultations, diagnoses, and non-surgical treatments; and sells opticals, contact lenses and accessories, and eye care related pharmaceutical products. Dr. Agarwal's Health Care Limited was incorporated in 2010 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18769.37,
-  "pe_ratio": 102.89,
+  "market_cap_cr": 18275.92,
+  "pe_ratio": 100.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 67.44,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 33.2289,
-  "fifty_two_week_high": 616.6,
+  "fifty_two_week_high": 618.3,
   "fifty_two_week_low": 401.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:21:40.992266",
-  "provider_reported_pb_ratio": 8.38,
-  "statements_retrieved_at": "2026-12-01T07:21:40.992266",
+  "retrieval_time": "2026-12-02T12:43:30.848926",
+  "provider_reported_pb_ratio": 8.16,
+  "statements_retrieved_at": "2026-12-02T12:43:30.848926",
   "retained_fields": []
 }

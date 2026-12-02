@@ -6,13 +6,13 @@
   "business_summary": "Veegaland Developers Limited engages in the planning, development, and sale of multi storied residential apartment projects in India. It operates under the Veegaland Homes brand name. The company was incorporated in 2007 and is based in Ernakulam, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 14.37,
+  "pe_ratio": 15.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 135.09,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": null,
-  "fifty_two_week_high": 154.0,
+  "fifty_two_week_high": 180.0,
   "fifty_two_week_low": 124.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:14:39.974566",
-  "provider_reported_pb_ratio": 1.12,
-  "statements_retrieved_at": "2026-12-01T08:14:39.974566",
+  "retrieval_time": "2026-12-02T13:48:04.148897",
+  "provider_reported_pb_ratio": 1.23,
+  "statements_retrieved_at": "2026-12-02T13:48:04.148897",
   "retained_fields": []
 }

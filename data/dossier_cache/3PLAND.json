@@ -5,14 +5,14 @@
   "industry": "Real Estate Services",
   "business_summary": "3P Land Holdings Limited engages in the real estate leasing business in India. It operates through Leasing, Investment, and Services segments. The company is also involved in the lending of investments for group companies. The company was formerly known as Pudumjee Industries Limited and changed its name to 3P Land Holdings Limited in April 2018. 3P Land Holdings Limited was incorporated in 1965 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 55.35,
-  "pe_ratio": 23.65,
+  "market_cap_cr": 54.47,
+  "pe_ratio": 23.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 80.68,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.8,
-  "fifty_two_week_high": 42.0,
+  "fifty_two_week_high": 41.0,
   "fifty_two_week_low": 28.51,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:20:05.508556",
+  "retrieval_time": "2026-12-02T12:41:32.382243",
   "provider_reported_pb_ratio": 0.38,
-  "statements_retrieved_at": "2026-12-01T07:20:05.508556",
+  "statements_retrieved_at": "2026-12-02T12:41:32.382243",
   "retained_fields": []
 }

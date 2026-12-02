@@ -5,14 +5,14 @@
   "industry": "Auto Manufacturers",
   "business_summary": "Hyundai Motor India Limited engages in the manufacture and sale of passenger vehicles and parts in India and internationally. The company offers passenger vehicle models across sedans, hatchbacks, sports-utility vehicles (SUVs) and electric vehicles (EVs). The company provides motor vehicles, engine, and transmission and other parts, as well as provides related after-sales activities, and engineering services. It also exports its products to Latin America, Africa, the Middle East, and Europe. The company was incorporated in 1996 and is based in Gurugram, India. Hyundai Motor India Limited is a subsidiary of Hyundai Motor Company.",
   "business_summary_reason": null,
-  "market_cap_cr": 160070.61,
-  "pe_ratio": 34.99,
+  "market_cap_cr": 159095.55,
+  "pe_ratio": 34.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 250.73,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 81.2541,
-  "fifty_two_week_high": 2420.0,
+  "fifty_two_week_high": 2401.9,
   "fifty_two_week_low": 1658.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:41:33.840000",
-  "provider_reported_pb_ratio": 7.86,
-  "statements_retrieved_at": "2026-12-01T07:41:33.840000",
+  "retrieval_time": "2026-12-02T13:08:49.451949",
+  "provider_reported_pb_ratio": 7.81,
+  "statements_retrieved_at": "2026-12-02T13:08:49.451949",
   "retained_fields": []
 }

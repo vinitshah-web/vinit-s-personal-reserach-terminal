@@ -1,25 +1,25 @@
 {
-  "available_selected_count": 5691,
+  "available_selected_count": 5680,
   "coverage_by_exchange": {
     "BSE": {
-      "fundamentals_available": 2742,
-      "listed_in_snapshot": 2743,
+      "fundamentals_available": 2730,
+      "listed_in_snapshot": 2731,
       "unavailable": 1
     },
     "NSE": {
-      "fundamentals_available": 2949,
+      "fundamentals_available": 2950,
       "listed_in_snapshot": 3392,
-      "unavailable": 443
+      "unavailable": 442
     }
   },
   "cross_listed_count": 0,
   "failed_batches": [],
-  "refreshed_count": 3082,
-  "requested_count": 3541,
-  "retrieved_at": "2026-12-01T07:19:36.307417+00:00",
-  "selected_instrument_count": 6135,
+  "refreshed_count": 3079,
+  "requested_count": 3539,
+  "retrieved_at": "2026-12-02T12:40:59.674872+00:00",
+  "selected_instrument_count": 6123,
   "source": "Yahoo Finance quote feed",
   "source_class": "SECONDARY_AGGREGATOR",
   "status": "VERIFIED_SECONDARY_SOURCE",
-  "total_cached_count": 5748
+  "total_cached_count": 5749
 }

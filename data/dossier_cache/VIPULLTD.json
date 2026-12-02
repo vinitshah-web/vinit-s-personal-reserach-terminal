@@ -5,7 +5,7 @@
   "industry": "Real Estate - Diversified",
   "business_summary": "Vipul Limited engages in the development of real estate properties in India. The company's project portfolio includes a range of residential properties, such as integrated townships, villas, and lifestyle gated communities, as well as commercial and retail properties. The company was formerly known as Vipul Infrastructure Developers Ltd and changed its name to Vipul Limited in January 2006. Vipul Limited was incorporated in 1991 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 118.12,
+  "market_cap_cr": 112.06,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:15:30.455825",
-  "provider_reported_pb_ratio": 0.31,
-  "statements_retrieved_at": "2026-12-01T08:15:30.455825",
+  "retrieval_time": "2026-12-02T13:48:59.394049",
+  "provider_reported_pb_ratio": 0.3,
+  "statements_retrieved_at": "2026-12-02T13:48:59.394049",
   "retained_fields": []
 }

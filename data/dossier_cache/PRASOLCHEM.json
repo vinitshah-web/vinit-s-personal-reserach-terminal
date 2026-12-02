@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Prasol Chemicals Limited operates as an integrated manufacturer of acetone derivatives and phosphorous derivatives in India and internationally. Its products include acetone and phosphorous based specialty chemicals, and other specialty chemicals, as well as fertilizers and lubricants. The company's products are used in pharmaceuticals, agrochemicals, PICA viz., paints, inks construction, and adhesives, home and personal care, and performance chemicals. Prasol Chemicals Limited was incorporated in 1992 and is based in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4615.42,
-  "pe_ratio": 32.4,
+  "market_cap_cr": 4735.86,
+  "pe_ratio": 33.24,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 106.0,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:58:34.897575",
-  "provider_reported_pb_ratio": 7.36,
-  "statements_retrieved_at": "2026-12-01T07:58:34.897575",
+  "retrieval_time": "2026-12-02T13:29:46.548880",
+  "provider_reported_pb_ratio": 7.55,
+  "statements_retrieved_at": "2026-12-02T13:29:46.548880",
   "retained_fields": []
 }

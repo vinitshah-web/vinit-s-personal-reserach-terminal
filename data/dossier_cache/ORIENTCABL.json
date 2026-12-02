@@ -5,8 +5,8 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "Orient Cables (India) Limited engages in the manufacturing of networking cables and passive networking equipment in India and internationally. It manufactures networking cables, optical fiber cables, copper terminated assemblies, optical fiber terminated assemblies, coaxial cables, telecommunication cables, solar DC cables, power cables, and other products, including tethered drone system, EV charging cables and gun, power cord, power stripes/extension board, and keystone jack. Orient Cables (India) Limited was incorporated in 2005 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4230.5,
-  "pe_ratio": 76.97,
+  "market_cap_cr": 4108.17,
+  "pe_ratio": 74.74,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 59.27,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:56:13.847950",
-  "provider_reported_pb_ratio": 6.27,
-  "statements_retrieved_at": "2026-12-01T07:56:13.847950",
+  "retrieval_time": "2026-12-02T13:26:53.515138",
+  "provider_reported_pb_ratio": 6.09,
+  "statements_retrieved_at": "2026-12-02T13:26:53.515138",
   "retained_fields": []
 }

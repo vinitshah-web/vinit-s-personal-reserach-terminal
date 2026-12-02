@@ -5,8 +5,8 @@
   "industry": "Lodging",
   "business_summary": "Sayaji Hotels Limited engages in owning, operating, and managing hotels in India. It operates hotels under the Sayaji, Effotel, Enrise, Sayaji Resorts & Spa, and The Forest Chapter brands. The company was incorporated in 1982 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 530.44,
-  "pe_ratio": 458.79,
+  "market_cap_cr": 529.04,
+  "pe_ratio": 457.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 85.24,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:03:25.939641",
-  "provider_reported_pb_ratio": 3.55,
-  "statements_retrieved_at": "2026-12-01T08:03:25.939641",
+  "retrieval_time": "2026-12-02T13:35:46.444028",
+  "provider_reported_pb_ratio": 3.54,
+  "statements_retrieved_at": "2026-12-02T13:35:46.444028",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "Spectrum Electrical Industries Limited designs, manufactures, and sells electrical, automobile, and irrigation components in India. The company provides distribution boards, AC boxes, modular electric board panels, mini MCB bases and covers, tools, moulds, electric bulb holders, auto and irrigation equipment, lamp angle holders, EV chargers, control panel, metal junction boxes, electrical safety devices, and other electrical components. It also offers surface coating services; metallic stamping services; plastics molding services; molds, dies, and tooling products; and end to end solutions. Spectrum Electrical Industries Limited was incorporated in 2008 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6809.35,
-  "pe_ratio": 93.35,
+  "market_cap_cr": 6719.82,
+  "pe_ratio": 92.12,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 355.66,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:07:53.941082",
-  "provider_reported_pb_ratio": 11.2,
-  "statements_retrieved_at": "2026-12-01T08:07:53.941082",
+  "retrieval_time": "2026-12-02T13:40:41.061337",
+  "provider_reported_pb_ratio": 11.06,
+  "statements_retrieved_at": "2026-12-02T13:40:41.061337",
   "retained_fields": []
 }

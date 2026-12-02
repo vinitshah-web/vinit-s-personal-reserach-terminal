@@ -6,14 +6,14 @@
   "business_summary": "Lumino Industries Limited manufactures and sells conductors, power cables, electrical wires, and other products and components for power distribution and transmission industries in India and internationally. It offers aluminium conductors; LV XLPE/PVC insulated power, LV XLPE/PVC insulated control, LV aerial bunch, railway signalling, concentric, screened and instrumentation, solar, LV FR/FRLSH/FR-LSZH fire performance, underwriters laboratories, quad, medium voltage cross linked cables, as well as MV overhead covered conductors and electrical wires; and thermoset insulated, single-core service, and house wires. The company also develops power distribution and transmission infrastructure projects; constructs substations; and offers end-to-end solutions for transmission towers. In addition, it engages in the designing, engineering, procurement, testing, inspection, supply, installation, and commissioning of railway electrification projects and solar power plants. Further, the company offers water, sewage, and effluent treatment services; and raises and distributes water pipelines. The company was founded in 1989 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 2764.74,
-  "pe_ratio": 13.35,
+  "pe_ratio": 13.03,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 49.66,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 30.4554,
   "fifty_two_week_high": 122.0,
-  "fifty_two_week_low": 85.3,
+  "fifty_two_week_low": 83.65,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,11 +78,13 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:48:55.013947",
-  "provider_reported_pb_ratio": 1.83,
-  "statements_retrieved_at": "2026-12-01T07:48:55.013947",
-  "previous_retrieval_time": "2026-12-01T05:39:37.213298",
+  "retrieval_time": "2026-12-02T13:17:55.785829",
+  "provider_reported_pb_ratio": 1.78,
+  "statements_retrieved_at": "2026-12-02T13:17:55.785829",
+  "previous_retrieval_time": "2026-12-01T07:48:55.013947",
   "retained_fields": [
+    "market_cap_cr",
+    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

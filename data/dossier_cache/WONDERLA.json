@@ -5,14 +5,14 @@
   "industry": "Leisure",
   "business_summary": "Wonderla Holidays Limited engages in the amusement park and resort business in India. The company operates through Amusement Parks and Resort, and Others segments. It operates amusement parks, rides, restaurants, banquet halls, food courts, and lounge bars. The company also provides hotel accommodation and other related services, as well as merchandise, cooked food, packed food, and beverages. Wonderla Holidays Limited was founded in 2000 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3160.56,
-  "pe_ratio": 30.59,
+  "market_cap_cr": 3141.21,
+  "pe_ratio": 30.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 292.94,
-  "dividend_yield_pct": 0.4124,
+  "dividend_yield_pct": 0.4018,
   "shares_outstanding_cr": 6.3465,
-  "fifty_two_week_high": 574.45,
+  "fifty_two_week_high": 572.9,
   "fifty_two_week_low": 447.05,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:17:00.321544",
-  "provider_reported_pb_ratio": 1.7,
-  "statements_retrieved_at": "2026-12-01T08:17:00.321544",
+  "retrieval_time": "2026-12-02T13:50:41.191826",
+  "provider_reported_pb_ratio": 1.69,
+  "statements_retrieved_at": "2026-12-02T13:50:41.191826",
   "retained_fields": []
 }

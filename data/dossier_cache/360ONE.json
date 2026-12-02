@@ -5,14 +5,14 @@
   "industry": "Asset Management",
   "business_summary": "360 One Wam Limited, together with its subsidiaries, provides wealth and asset management services in India. It operates through the Wealth Management and Asset Management segments. The Wealth Management segment engages in the distribution of financial products, advisory, broking and research, discretionary and non-discretionary portfolio management services, corporate treasury solutions, estate planning, and managing financial products in advisory. This segment is also involved in lending and investment activities. The Asset Management segment engages in the management of pooled funds under various products and structures, such as mutual funds, alternative asset funds, portfolio management and related activities, including advisory and offshore spanning public and private equity, fixed income, and real assets. It serves ultra-high net worth individuals, family offices, and institutional clients. The company was formerly known as IIFL Wealth Management Limited and changed its name to 360 One Wam Limited in January 2023. 360 One Wam Limited was incorporated in 2008 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 53525.12,
-  "pe_ratio": 41.84,
+  "market_cap_cr": 52470.52,
+  "pe_ratio": 41.92,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 254.43,
-  "dividend_yield_pct": 1.08,
+  "dividend_yield_pct": 1.1038,
   "shares_outstanding_cr": 43.2212,
-  "fifty_two_week_high": 1249.0,
+  "fifty_two_week_high": 1250.0,
   "fifty_two_week_low": 906.05,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:20:01.285826",
-  "provider_reported_pb_ratio": 4.87,
-  "statements_retrieved_at": "2026-12-01T07:20:01.285826",
+  "retrieval_time": "2026-12-02T12:41:27.412575",
+  "provider_reported_pb_ratio": 4.77,
+  "statements_retrieved_at": "2026-12-02T12:41:27.412575",
   "retained_fields": []
 }

@@ -6,14 +6,14 @@
   "business_summary": null,
   "business_summary_reason": "The secondary provider returned no company overview.",
   "market_cap_cr": 632.46,
-  "pe_ratio": 50.85,
+  "pe_ratio": 50.04,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 38.48,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.2666,
   "fifty_two_week_high": 92.0,
-  "fifty_two_week_low": 24.6,
+  "fifty_two_week_low": 24.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -74,27 +74,12 @@
       "total_equity_cr": 5.43,
       "total_debt_cr": 6.09,
       "cash_cr": 0.15
-    },
-    {
-      "period": "FY22 (2022)",
-      "period_end": "2022-03-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:32:34.237944",
+  "retrieval_time": "2026-12-02T12:57:06.341082",
   "provider_reported_pb_ratio": 12.98,
-  "statements_retrieved_at": "2026-12-01T07:32:34.237944",
+  "statements_retrieved_at": "2026-12-02T12:57:06.341082",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Syncom Formulations (India) Limited manufactures, markets, and sells pharmaceutical formulation products in India and internationally. It operates through Manufacturing and Dealing in Pharmaceutical Drug and Formulations, Trading of Commodities, and Renting of Properties segments. The company offers antibiotics/antiinfectives, anthelmintics, antimalarial, cardiac, derma, gastro, dry syrups and suspensions, creams, gel, ORS, jelly, gynae, inhalers, opthal, ortho, and pediatrics formulations in dosage forms. It also provides life care, evolve, and the right nutrition products under the Cratus brand. In addition, the company offers pharmaceutical formulation products in various dosage forms, such as tablets, capsules, ointments, injections, creams, liquids orals, and effervescent. Further, it provides liquid vials and ampoule injections, dry vial injections and inhalers; manufacturing and trading of nutraceuticals, dietary supplements, health supplements, functional foods, herbal and ayurvedic preparations, vitamins, minerals, proteins, antioxidants, natural extracts, organic and wellness products, and all related healthcare and nutrition-based goods and real estate business. Syncom Formulations (India) Limited was incorporated in 1988 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2560.56,
-  "pe_ratio": 25.94,
+  "market_cap_cr": 2686.52,
+  "pe_ratio": 24.02,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.94,
-  "dividend_yield_pct": 0.4115,
+  "dividend_yield_pct": 0.3619,
   "shares_outstanding_cr": 94.0,
-  "fifty_two_week_high": 28.45,
+  "fifty_two_week_high": 29.7,
   "fifty_two_week_low": 10.21,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:10:11.242134",
-  "provider_reported_pb_ratio": 5.52,
-  "statements_retrieved_at": "2026-12-01T08:10:11.242134",
+  "retrieval_time": "2026-12-02T13:43:09.073561",
+  "provider_reported_pb_ratio": 5.79,
+  "statements_retrieved_at": "2026-12-02T13:43:09.073561",
   "retained_fields": []
 }

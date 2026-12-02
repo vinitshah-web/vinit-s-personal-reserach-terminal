@@ -5,7 +5,7 @@
   "industry": "Credit Services",
   "business_summary": "Spandana Sphoorty Financial Limited engages in the microfinance business in India. The company provides joint liability group based microfinance for women entrepreneurs; loans against the property; and individual loans. It serves low-income customers in semi-urban and rural areas. Spandana Sphoorty Financial Limited was founded in 1998 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1553.23,
+  "market_cap_cr": 1503.24,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 8.8209,
   "fifty_two_week_high": 319.4,
-  "fifty_two_week_low": 174.21,
+  "fifty_two_week_low": 166.87,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:07:45.906494",
-  "provider_reported_pb_ratio": 0.6,
-  "statements_retrieved_at": "2026-12-01T08:07:45.906494",
+  "retrieval_time": "2026-12-02T13:40:32.013092",
+  "provider_reported_pb_ratio": 0.58,
+  "statements_retrieved_at": "2026-12-02T13:40:32.013092",
   "retained_fields": []
 }

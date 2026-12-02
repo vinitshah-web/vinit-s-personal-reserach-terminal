@@ -5,14 +5,14 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Raymond Limited engages in the engineering businesses in India. It operates through Precision technology and auto component; Aerospace and defence; and Others segments. The company also engages non-scheduled airline operations. In addition, it manufactures and distributes steel files, cutting tools, hand tools, power tool accessories, and machines; and precision components, such as ring gears, flexplates, and water pump bearings, as well as machined components and sensor rings. The company serves automotive, industrial systems, aerospace, and defense industries; and non-automotive industries, including construction, marine, lawn equipment, and power generation. Raymond Limited was incorporated in 1925 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 8755.45,
-  "pe_ratio": 186.17,
+  "market_cap_cr": 8850.85,
+  "pe_ratio": 188.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 474.69,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 6.6708,
-  "fifty_two_week_high": 1339.0,
+  "fifty_two_week_high": 1349.7,
   "fifty_two_week_low": 320.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:00:30.094751",
-  "provider_reported_pb_ratio": 2.76,
-  "statements_retrieved_at": "2026-12-01T08:00:30.094751",
+  "retrieval_time": "2026-12-02T13:32:10.336448",
+  "provider_reported_pb_ratio": 2.8,
+  "statements_retrieved_at": "2026-12-02T13:32:10.336448",
   "retained_fields": []
 }

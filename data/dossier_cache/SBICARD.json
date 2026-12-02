@@ -5,13 +5,13 @@
   "industry": "Credit Services",
   "business_summary": "SBI Cards and Payment Services Limited, a non-banking financial company, provides credit cards to individual and corporate customers in India. The company offers corporate, central travel, utility, and corporate purchase and virtual cards. It also acts as a corporate insurance agent for selling insurance policies to credit card customers. The company was incorporated in 1998 and is headquartered in Gurugram, India. SBI Cards and Payment Services Limited operates as a subsidiary of State Bank of India.",
   "business_summary_reason": null,
-  "market_cap_cr": 54972.03,
-  "pe_ratio": 21.08,
+  "market_cap_cr": 55033.98,
+  "pe_ratio": 21.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 180.42,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 95.1649,
+  "shares_outstanding_cr": 95.1733,
   "fifty_two_week_high": 906.4,
   "fifty_two_week_low": 519.05,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:03:33.538528",
+  "retrieval_time": "2026-12-02T13:35:55.183264",
   "provider_reported_pb_ratio": 3.2,
-  "statements_retrieved_at": "2026-12-01T08:03:33.538528",
+  "statements_retrieved_at": "2026-12-02T13:35:55.183264",
   "retained_fields": []
 }

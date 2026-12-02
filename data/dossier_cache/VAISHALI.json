@@ -5,7 +5,7 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Vaishali Pharma Limited engages in the pharmaceutical business in India and internationally. It offers a portfolio of active pharmaceutical ingredients, such as antibiotics, anti-ulcer, anti-inflammatory, analgesic, anti-pyretic, topical steroids, anti\u0096malarial, cardiac, corticosteroids, anti-diabetics, anti-cold, anti-allergic, anti-diarrheal, anti-protozoal, anti-parasitic, excipients, anti-viral, anti-epileptic, anti-asthmatic, enzymes, anti-fungal, anti-platelet agent, skeletal muscle relaxant, and anti-helminitic. The company also provides pharmaceutical formulations, including antibiotics, antibacterial, anti-platelet, laxative, anti-ulcer, enzymes, anti-asthmatic, anti-malarial, anti-cold, anti-allergic, anti-viral, anti-psychotic, anti-fungal, vitamins, topical steroids, corticosteroids, anti-inflammatory, analgesic, anti-pyretic, anti-diabetic, cardiac, and other products. In addition, it offers disposable surgical and casting tape products; herbal products; veterinary supplements; nutraceutical products; and oncology products. The company exports its products. The company was formerly known as Vaishali Pharma Private Limited. Vaishali Pharma Limited was founded in 1989 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 87.28,
+  "market_cap_cr": 86.63,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -74,27 +74,12 @@
       "total_equity_cr": 40.53,
       "total_debt_cr": 14.74,
       "cash_cr": 0.53
-    },
-    {
-      "period": "FY22 (2022)",
-      "period_end": "2022-03-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:14:14.257507",
-  "provider_reported_pb_ratio": 1.26,
-  "statements_retrieved_at": "2026-12-01T08:14:14.257507",
+  "retrieval_time": "2026-12-02T13:47:37.328948",
+  "provider_reported_pb_ratio": 1.25,
+  "statements_retrieved_at": "2026-12-02T13:47:37.328948",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Credit Services",
   "business_summary": "Sonal Mercantile Limited, a non-banking financial company, provides secured and unsecured loans and advances to individuals and body corporates in India. The company offers inter corporate and personal loans, home loans, long term and short-term loans, and loans against guarantee and properties, as well as trade financing, bills discounting, and project appraisal services. It is also involved in the trading of shares and securities; and arbitrage business in stock and commodity market, as well as the provision of financial consultancy and IPO funding services. In addition, the company invests in quoted and unquoted securities. Sonal Mercantile Limited was incorporated in 1985 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 146.68,
-  "pe_ratio": 6.2,
+  "market_cap_cr": 139.35,
+  "pe_ratio": 5.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 261.51,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.4739,
-  "fifty_two_week_high": 105.27,
+  "fifty_two_week_high": 110.8,
   "fifty_two_week_low": 73.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:07:36.779328",
-  "provider_reported_pb_ratio": 0.38,
-  "statements_retrieved_at": "2026-12-01T08:07:36.779328",
+  "retrieval_time": "2026-12-02T13:40:22.127144",
+  "provider_reported_pb_ratio": 0.36,
+  "statements_retrieved_at": "2026-12-02T13:40:22.127144",
   "retained_fields": []
 }

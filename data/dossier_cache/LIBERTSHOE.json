@@ -5,14 +5,14 @@
   "industry": "Footwear & Accessories",
   "business_summary": "Liberty Shoes Ltd. manufactures and trades in footwear, accessories, and lifestyle products in India and internationally. The company offers formal shoes, casual shoes, sports and active footwear, sandals, slippers, boots, slip-ons, lifestyle and comfort footwear, kids' footwear, safety and industrial footwear, and lifestyle accessories under the Healers, Leap7X, Lucy & Luke, AHA, Prefect, Warrior, Freedom, Coolers, Gliders, Fortune, Senorita, Force10, and Liberty Lifestyle brands. The company operates through distributors and exclusive showrooms, as well as sells its products through retail, e-commerce, and wholesale network channels. Liberty Shoes Ltd. was founded in 1954 and is headquartered in Karnal, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 426.66,
-  "pe_ratio": 53.16,
+  "market_cap_cr": 429.7,
+  "pe_ratio": 53.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 137.88,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.704,
-  "fifty_two_week_high": 304.0,
+  "fifty_two_week_high": 297.0,
   "fifty_two_week_low": 179.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:48:01.516405",
-  "provider_reported_pb_ratio": 1.82,
-  "statements_retrieved_at": "2026-12-01T07:48:01.516405",
+  "retrieval_time": "2026-12-02T13:16:51.087445",
+  "provider_reported_pb_ratio": 1.83,
+  "statements_retrieved_at": "2026-12-02T13:16:51.087445",
   "retained_fields": []
 }

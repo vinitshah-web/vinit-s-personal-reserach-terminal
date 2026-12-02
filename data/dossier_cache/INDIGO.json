@@ -5,14 +5,14 @@
   "industry": "Airlines",
   "business_summary": "InterGlobe Aviation Limited, together with its subsidiaries, provides air transportation services under the IndiGo brand in India and internationally. The company offers pre-flight and post-flight ground handling operations; passenger and cargo services; and related allied services, such as in-flight sales, and other allied services at the airports. It also engages in aircraft and other aircraft-related equipment leasing. In addition, the company provides cargo transport; charter flights; hotel booking services through its website and mobile app. As of March 31, 2025, its fleet consisted of 441 aircraft. The company serves business and leisure travelers, students, and families. InterGlobe Aviation Limited was incorporated in 2004 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 218989.19,
+  "market_cap_cr": 211507.16,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 129.18,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 38.6668,
-  "fifty_two_week_high": 5916.5,
+  "fifty_two_week_high": 5765.0,
   "fifty_two_week_low": 3895.2,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:42:26.196738",
-  "provider_reported_pb_ratio": 43.84,
-  "statements_retrieved_at": "2026-12-01T07:42:26.196738",
+  "retrieval_time": "2026-12-02T13:09:54.843703",
+  "provider_reported_pb_ratio": 42.34,
+  "statements_retrieved_at": "2026-12-02T13:09:54.843703",
   "retained_fields": []
 }

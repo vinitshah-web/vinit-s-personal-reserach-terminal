@@ -74,27 +74,12 @@
       "total_equity_cr": 11.4,
       "total_debt_cr": 2.58,
       "cash_cr": 3.23
-    },
-    {
-      "period": "FY22 (2022)",
-      "period_end": "2022-03-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:32:15.422003",
+  "retrieval_time": "2026-12-02T12:56:43.556511",
   "provider_reported_pb_ratio": 1.88,
-  "statements_retrieved_at": "2026-12-01T07:32:15.422003",
+  "statements_retrieved_at": "2026-12-02T12:56:43.556511",
   "retained_fields": []
 }

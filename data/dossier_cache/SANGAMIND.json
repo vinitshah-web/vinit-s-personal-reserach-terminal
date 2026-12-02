@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Sangam (India) Limited operates as an integrated textile company in India. The company offers polyester, viscose dyed, blended yarn, cotton yarn, pure cotton, PV lycra, and polyester woolen; denim fabric, such as basic, twills, broken, satins, denim shirting, fancy and regular dobby, ecru, RFD, and stretch and non-stretch categories; and seamless garments, including inner wear, active wear and casual wear garments for women and men. It sells its products under the Sangam Suiting, Sangam Denim, and C9 Air Wear brands. The company also exports its products. Sangam (India) Limited was incorporated in 1984 and is headquartered in Bhilwara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3471.43,
-  "pe_ratio": 23.31,
+  "market_cap_cr": 3550.81,
+  "pe_ratio": 23.3,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 237.08,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.931,
-  "fifty_two_week_high": 713.0,
+  "fifty_two_week_high": 734.4,
   "fifty_two_week_low": 410.1,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:03:00.097573",
-  "provider_reported_pb_ratio": 2.97,
-  "statements_retrieved_at": "2026-12-01T08:03:00.097573",
+  "retrieval_time": "2026-12-02T13:35:14.667560",
+  "provider_reported_pb_ratio": 3.04,
+  "statements_retrieved_at": "2026-12-02T13:35:14.667560",
   "retained_fields": []
 }

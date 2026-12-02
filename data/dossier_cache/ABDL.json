@@ -5,8 +5,8 @@
   "industry": "Beverages - Wineries & Distilleries",
   "business_summary": "Allied Blenders and Distillers Limited produces and sells alcoholic beverages in India and internationally. The company offers whisky, brandy, rum, vodka, and gin under the Arthaus, Officer's Choice, Sterling Reserve Blend 7, ICONiQ Winter, X&O Barrel, Srishti, Officer's Choice Blue, Sterling Reserve, Officer's Choice Star, Kyron, Jolly Roger, Class 21, and Zoya brand names. It also provides packaged drinking water under the Officer's Choice Blue, Sterling Reserve, and ICONiQ White brand names. Allied Blenders and Distillers Limited was founded in 1988 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 23848.09,
-  "pe_ratio": 105.39,
+  "market_cap_cr": 24653.65,
+  "pe_ratio": 108.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 58.76,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:20:32.681882",
-  "provider_reported_pb_ratio": 14.51,
-  "statements_retrieved_at": "2026-12-01T07:20:32.681882",
+  "retrieval_time": "2026-12-02T12:42:05.703065",
+  "provider_reported_pb_ratio": 15.0,
+  "statements_retrieved_at": "2026-12-02T12:42:05.703065",
   "retained_fields": []
 }

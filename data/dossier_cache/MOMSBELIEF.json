@@ -5,14 +5,14 @@
   "industry": "Medical Care Facilities",
   "business_summary": "Rays of Belief Limited operates as a holistic care provider for children with autism, ADHD, Down syndrome, and other developmental delays and disorders in India. The company provides subscription-based, guided therapy programs designed to empower parents of children with special needs. The company operates through its brand, Mom's Belief, a child development and therapy organization that creates personalized therapeutic programs for children with autism and other developmental delays. The company's services include occupational therapy to enhance motor skills and daily functioning; speech therapy to improve communication and language abilities; special education and individualized learning support for children with diverse needs; Applied Behaviour Analysis (ABA), a behaviour-based intervention for skill development; language and communication therapy to strengthen verbal and social communication; and adult counselling to support parents and caregivers. Rays of Belief Limited was incorporated in 2017 and is headquartered in Gurugram, India. Rays of Belief Limited operates as a subsidiary of Carving Futures Pte. Ltd.",
   "business_summary_reason": null,
-  "market_cap_cr": 637.5,
-  "pe_ratio": 61.87,
+  "market_cap_cr": 607.3,
+  "pe_ratio": 55.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 88.51,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.0902,
-  "fifty_two_week_high": 324.4,
+  "fifty_two_week_high": 324.9,
   "fifty_two_week_low": 201.1,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:52:13.641460",
-  "provider_reported_pb_ratio": 3.45,
-  "statements_retrieved_at": "2026-12-01T07:52:13.641460",
+  "retrieval_time": "2026-12-02T13:21:59.896001",
+  "provider_reported_pb_ratio": 3.28,
+  "statements_retrieved_at": "2026-12-02T13:21:59.896001",
   "retained_fields": []
 }

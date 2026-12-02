@@ -5,7 +5,7 @@
   "industry": "Restaurants",
   "business_summary": "Dangee Dums Limited engages in the manufacturing and trading of bakery and confectionery products in India. The company offers cookies and baked treats, beverages, brownies, cakes, chocolates, cupcakes, hampers, ice cream, pastries, cheesecakes, and savories, as well as party kits under the Dangee Dums, Dangee Dums Gourmet, and Dangee Dums Yums brands. It also operates franchise stores. The company sells its products through retail stores and outlets; and food delivery apps. Dangee Dums Limited was incorporated in 2010 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 46.04,
+  "market_cap_cr": 44.5,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -74,27 +74,12 @@
       "total_equity_cr": 17.15,
       "total_debt_cr": 25.94,
       "cash_cr": 0.3
-    },
-    {
-      "period": "FY22 (2022)",
-      "period_end": "2022-03-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:31:22.978676",
-  "provider_reported_pb_ratio": 3.39,
-  "statements_retrieved_at": "2026-12-01T07:31:22.978676",
+  "retrieval_time": "2026-12-02T12:55:39.323906",
+  "provider_reported_pb_ratio": 3.28,
+  "statements_retrieved_at": "2026-12-02T12:55:39.323906",
   "retained_fields": []
 }

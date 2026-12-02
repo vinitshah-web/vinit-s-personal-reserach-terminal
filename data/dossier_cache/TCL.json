@@ -6,7 +6,7 @@
   "business_summary": null,
   "business_summary_reason": "The secondary provider returned no company overview.",
   "market_cap_cr": 511.62,
-  "pe_ratio": 36.26,
+  "pe_ratio": 34.52,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 55.22,
@@ -74,27 +74,12 @@
       "total_equity_cr": 16.17,
       "total_debt_cr": 29.84,
       "cash_cr": 0.13
-    },
-    {
-      "period": "FY22 (2022)",
-      "period_end": "2022-03-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:11:00.335658",
+  "retrieval_time": "2026-12-02T13:44:01.986291",
   "provider_reported_pb_ratio": 3.51,
-  "statements_retrieved_at": "2026-12-01T08:11:00.335658",
+  "statements_retrieved_at": "2026-12-02T13:44:01.986291",
   "retained_fields": []
 }

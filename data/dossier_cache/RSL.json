@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Rajputana Stainless Limited manufactures and markets long and flat stainless-steel products under the RSL brand name in India and internationally. The company offers billets, forging ingots, rolled black bars, rolled bright bars, flat and patti bars, square bars, hexagonal bars, wire rods, flat bars, round corner squares, cold drawn flat bars, precision shaft quality bars, continuous cast billets, precipitation hardening steel, duplex steel, and other ancillary products. Its products serve engineering, construction and infrastructure, automotive and railways, oil manufacturing, food and beverages processing, medical and healthcare utensil manufacturing sectors. Rajputana Stainless Limited was incorporated in 1991 and is headquartered in Kalol, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1405.11,
-  "pe_ratio": 17.7,
+  "market_cap_cr": 1447.22,
+  "pe_ratio": 17.37,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 48.29,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:01:55.874938",
-  "provider_reported_pb_ratio": 3.48,
-  "statements_retrieved_at": "2026-12-01T08:01:55.874938",
+  "retrieval_time": "2026-12-02T13:33:55.246817",
+  "provider_reported_pb_ratio": 3.59,
+  "statements_retrieved_at": "2026-12-02T13:33:55.246817",
   "retained_fields": []
 }

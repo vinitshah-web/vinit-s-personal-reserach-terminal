@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Akshar Spintex Limited engages in the spinning, manufacture, and sale of cotton yarns in India. The company offers natural cotton, organic and BCI certified cotton, viscose, modal, and excel fibres. It also orivides carded, semi combed, and combed cotton yarns; and slub, core spun, TFO, Eli twist, fancy, melange, blended, BCI certified, and organic yarns. The company was incorporated in 2013 and is based in Rajkot, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 35.44,
+  "market_cap_cr": 36.22,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.07,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 78.7468,
-  "fifty_two_week_high": 0.57,
+  "fifty_two_week_high": 0.56,
   "fifty_two_week_low": 0.36,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T07:22:13.665572",
-  "provider_reported_pb_ratio": 0.42,
-  "statements_retrieved_at": "2026-12-01T07:22:13.665572",
+  "retrieval_time": "2026-12-02T12:44:11.975481",
+  "provider_reported_pb_ratio": 0.43,
+  "statements_retrieved_at": "2026-12-02T12:44:11.975481",
   "retained_fields": []
 }

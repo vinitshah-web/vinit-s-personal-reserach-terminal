@@ -5,8 +5,8 @@
   "industry": "Paper & Paper Products",
   "business_summary": "Seshasayee Paper and Boards Limited engages in the manufacture and sale of printing and writing paper in India and internationally. The company owns and operates integrated pulp, paper, and paper board mills. Seshasayee Paper and Boards Limited was incorporated in 1960 and is based in Erode, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1330.74,
-  "pe_ratio": 10.39,
+  "market_cap_cr": 1320.27,
+  "pe_ratio": 10.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 350.95,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-01T08:04:24.877991",
+  "retrieval_time": "2026-12-02T13:36:52.495713",
   "provider_reported_pb_ratio": 0.6,
-  "statements_retrieved_at": "2026-12-01T08:04:24.877991",
+  "statements_retrieved_at": "2026-12-02T13:36:52.495713",
   "retained_fields": []
 }
