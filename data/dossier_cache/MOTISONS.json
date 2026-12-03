@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Motisons Jewellers Limited engages in the manufacture and retail of jewelry in India. It offers necklaces, earrings, pendants, bracelets, rings, and mangalsutras made of gold, diamond, kundan, pearl, silver, earth, platinum, precious, semi-precious stones, and other metals. The company also offers gold and silver coins, utensils, and various artifacts. It serves its customers through its online platform. The company was founded in 1997 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1457.15,
-  "pe_ratio": 20.33,
+  "market_cap_cr": 1443.5,
+  "pe_ratio": 20.14,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.98,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:51:44.178193",
-  "provider_reported_pb_ratio": 2.57,
-  "statements_retrieved_at": "2026-12-02T14:51:44.178193",
+  "retrieval_time": "2026-12-03T17:32:13.820001",
+  "provider_reported_pb_ratio": 2.55,
+  "statements_retrieved_at": "2026-12-03T17:32:13.820001",
   "retained_fields": []
 }

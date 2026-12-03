@@ -5,8 +5,8 @@
   "industry": "Integrated Freight & Logistics",
   "business_summary": "Allcargo Terminals Limited operates container freight stations (CFS) and logistics business in India and internationally. It provides import and export handling; bonded, non-bonded, and open warehousing; direct port delivery; hazardous cargo; cargo handling; reefer container; ISO tank; and last mile transportation services. Allcargo Terminals Limited was founded in 2003 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 731.11,
-  "pe_ratio": 14.07,
+  "market_cap_cr": 724.69,
+  "pe_ratio": 13.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.72,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:16:42.341767",
-  "provider_reported_pb_ratio": 1.7,
-  "statements_retrieved_at": "2026-12-02T14:16:42.341767",
+  "retrieval_time": "2026-12-03T16:58:54.558757",
+  "provider_reported_pb_ratio": 1.69,
+  "statements_retrieved_at": "2026-12-03T16:58:54.558757",
   "retained_fields": []
 }

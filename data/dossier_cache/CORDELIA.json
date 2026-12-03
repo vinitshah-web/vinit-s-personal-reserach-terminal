@@ -5,8 +5,8 @@
   "industry": "Marine Shipping",
   "business_summary": "Waterways Leisure Tourism Limited operates a domestic ocean cruise vessel in India and internationally. The company also engages in the cruise lines, shipping, organizing, and conducting cruises, tours, holidays, and related services. In addition, it provides entertainment, accommodation, dining, bars and lounges, restaurants, and other activities. Waterways Leisure Tourism Limited was incorporated in 2020 and is based in Mumbai, India. Waterways Leisure Tourism Limited operates as a subsidiary of Global Shipping and Leisure Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 6480.04,
-  "pe_ratio": 57.01,
+  "market_cap_cr": 6739.93,
+  "pe_ratio": 59.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.57,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:23:45.865887",
-  "provider_reported_pb_ratio": 8.47,
-  "statements_retrieved_at": "2026-12-02T14:23:45.865887",
+  "retrieval_time": "2026-12-03T17:05:47.397610",
+  "provider_reported_pb_ratio": 8.81,
+  "statements_retrieved_at": "2026-12-03T17:05:47.397610",
   "retained_fields": []
 }

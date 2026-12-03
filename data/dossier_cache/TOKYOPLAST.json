@@ -5,7 +5,7 @@
   "industry": "Packaging & Containers",
   "business_summary": "Tokyo Plast International Limited manufactures and sells thermo food containers and coolers in India, the United States, Australia, and internationally. It offers plastic thermoware products, as well as houseware products; and insulated water jugs, ice chest, insulated casseroles, and food warmers. The company serves plastic industry. Tokyo Plast International Limited was incorporated in 1992 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 83.66,
+  "market_cap_cr": 92.02,
   "pe_ratio": 190.13,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T15:15:14.414950",
-  "provider_reported_pb_ratio": 1.38,
-  "statements_retrieved_at": "2026-12-02T15:15:14.414950",
-  "previous_retrieval_time": "2026-12-02T13:45:27.074730",
+  "retrieval_time": "2026-12-03T17:54:11.487401",
+  "provider_reported_pb_ratio": 1.52,
+  "statements_retrieved_at": "2026-12-03T17:54:11.487401",
+  "previous_retrieval_time": "2026-12-02T15:15:14.414950",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

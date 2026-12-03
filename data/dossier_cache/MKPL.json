@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "M. K. Proteins Limited manufactures and trades vegetable refined oil and by-products in India. It offers rice bran, sunflower, cotton seed, soya bean, palm, canola, and rice bran bleached oils. The company also provides by-products, including rice bran fatty acid oils, rice bran waxes, gums, and spent earth; imports, processes, and sells crude oils; as well as trades in edible and non-edible oils. M. K. Proteins Limited was incorporated in 2012 and is based in Ambala, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 144.1,
-  "pe_ratio": 29.38,
+  "market_cap_cr": 139.95,
+  "pe_ratio": 28.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.81,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:50:16.536954",
-  "provider_reported_pb_ratio": 2.11,
-  "statements_retrieved_at": "2026-12-02T14:50:16.536954",
+  "retrieval_time": "2026-12-03T17:30:50.007603",
+  "provider_reported_pb_ratio": 2.05,
+  "statements_retrieved_at": "2026-12-03T17:30:50.007603",
   "retained_fields": []
 }

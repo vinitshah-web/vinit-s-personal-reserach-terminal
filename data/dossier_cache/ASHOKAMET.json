@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Ashoka Metcast Limited engages in the trading of steel, goods, and other products in India. It provides thermo-mechanically treated bars, round, mild steel, and angle bars, and steel channels. The company was incorporated in 2009 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 32.44,
-  "pe_ratio": 1.89,
+  "market_cap_cr": 32.37,
+  "pe_ratio": 1.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 50.34,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:16:11.106400",
+  "retrieval_time": "2026-12-03T16:58:25.698626",
   "provider_reported_pb_ratio": 0.26,
-  "statements_retrieved_at": "2026-12-02T14:16:11.106400",
+  "statements_retrieved_at": "2026-12-03T16:58:25.698626",
   "retained_fields": []
 }

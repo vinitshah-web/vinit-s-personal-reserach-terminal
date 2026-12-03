@@ -6,14 +6,14 @@
   "business_summary": "CMR Green Technologies Limited manufactures and sells aluminum and zinc die-casting alloys in India and internationally. It offers recycled aluminium alloy ingots, zinc alloy ingots, liquid and ingot aluminium alloy, aluminium billets, and stainless steel recycling, as well as segregated furnace ready scrap of stainless steel, copper, brass, zinc, lead, magnesium, and others. The company was incorporated in 2005 and is based in Faridabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 18.01,
+  "pe_ratio": 17.92,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 82.85,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": null,
   "fifty_two_week_high": 268.96,
-  "fifty_two_week_low": 191.35,
+  "fifty_two_week_low": 190.9,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:23:07.998679",
+  "retrieval_time": "2026-12-03T17:05:10.406745",
   "provider_reported_pb_ratio": 2.33,
-  "statements_retrieved_at": "2026-12-02T14:23:07.998679",
+  "statements_retrieved_at": "2026-12-03T17:05:10.406745",
   "retained_fields": []
 }

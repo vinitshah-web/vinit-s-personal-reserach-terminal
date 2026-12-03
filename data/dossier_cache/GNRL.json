@@ -5,8 +5,8 @@
   "industry": "Oil & Gas E&P",
   "business_summary": "Gujarat Natural Resources Limited, together with its subsidiaries, engages in the exploration and production of oil and natural gas in India. The company holds interests in producing 6 blocks, including five operated blocks in the Cambay basin. It also provides well engineering, technical advisory, and drilling project management services. In addition, the company engages in the trading of goods; and other activities. The company was formerly known as Lesha Energy Resources Limited and changed its name to Gujarat Natural Resources Limited in March 2010. Gujarat Natural Resources Limited was incorporated in 1991 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1665.95,
-  "pe_ratio": 83.54,
+  "market_cap_cr": 1630.67,
+  "pe_ratio": 81.77,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.61,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:32:44.417472",
-  "provider_reported_pb_ratio": 6.76,
-  "statements_retrieved_at": "2026-12-02T14:32:44.417472",
+  "retrieval_time": "2026-12-03T17:14:20.075878",
+  "provider_reported_pb_ratio": 6.61,
+  "statements_retrieved_at": "2026-12-03T17:14:20.075878",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Internet Retail",
   "business_summary": "IndiaMART InterMESH Limited operates an online business-to-business (B2B) marketplace for business products and services in India and internationally. The company provides an online marketplace that enables listings and discovery of businesses, products, and services; buyer-supplier matchmaking; product search and discovery; request for quotation and BuyLead services; CRM Lead Manager; web storefront solutions; cloud telephony and Premium Number Service (PNS); AI-driven matchmaking; conversational commerce; multimodal search; product specifications and price discovery tools; reviews and ratings services; business enablement software; accounting solutions; and logistics SaaS solutions. The company also offers BUSY accounting software, including financial accounting, inventory management, billing and e-invoicing, GST compliance, taxation, analytics and reporting, production and job work, e-way bill, and scheme management solutions; Livekeeping, a mobile and web-based accounting platform; and credit facilitation, logistics and tracking, inventory management, distributor management, HRMS, procurement management, order management, compliance, and receivables management solutions. In addition, it operates IIL Digital, a digital marketplace for connecting business users with providers of credit facilities. IndiaMART InterMESH Limited was incorporated in 1999 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 9310.6,
-  "pe_ratio": 18.41,
+  "market_cap_cr": 9297.97,
+  "pe_ratio": 18.59,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 385.18,
-  "dividend_yield_pct": 1.9257,
+  "dividend_yield_pct": 1.9377,
   "shares_outstanding_cr": 6.0138,
-  "fifty_two_week_high": 2345.5,
+  "fifty_two_week_high": 2325.3,
   "fifty_two_week_low": 1465.4,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:38:50.274240",
-  "provider_reported_pb_ratio": 4.02,
-  "statements_retrieved_at": "2026-12-02T14:38:50.274240",
+  "retrieval_time": "2026-12-03T17:20:01.321919",
+  "provider_reported_pb_ratio": 4.01,
+  "statements_retrieved_at": "2026-12-03T17:20:01.321919",
   "retained_fields": []
 }

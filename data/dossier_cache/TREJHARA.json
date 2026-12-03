@@ -5,14 +5,14 @@
   "industry": "Software - Application",
   "business_summary": "Trejhara Solutions Limited provides supply chain software services in the India and internationally. It offers logistics and ancillary services, including freight forwarding and distribution solutions across various industries; operates as a freight forwarding agent and holds a multimodal transport operator (MTO) license; offers warehousing and technology-enabled supply chain management through its software platform \u0093SCMProFit; and engages in the business of organizing and managing exhibitions and trade fairs, and providing event management and related support services. The company was incorporated in 2017 and is headquartered in Navi Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 294.25,
-  "pe_ratio": 22.89,
+  "market_cap_cr": 286.92,
+  "pe_ratio": 22.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 127.54,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.4117,
-  "fifty_two_week_high": 277.4,
+  "fifty_two_week_high": 276.5,
   "fifty_two_week_low": 110.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T15:15:40.746138",
-  "provider_reported_pb_ratio": 0.96,
-  "statements_retrieved_at": "2026-12-02T15:15:40.746138",
+  "retrieval_time": "2026-12-03T17:54:36.296191",
+  "provider_reported_pb_ratio": 0.93,
+  "statements_retrieved_at": "2026-12-03T17:54:36.296191",
   "retained_fields": []
 }

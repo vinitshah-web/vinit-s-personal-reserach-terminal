@@ -5,14 +5,14 @@
   "industry": "Entertainment",
   "business_summary": "Sunshine Pictures Limited engages in the business of film production, content development, media distribution, and allied entertainment services in India. The company offers production of feature films, web series, and television content. It is also involved in music production and distribution. It serves the entertainment industry by creating and distributing diverse media content across various platforms. Sunshine Pictures Limited was incorporated in 2007 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1730.16,
-  "pe_ratio": 3085.83,
+  "market_cap_cr": 1717.23,
+  "pe_ratio": 41.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
-  "book_value": 55.09,
+  "book_value": 106.31,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.1149,
-  "fifty_two_week_high": 563.95,
+  "fifty_two_week_high": 567.45,
   "fifty_two_week_low": 326.25,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T15:11:58.133955",
-  "provider_reported_pb_ratio": 10.08,
-  "statements_retrieved_at": "2026-12-02T15:11:58.133955",
+  "retrieval_time": "2026-12-03T17:51:01.298403",
+  "provider_reported_pb_ratio": 5.19,
+  "statements_retrieved_at": "2026-12-03T17:51:01.298403",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Staffing & Employment Services",
   "business_summary": "Innovision Limited provides manpower services, toll plaza management, and skill development training in India. It offers manned private security services, integrated facility management services, manpower sourcing and HR solutions; fee collection and other related services at toll plazas; and skill development training as a training partner for various central and state government schemes, as well as drone flying training services. The company was incorporated in 2007 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 542.8,
-  "pe_ratio": 30.43,
+  "market_cap_cr": 529.77,
+  "pe_ratio": 29.7,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 117.87,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:39:39.897857",
-  "provider_reported_pb_ratio": 1.93,
-  "statements_retrieved_at": "2026-12-02T14:39:39.897857",
+  "retrieval_time": "2026-12-03T17:20:50.522408",
+  "provider_reported_pb_ratio": 1.89,
+  "statements_retrieved_at": "2026-12-03T17:20:50.522408",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Paras Petrofils Limited does not have significant operations. Previously, it was engaged in manufacturing nylon and polyester yarns, trading of fabrics and commission activities. The company was incorporated in 1991 and is based in Surat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 65.51,
+  "market_cap_cr": 64.84,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:57:05.538472",
-  "provider_reported_pb_ratio": 3.88,
-  "statements_retrieved_at": "2026-12-02T14:57:05.538472",
+  "retrieval_time": "2026-12-03T17:37:12.880739",
+  "provider_reported_pb_ratio": 3.84,
+  "statements_retrieved_at": "2026-12-03T17:37:12.880739",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Specialty Chemicals",
   "business_summary": "AVT Natural Products Limited engages in the production, trading, and distribution of oleoresins, spices extract, and value-added tea and animal nutritional products in India, Europe, the United States, and internationally. The company offers marigold extracts for eye care, food coloring, and poultry pigmentation; spice oleoresin and oils for food coloring and flavoring; value added teas, such as decaffeinated and instant teas; animal health and nutrition products; and agricultural crop inputs. It serves food, beverage, animal nutrition, and nutraceutical industries. AVT Natural Products Limited was incorporated in 1986 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1586.95,
-  "pe_ratio": 15.08,
+  "market_cap_cr": 1603.25,
+  "pe_ratio": 15.21,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 40.76,
-  "dividend_yield_pct": 0.4417,
+  "dividend_yield_pct": 0.4318,
   "shares_outstanding_cr": 15.2284,
-  "fifty_two_week_high": 108.45,
+  "fifty_two_week_high": 108.99,
   "fifty_two_week_low": 53.5,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:17:23.437180",
-  "provider_reported_pb_ratio": 2.56,
-  "statements_retrieved_at": "2026-12-02T14:17:23.437180",
+  "retrieval_time": "2026-12-03T16:59:32.961719",
+  "provider_reported_pb_ratio": 2.58,
+  "statements_retrieved_at": "2026-12-03T16:59:32.961719",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Asset Management",
   "business_summary": "TSF Investments Limited, together with its subsidiaries, invests in the auto component sector in India and internationally. It operates through Investments, Shared Services \u0096 Domestic, Shared Services \u0096 Overseas, Manufacturing, and Other segments. The company offers axle housings for medium and heavy commercial vehicles; and forged components for the automobile industry. It also provides outsourcing support services to large and mid-sized firms. The company was formerly known as Sundaram Finance Holdings Limited and changed its name to TSF Investments Limited in October 2025. TSF Investments Limited was incorporated in 1993 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 10033.75,
-  "pe_ratio": 18.84,
+  "market_cap_cr": 9934.44,
+  "pe_ratio": 18.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 287.73,
-  "dividend_yield_pct": 0.9853,
+  "dividend_yield_pct": 0.9788,
   "shares_outstanding_cr": 22.0692,
-  "fifty_two_week_high": 507.45,
+  "fifty_two_week_high": 493.45,
   "fifty_two_week_low": 331.7,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T15:15:57.392167",
-  "provider_reported_pb_ratio": 1.58,
-  "statements_retrieved_at": "2026-12-02T15:15:57.392167",
+  "retrieval_time": "2026-12-03T17:54:51.682052",
+  "provider_reported_pb_ratio": 1.56,
+  "statements_retrieved_at": "2026-12-03T17:54:51.682052",
   "retained_fields": []
 }

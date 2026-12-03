@@ -3,16 +3,16 @@
   "company_name": "BAAZAR STYLE RETAIL LTD",
   "sector": "Consumer Cyclical",
   "industry": "Apparel Retail",
-  "business_summary": "Baazar Style Retail Limited engages in the retail of various apparel and non-apparel consumer products in India. It offers topwear, ethnic wear, bottomwear, and nightwear for women, and for boys and girls; shirts, t-shirts, trousers, sportswear, winter wear, and accessories for men; footwear, bags, accessories, toys, stationery, and travel products; skincare, cosmetics, hygiene and grooming essentials; and home and living products, such as kitchenware, home d\u00e9cor, and appliances. It is also involved in the solar power generation and other allied activities. The company operates retail stores under the Style Baazar, Express Baazar, and Mega Baazar names. Baazar Style Retail Limited was incorporated in 2013 and is headquartered in Kolkata, India.",
+  "business_summary": "Baazar Style Retail Limited engages in the retail of various apparel and non-apparel consumer products in India. It offers topwear, ethnic wear, bottomwear, and nightwear for women, and for boys and girls; shirts, t-shirts, trousers, sportswear, winter wear, and accessories for men; footwear, bags, accessories, toys, stationery, and travel products; skincare, cosmetics, hygiene and grooming essentials; and home and living products, such as kitchenware, home d\u00e9cor, and appliances. The company operates retail stores under the Style Baazar, Express Baazar, and Mega Baazar names. Baazar Style Retail Limited was incorporated in 2013 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4371.63,
+  "market_cap_cr": 4362.53,
   "pe_ratio": 87.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 73.87,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 7.9117,
-  "fifty_two_week_high": 554.5,
+  "fifty_two_week_high": 557.35,
   "fifty_two_week_low": 229.95,
   "financial_statements": [
     {
@@ -78,11 +78,12 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T15:11:24.095131",
-  "provider_reported_pb_ratio": 7.48,
-  "statements_retrieved_at": "2026-12-02T15:11:24.095131",
-  "previous_retrieval_time": "2026-12-02T13:41:39.782123",
+  "retrieval_time": "2026-12-03T17:50:28.354835",
+  "provider_reported_pb_ratio": 7.46,
+  "statements_retrieved_at": "2026-12-03T17:50:28.354835",
+  "previous_retrieval_time": "2026-12-02T15:11:24.095131",
   "retained_fields": [
+    "pe_ratio",
     "previous_retrieval_time"
   ]
 }

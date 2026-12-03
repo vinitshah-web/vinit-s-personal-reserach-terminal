@@ -5,14 +5,14 @@
   "industry": "Chemicals",
   "business_summary": "Lords Chloro Alkali Limited engages in the manufacture and sale of caustic soda and other chemical products in India. It offers caustic soda lye, hydrogen gas, sodium hypochlorite, hydrochloric acid, liquid chlorine, and chlorinated paraffin wax. The company serves various industries, including paper, soap, dye, chemical, plastic, and textile industries. It also exports its products. The company was incorporated in 1979 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 376.68,
-  "pe_ratio": 11.32,
+  "market_cap_cr": 374.25,
+  "pe_ratio": 11.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 93.17,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.8654,
-  "fifty_two_week_high": 185.63,
+  "fifty_two_week_high": 183.16,
   "fifty_two_week_low": 108.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:46:39.421444",
-  "provider_reported_pb_ratio": 1.41,
-  "statements_retrieved_at": "2026-12-02T14:46:39.421444",
+  "retrieval_time": "2026-12-03T17:27:27.296642",
+  "provider_reported_pb_ratio": 1.4,
+  "statements_retrieved_at": "2026-12-03T17:27:27.296642",
   "retained_fields": []
 }

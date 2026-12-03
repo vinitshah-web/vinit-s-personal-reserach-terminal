@@ -3,16 +3,16 @@
   "company_name": "INOX WIND LIMITED",
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
-  "business_summary": "Inox Wind Limited engages in the manufacture and sale of wind turbine generators and components for independent power producers, utilities, public sector undertakings, businesses, and private investors in India. It provides rotor, generator, braking system, gear box, and towers. The company also offers infrastructure services, such as wind resource assessment and site screening, land acquisition and infra development, development and construction of power evacuation infrastructure, commissioning and stabilization; and operations and maintenance services; and value-added services. Inox Wind Limited was incorporated in 2009 and is based in Noida, India.",
+  "business_summary": "Inox Wind Limited engages in the manufacture and sale of wind turbine generators and components for independent power producers, utilities, public sector undertakings, businesses, and private investors in India. It provides rotor, generator, braking system, gear box, and towers. The company also offers infrastructure services, such as wind resource assessment and site screening, land acquisition and infra development, development and construction of power evacuation infrastructure, commissioning and stabilization; and operations and maintenance services; and value-added services, as well as involved in the environment, health, and safety initiatives. Inox Wind Limited was incorporated in 2009 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 9211.51,
-  "pe_ratio": 27.47,
+  "market_cap_cr": 9073.25,
+  "pe_ratio": 27.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 39.26,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 172.8238,
-  "fifty_two_week_high": 133.77,
+  "fifty_two_week_high": 131.5,
   "fifty_two_week_low": 52.22,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:39:43.446880",
-  "provider_reported_pb_ratio": 1.36,
-  "statements_retrieved_at": "2026-12-02T14:39:43.446880",
+  "retrieval_time": "2026-12-03T17:20:54.123871",
+  "provider_reported_pb_ratio": 1.34,
+  "statements_retrieved_at": "2026-12-03T17:20:54.123871",
   "retained_fields": []
 }

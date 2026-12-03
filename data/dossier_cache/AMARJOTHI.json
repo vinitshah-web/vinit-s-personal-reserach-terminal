@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Amarjothi Spinning Mills Limited manufactures and processes yarns and fibers in India. The company provides cotton, viscose, polyester, slub, neps, fancy, grindle, and cut thread melange yarn. It generates wind power through windmills. Amarjothi Spinning Mills Limited was incorporated in 1987 and is based in Tirupur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 100.38,
-  "pe_ratio": 7.41,
+  "market_cap_cr": 101.59,
+  "pe_ratio": 7.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 309.86,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-02T14:14:03.954190",
-  "provider_reported_pb_ratio": 0.48,
-  "statements_retrieved_at": "2026-12-02T14:14:03.954190",
+  "retrieval_time": "2026-12-03T16:56:22.615932",
+  "provider_reported_pb_ratio": 0.49,
+  "statements_retrieved_at": "2026-12-03T16:56:22.615932",
   "retained_fields": []
 }
