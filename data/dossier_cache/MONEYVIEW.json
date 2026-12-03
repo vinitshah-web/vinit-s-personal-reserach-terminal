@@ -6,7 +6,7 @@
   "business_summary": "Moneyview Limited engages in the design, development, production, and distribution of various financial products in India. The company operates Moneyview, a financial service platform. Its platform offers personal, business, home, transfer home, and transfer property loans, as well as loans against property and credit cards; 24K gold and FD select; vehicle insurance; credit tracker; and UPI payment services. Moneyview Limited was incorporated in 2014 and is based in Bengaluru, India.",
   "business_summary_reason": null,
   "market_cap_cr": 9464.76,
-  "pe_ratio": 19.14,
+  "pe_ratio": 18.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.52,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:31:52.249603",
+  "retrieval_time": "2026-12-03T19:03:51.715735",
   "provider_reported_pb_ratio": 2.39,
-  "statements_retrieved_at": "2026-12-03T17:31:52.249603",
+  "statements_retrieved_at": "2026-12-03T19:03:51.715735",
   "retained_fields": []
 }

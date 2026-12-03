@@ -6,7 +6,7 @@
   "business_summary": "The KCP Limited engages in cement, heavy engineering, power generation, and hospitality businesses in India. It operates through Cement Unit, Engineering Unit, Hotel, and Sugar segments. The company manufactures and sells cement; generates power from various sources, including thermal, hydel, solar, wind, and waste heat recovery; and produces refined sugar products under VARELLA brand. It also manufactures heavy equipment for various industries and operates hotel under the Mercure Hyderabad KCP name. KCP Limited was incorporated in 1941 and is based in Chennai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1930.85,
-  "pe_ratio": 10.88,
+  "pe_ratio": 10.91,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 142.56,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:24:08.983834",
+  "retrieval_time": "2026-12-03T18:57:07.997570",
   "provider_reported_pb_ratio": 1.05,
-  "statements_retrieved_at": "2026-12-03T17:24:08.983834",
+  "statements_retrieved_at": "2026-12-03T18:57:07.997570",
   "retained_fields": []
 }

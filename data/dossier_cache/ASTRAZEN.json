@@ -6,7 +6,7 @@
   "business_summary": "AstraZeneca Pharma India Limited, a biopharmaceutical company, manufactures, markets, and trades in pharmaceutical products in India and internationally. It provides medicines for cancers, including pancreatic cancer, certain blood cancers, and cancers within breast, lung, ovary, and prostate; rare diseases; and cardiovascular, renal and metabolism, and respiratory and immunology, as well as diabetes. The company serves distributors, hospitals, and government institutions. The company was incorporated in 1979 and is based in Bengaluru, India. AstraZeneca Pharma India Limited is a subsidiary of AstraZeneca Pharmaceuticals AB.",
   "business_summary_reason": null,
   "market_cap_cr": 15142.5,
-  "pe_ratio": 85.2,
+  "pe_ratio": 85.76,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 351.54,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T16:58:46.663889",
+  "retrieval_time": "2026-12-03T18:35:07.615702",
   "provider_reported_pb_ratio": 17.23,
-  "statements_retrieved_at": "2026-12-03T16:58:46.663889",
+  "statements_retrieved_at": "2026-12-03T18:35:07.615702",
   "retained_fields": []
 }

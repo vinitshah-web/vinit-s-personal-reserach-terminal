@@ -6,7 +6,7 @@
   "business_summary": "ARCL Organics Ltd. manufactures and sells resins, additives, hardeners, and specialized one-shot resins in India. The company offers amino and melamine resins, phenolic resins, and formaldehydes. It serves panel, animal feed, rubber, pharma, engineering, textile, paper, foundries, refractories, paints, tire, and various other industries. The company also exports its products to approximately 50 countries. The company was formerly known as AAREM Chemicals (P) Ltd. and changed its name to ARCL Organics Ltd. in April 2011. ARCL Organics Ltd. was founded in 1959 and is based in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 164.8,
-  "pe_ratio": 18.2,
+  "pe_ratio": 18.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": null,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T16:57:41.461146",
+  "retrieval_time": "2026-12-03T18:34:10.487920",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-03T16:57:41.461146",
+  "statements_retrieved_at": "2026-12-03T18:34:10.487920",
   "retained_fields": []
 }

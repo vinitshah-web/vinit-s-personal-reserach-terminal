@@ -6,7 +6,7 @@
   "business_summary": "Banco Products (India) Limited, together with its subsidiaries, engages in the manufacture and sale of heat exchangers/cooling systems in India and internationally. The company offers engine cooling systems, such as radiators, charge air coolers, oil coolers, transmission and hydraulic type, condensers, fuel coolers, battery coolers, inverter coolers configurations and accessories, expansion tanks, fan motor assembly, fan shroud and guard, and miscellaneous mounting plumbing accessories. It also provides precision-engineered sealing solutions, including cylinder head gaskets, peripheral gaskets, heat shields, compressed fibre gaskets, industrial and jointing gaskets, rubber/cork gaskets, exhaust manifold and ring gaskets, oil pan and valve cover gaskets, as well as intake manifold, water/oil pump, and transmission gaskets. The company's products are used in passenger cars; trucks and buses; light, medium, and heavy commercial vehicles; agricultural tractors and harvesters; windmills; forestry equipment; compressors; high-performance motorcycles; construction equipment; material handling equipment; mining machinery; traction locomotives; industrial air compressors; and standalone gensets and backup power systems for data centres. The company was incorporated in 1961 and is based in Vadodara, India.",
   "business_summary_reason": null,
   "market_cap_cr": 9911.77,
-  "pe_ratio": 19.15,
+  "pe_ratio": 18.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 130.16,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:00:26.944713",
+  "retrieval_time": "2026-12-03T18:36:32.290819",
   "provider_reported_pb_ratio": 5.32,
-  "statements_retrieved_at": "2026-12-03T17:00:26.944713",
+  "statements_retrieved_at": "2026-12-03T18:36:32.290819",
   "retained_fields": []
 }

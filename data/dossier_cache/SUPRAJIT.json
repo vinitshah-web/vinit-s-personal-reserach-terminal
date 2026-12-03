@@ -6,7 +6,7 @@
   "business_summary": "Suprajit Engineering Limited manufactures and sells automotive cables, halogen lamps, speedometers, and other automotive components in India, the United States, and internationally. The company's product, include braking system, control cables, display cluster and telematics, friction products, gear box, gear shifter systems, lighting systems, linear actuation, throttle controls, and USB charging modules. Its products are used in farm/garden equipment, LCV/HCV, metro and industrial application, passenger vehicle, power sports, three wheelers, and two wheelers. The company was incorporated in 1985 and is based in Bengaluru, India.",
   "business_summary_reason": null,
   "market_cap_cr": 6197.08,
-  "pe_ratio": 32.62,
+  "pe_ratio": 32.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 111.95,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:51:08.386484",
+  "retrieval_time": "2026-12-03T19:20:35.133972",
   "provider_reported_pb_ratio": 4.04,
-  "statements_retrieved_at": "2026-12-03T17:51:08.386484",
+  "statements_retrieved_at": "2026-12-03T19:20:35.133972",
   "retained_fields": []
 }

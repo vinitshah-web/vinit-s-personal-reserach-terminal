@@ -78,11 +78,13 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:09:31.043247",
+  "retrieval_time": "2026-12-03T18:44:23.504658",
   "provider_reported_pb_ratio": 5.99,
-  "statements_retrieved_at": "2026-12-03T17:09:31.043247",
-  "previous_retrieval_time": "2026-12-02T14:27:36.351844",
+  "statements_retrieved_at": "2026-12-03T18:44:23.504658",
+  "previous_retrieval_time": "2026-12-03T17:09:31.043247",
   "retained_fields": [
+    "market_cap_cr",
+    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

@@ -6,7 +6,7 @@
   "business_summary": "Tamboli Industries Limited manufactures and sells fully machined precision components in India. It operates through three segments: Investment Activities, Trading Activities, and Manufacturing Activities. The company is involved in financial investment activities; and trading precious metal goods. Its products are used in pneumatics and automation, pumps, valves and turbo parts, general engineering, automobile, and aerospace applications. The company was formerly known as Tamboli Capital Limited and changed its name to Tamboli Industries Limited in September 2023. Tamboli Industries Limited was founded in 2004 and is based in Bhavnagar, India.",
   "business_summary_reason": null,
   "market_cap_cr": 332.12,
-  "pe_ratio": 27.62,
+  "pe_ratio": 27.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 127.75,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:52:13.678201",
+  "retrieval_time": "2026-12-03T19:21:28.858690",
   "provider_reported_pb_ratio": 2.62,
-  "statements_retrieved_at": "2026-12-03T17:52:13.678201",
+  "statements_retrieved_at": "2026-12-03T19:21:28.858690",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "Shipping Corporation of India Land and Assets Limited engages in the real estate activities with own or leased property in India. It also provides higher, technical, and vocational education services. Shipping Corporation of India Land and Assets Limited was incorporated in 2021 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1675.01,
-  "pe_ratio": 46.7,
+  "pe_ratio": 46.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 64.48,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:45:24.773195",
+  "retrieval_time": "2026-12-03T19:15:38.322633",
   "provider_reported_pb_ratio": 0.56,
-  "statements_retrieved_at": "2026-12-03T17:45:24.773195",
+  "statements_retrieved_at": "2026-12-03T19:15:38.322633",
   "retained_fields": []
 }

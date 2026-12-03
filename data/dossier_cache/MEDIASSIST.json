@@ -6,7 +6,7 @@
   "business_summary": "Medi Assist Healthcare Services Limited, together with its subsidiaries, provides third-party administration services for health insurance claims in India and internationally. The company offers MAtrix, a claims administration platform; MAven, a fraud, waste, and abuse prevention platform; MAven IDP, an intelligent document processing platform; MAven Insights, an analytics and decision intelligence platform; MAven Global, a global benefits administration platform; and Network-as-a-Service platform, which provides access to a healthcare provider network. It also provides business support, health management, consultancy, contact center support, and other allied services related to the healthcare and health insurance sector. The company was incorporated in 2000 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
   "market_cap_cr": 2034.13,
-  "pe_ratio": 18.86,
+  "pe_ratio": 18.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 118.31,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:29:47.346096",
+  "retrieval_time": "2026-12-03T19:02:04.774841",
   "provider_reported_pb_ratio": 2.3,
-  "statements_retrieved_at": "2026-12-03T17:29:47.346096",
+  "statements_retrieved_at": "2026-12-03T19:02:04.774841",
   "retained_fields": []
 }

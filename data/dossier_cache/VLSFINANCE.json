@@ -6,7 +6,7 @@
   "business_summary": "VLS Finance Limited, together with its subsidiaries, provides stock broking services in India. The company is also involved in the investment and sale/purchase of shares/securities and derivatives. In addition, it provides proprietary investments and equity research; investment banking; and corporate consulting and advisory services. VLS Finance Limited was incorporated in 1986 and is based in New Delhi, India.",
   "business_summary_reason": null,
   "market_cap_cr": 686.35,
-  "pe_ratio": 37.39,
+  "pe_ratio": 13.98,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 741.87,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:58:01.177130",
+  "retrieval_time": "2026-12-03T19:26:26.957417",
   "provider_reported_pb_ratio": 0.29,
-  "statements_retrieved_at": "2026-12-03T17:58:01.177130",
+  "statements_retrieved_at": "2026-12-03T19:26:26.957417",
   "retained_fields": []
 }

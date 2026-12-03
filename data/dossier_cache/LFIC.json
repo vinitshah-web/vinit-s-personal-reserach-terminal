@@ -6,7 +6,7 @@
   "business_summary": "Lakshmi Finance & Industrial Corporation Limited, a non-banking finance company, invests in equity shares, mutual funds, and other securities in India. The company was formerly known as The Andhra Bank Ltd. and changed its name to Lakshmi Finance & Industrial Corporation Limited in April 1980. The company was incorporated in 1923 and is based in Hyderabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": 33.3,
-  "pe_ratio": 24.18,
+  "pe_ratio": 33.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 190.82,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:26:40.755650",
+  "retrieval_time": "2026-12-03T18:59:20.306178",
   "provider_reported_pb_ratio": 0.58,
-  "statements_retrieved_at": "2026-12-03T17:26:40.755650",
+  "statements_retrieved_at": "2026-12-03T18:59:20.306178",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": null,
   "business_summary_reason": "The secondary provider returned no company overview.",
   "market_cap_cr": 1434.04,
-  "pe_ratio": 27.31,
+  "pe_ratio": 27.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 193.96,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:00:50.113318",
+  "retrieval_time": "2026-12-03T18:36:52.560419",
   "provider_reported_pb_ratio": 2.93,
-  "statements_retrieved_at": "2026-12-03T17:00:50.113318",
+  "statements_retrieved_at": "2026-12-03T18:36:52.560419",
   "retained_fields": []
 }

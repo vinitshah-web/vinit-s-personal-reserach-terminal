@@ -6,7 +6,7 @@
   "business_summary": "GE Power India Limited engages in the engineering, procurement, manufacturing, construction, maintenance, and servicing of power plants and power equipment in India and internationally. The company offers steam power services. It also provides automation and control; boilers; mills; and air quality control systems. The company serves power generating utilities, cement, iron and steel, chemical and fertilizer, oil and gas, pulp and paper, power/civil and construction/industrial industries. GE Power India Limited was incorporated in 1992 and is based in Noida, India. GE Power India Limited operates as a subsidiary of Ge Steam Power International Bv.",
   "business_summary_reason": null,
   "market_cap_cr": 3903.9,
-  "pe_ratio": 11.52,
+  "pe_ratio": 11.61,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 91.88,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T17:16:30.864264",
+  "retrieval_time": "2026-12-03T18:50:33.516057",
   "provider_reported_pb_ratio": 6.32,
-  "statements_retrieved_at": "2026-12-03T17:16:30.864264",
+  "statements_retrieved_at": "2026-12-03T18:50:33.516057",
   "retained_fields": []
 }
