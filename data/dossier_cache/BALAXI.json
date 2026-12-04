@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Balaxi Pharmaceuticals Limited engages in the international wholesale distribution of pharmaceutical products in India and internationally. The company offers pharmaceutical products across various therapeutic areas, including antibiotics, analgesic, anti-malaria, and others. It also provides biscuits and toothpaste. The company was formerly known as Balaxi Ventures Limited and changed its name to Balaxi Pharmaceuticals Limited in October 2020. The company was incorporated in 1942 and is headquartered in Hyderabad, India. Balaxi Pharmaceuticals Limited is a subsidiary of Balaxi Overseas Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 170.98,
-  "pe_ratio": 50.77,
+  "market_cap_cr": 169.93,
+  "pe_ratio": 49.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 46.41,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:36:22.352668",
-  "provider_reported_pb_ratio": 0.67,
-  "statements_retrieved_at": "2026-12-03T18:36:22.352668",
+  "retrieval_time": "2026-12-04T22:19:21.413237",
+  "provider_reported_pb_ratio": 0.66,
+  "statements_retrieved_at": "2026-12-04T22:19:21.413237",
   "retained_fields": []
 }

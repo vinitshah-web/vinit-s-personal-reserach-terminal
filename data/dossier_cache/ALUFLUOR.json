@@ -5,8 +5,8 @@
   "industry": "Chemicals",
   "business_summary": "Alufluoride Limited manufactures and sells aluminum fluoride and related products for aluminum smelters in India. The company offers aluminum fluoride, which is used as a flux in reducing the melting point of alumina; silica that is used as filler in the rubber industry; and calcium fluoride, which is used as a flux in welding electrodes. It also sells coal fine and scrap. Alufluoride Limited was incorporated in 1984 and is based in Visakhapatnam, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 500.39,
-  "pe_ratio": 15.63,
+  "market_cap_cr": 502.86,
+  "pe_ratio": 15.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 179.79,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:32:56.077366",
-  "provider_reported_pb_ratio": 3.56,
-  "statements_retrieved_at": "2026-12-03T18:32:56.077366",
+  "retrieval_time": "2026-12-04T22:15:17.328468",
+  "provider_reported_pb_ratio": 3.58,
+  "statements_retrieved_at": "2026-12-04T22:15:17.328468",
   "retained_fields": []
 }

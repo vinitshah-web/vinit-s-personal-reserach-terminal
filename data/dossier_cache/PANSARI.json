@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Pansari Developers Limited operates as a construction and real estate development company in India. The company constructs and develops residential and commercial properties; and sells residential units and land, as well as engages in the leasing and maintenance of properties. Pansari Developers Limited was incorporated in 1996 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 478.83,
-  "pe_ratio": 24.07,
+  "market_cap_cr": 471.24,
+  "pe_ratio": 23.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 91.94,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:08:21.554209",
-  "provider_reported_pb_ratio": 2.99,
-  "statements_retrieved_at": "2026-12-03T19:08:21.554209",
+  "retrieval_time": "2026-12-04T22:56:03.845622",
+  "provider_reported_pb_ratio": 2.94,
+  "statements_retrieved_at": "2026-12-04T22:56:03.845622",
   "retained_fields": []
 }

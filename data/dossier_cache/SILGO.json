@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Silgo Retail Limited designs, manufactures, retails, trades, and wholesales silver jewelry and precious stone in India. Its product portfolio includes rings, earrings, necklaces, pendants, bangles, bracelets, anklets, customized jewellery and lifestyle accessories. The company sells its products online. Silgo Retail Limited was incorporated in 2016 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 216.93,
-  "pe_ratio": 25.03,
+  "market_cap_cr": 224.64,
+  "pe_ratio": 26.7,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 51.67,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:17:48.921963",
-  "provider_reported_pb_ratio": 1.31,
-  "statements_retrieved_at": "2026-12-03T19:17:48.921963",
+  "retrieval_time": "2026-12-04T23:06:53.455886",
+  "provider_reported_pb_ratio": 1.36,
+  "statements_retrieved_at": "2026-12-04T23:06:53.455886",
   "retained_fields": []
 }

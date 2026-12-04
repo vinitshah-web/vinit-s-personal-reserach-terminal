@@ -5,8 +5,8 @@
   "industry": "Solar",
   "business_summary": "Indosolar Limited engages in the manufacturing and trading of solar photovoltaic modules in India, Europe, the United States, Middle East, and Asia. It offers solar modules, including TOPCon modules and Mono PERC technology The company was incorporated in 2005 and is based in New Delhi, India. Indosolar Limited is a subsidiary of Waaree Energies Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 810.36,
-  "pe_ratio": 6.48,
+  "market_cap_cr": 816.22,
+  "pe_ratio": 6.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 78.58,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:26:51.475347",
-  "provider_reported_pb_ratio": 2.48,
-  "statements_retrieved_at": "2026-12-03T19:26:51.475347",
+  "retrieval_time": "2026-12-04T23:17:23.520609",
+  "provider_reported_pb_ratio": 2.5,
+  "statements_retrieved_at": "2026-12-04T23:17:23.520609",
   "retained_fields": []
 }

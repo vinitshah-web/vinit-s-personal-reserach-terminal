@@ -20,7 +20,7 @@
       "period_end": "2026-03-31",
       "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
       "revenue_cr": 193.4,
-      "ebitda_cr": 7.24,
+      "ebitda_cr": 7.19,
       "net_income_cr": 5.02,
       "operating_cash_flow_cr": -2.08,
       "capex_cr": 8.42,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:16:03.741708",
+  "retrieval_time": "2026-12-04T23:04:53.015002",
   "provider_reported_pb_ratio": 1.22,
-  "statements_retrieved_at": "2026-12-03T19:16:03.741708",
+  "statements_retrieved_at": "2026-12-04T23:04:53.015002",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Hardwyn India Limited wholesales and retails architectural hardware and glass fittings, kitchen hardware, accessories, and appliances in India. It also offers aluminium and allied products. The company was formerly known as Garv Industries Limited and changed its name to Hardwyn India Limited in January 2020. Hardwyn India Limited was founded in 1965 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 629.78,
-  "pe_ratio": 54.18,
+  "market_cap_cr": 616.78,
+  "pe_ratio": 53.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.24,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:50:46.130139",
-  "provider_reported_pb_ratio": 1.48,
-  "statements_retrieved_at": "2026-12-03T18:50:46.130139",
+  "retrieval_time": "2026-12-04T22:35:47.234219",
+  "provider_reported_pb_ratio": 1.45,
+  "statements_retrieved_at": "2026-12-04T22:35:47.234219",
   "retained_fields": []
 }

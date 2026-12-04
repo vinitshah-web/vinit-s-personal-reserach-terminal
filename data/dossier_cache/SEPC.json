@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "SEPC Limited provides integrated design, engineering, procurement, construction, and project management services in India. It offers turnkey contracting solutions, including design, engineering, and construction for ferrous and non-ferrous, cement, aluminum, copper and thermal power plants, water treatment and transmission, transportation, renewable energy, cooling towers, and material handling; water and sewage treatment plants, intake wells and pump houses, underground drainage systems, water distribution, and pipe rehabilitation systems; and solar, biomass, and thermal power plants, as well as wind farms. The company also provides engineering services for mining copper, iron, coal, gold, and uranium mines which involve planning, development, and production of ore and coal; and mineral processing activities. SEPC Limited was formerly known as Shriram EPC Limited and changed its name to SEPC Limited in March 2022. The company was incorporated in 2000 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1622.04,
-  "pe_ratio": 35.92,
+  "market_cap_cr": 1597.73,
+  "pe_ratio": 35.38,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.11,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 342.322,
   "fifty_two_week_high": 10.98,
-  "fifty_two_week_low": 4.65,
+  "fifty_two_week_low": 4.57,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,12 +78,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:16:02.787223",
+  "retrieval_time": "2026-12-04T23:04:51.954553",
   "provider_reported_pb_ratio": 0.46,
-  "statements_retrieved_at": "2026-12-03T19:16:02.787223",
-  "previous_retrieval_time": "2026-12-03T17:45:53.676245",
+  "statements_retrieved_at": "2026-12-04T23:04:51.954553",
+  "previous_retrieval_time": "2026-12-03T19:16:02.787223",
   "retained_fields": [
-    "pe_ratio",
     "previous_retrieval_time"
   ]
 }

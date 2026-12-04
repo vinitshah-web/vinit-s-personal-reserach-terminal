@@ -5,14 +5,14 @@
   "industry": "Entertainment",
   "business_summary": "NDL Ventures Limited, through its subsidiaries, engages in real estate business in India. The company was formerly known as Nxtdigital Limited and changed its name to NDL Ventures Limited in April 2023. NDL Ventures Limited was incorporated in 1985 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 439.65,
-  "pe_ratio": 37.09,
+  "market_cap_cr": 450.09,
+  "pe_ratio": 37.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 17.61,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.3672,
-  "fifty_two_week_high": 140.0,
+  "fifty_two_week_high": 140.65,
   "fifty_two_week_low": 84.2,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:05:22.075954",
-  "provider_reported_pb_ratio": 7.41,
-  "statements_retrieved_at": "2026-12-03T19:05:22.075954",
+  "retrieval_time": "2026-12-04T22:52:37.721906",
+  "provider_reported_pb_ratio": 7.59,
+  "statements_retrieved_at": "2026-12-04T22:52:37.721906",
   "retained_fields": []
 }

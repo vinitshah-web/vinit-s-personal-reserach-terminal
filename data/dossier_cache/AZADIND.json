@@ -5,7 +5,7 @@
   "industry": "Steel",
   "business_summary": "Azad India Mobility Limited, together with its subsidiary, NAE Mobility Private Limited, manufactures, assembles, and trades in electric buses and coaches in India. It offers luxury, airport tarmac, special purpose, OEM, school, and STU buses, as well as city e-buses. The company was formerly known as Indian Bright Steel Company Limited and changed its name to Azad India Mobility Limited in May 2024. Azad India Mobility Limited was incorporated in 1960 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 436.63,
+  "market_cap_cr": 431.46,
   "pe_ratio": 137.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:35:59.870714",
-  "provider_reported_pb_ratio": 0.69,
-  "statements_retrieved_at": "2026-12-03T18:35:59.870714",
-  "previous_retrieval_time": "2026-12-03T16:59:47.638152",
+  "retrieval_time": "2026-12-04T22:18:51.699669",
+  "provider_reported_pb_ratio": 0.68,
+  "statements_retrieved_at": "2026-12-04T22:18:51.699669",
+  "previous_retrieval_time": "2026-12-03T18:35:59.870714",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

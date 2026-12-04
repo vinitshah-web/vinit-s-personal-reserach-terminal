@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Vikran Engineering Limited operates as an engineering, procurement, and construction company in India. It is involved in the design, engineering, procurement, construction, testing, and commissioning of high-voltage transmission lines, air-insulated and gas-insulated substations, underground EHV cables, high-voltage switching and distribution substations, as well as feeder bay augmentations, rural/remote electrification, and smart metering solutions. The company was incorporated in 2008 and is headquartered in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1337.78,
-  "pe_ratio": 16.57,
+  "market_cap_cr": 1328.76,
+  "pe_ratio": 16.46,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 135.01,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:25:49.229880",
+  "retrieval_time": "2026-12-04T23:16:11.724710",
   "provider_reported_pb_ratio": 0.38,
-  "statements_retrieved_at": "2026-12-03T19:25:49.229880",
+  "statements_retrieved_at": "2026-12-04T23:16:11.724710",
   "retained_fields": []
 }

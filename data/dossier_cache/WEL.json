@@ -5,8 +5,8 @@
   "industry": "Furnishings, Fixtures & Appliances",
   "business_summary": "Wonder Electricals Limited engages in the manufacture and supply of ceiling, exhaust, pedestal, and TPW and BLDC fans in India. The company also manufactures processes, such as in-house blade fabrication, cover and rotor machining, copper winding, surface treatment, powder coating, and assembly. In addition, it exports its products. The company was formerly known as Wonder Fibromats Limited and changed its name to Wonder Electricals Limited in December 2022. Wonder Electricals Limited was founded in 2003 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1183.29,
-  "pe_ratio": 99.21,
+  "market_cap_cr": 1179.14,
+  "pe_ratio": 96.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.28,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:27:04.618781",
-  "provider_reported_pb_ratio": 14.07,
-  "statements_retrieved_at": "2026-12-03T19:27:04.618781",
+  "retrieval_time": "2026-12-04T23:17:38.618171",
+  "provider_reported_pb_ratio": 14.02,
+  "statements_retrieved_at": "2026-12-04T23:17:38.618171",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Lodging",
   "business_summary": "Viceroy Hotels Limited engages in the hoteliering business in India. It owns and operates hotels that offer rooms, food and beverage, and banquet services under the Marriott and Courtyard by Marriott, and Marriott Executive Apartments brands. The company was formerly known as Palace Height Hotel Limited and changed its name to Viceroy Hotels Limited in December 2001. Viceroy Hotels Limited was incorporated in 1965 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1048.61,
-  "pe_ratio": 46.61,
+  "market_cap_cr": 1059.51,
+  "pe_ratio": 47.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 57.31,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:25:35.450490",
-  "provider_reported_pb_ratio": 2.38,
-  "statements_retrieved_at": "2026-12-03T19:25:35.450490",
+  "retrieval_time": "2026-12-04T23:15:55.769188",
+  "provider_reported_pb_ratio": 2.41,
+  "statements_retrieved_at": "2026-12-04T23:15:55.769188",
   "retained_fields": []
 }

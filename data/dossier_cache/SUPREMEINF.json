@@ -5,7 +5,7 @@
   "industry": "Engineering & Construction",
   "business_summary": "Supreme Infrastructure India Limited, together with its subsidiaries, engages in the engineering and construction of roads, highways, buildings, and bridges in India. The company also engages in railways, power, water-infrastructure and drainage, and other projects. In addition, it owns and operates ready mix concrete, wet mix plant, quarries, paver block unit, asphalt, crusher, and other equipment plants. The company was incorporated in 1983 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 548.71,
+  "market_cap_cr": 546.13,
   "pe_ratio": 0.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:20:39.187222",
-  "provider_reported_pb_ratio": 3.1,
-  "statements_retrieved_at": "2026-12-03T19:20:39.187222",
-  "previous_retrieval_time": "2026-12-03T17:51:13.168542",
+  "retrieval_time": "2026-12-04T23:10:12.030681",
+  "provider_reported_pb_ratio": 3.09,
+  "statements_retrieved_at": "2026-12-04T23:10:12.030681",
+  "previous_retrieval_time": "2026-12-03T19:20:39.187222",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

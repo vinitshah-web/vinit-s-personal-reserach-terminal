@@ -5,8 +5,8 @@
   "industry": "Specialty Business Services",
   "business_summary": "Gyftr Limited operates a digital gift card and instant voucher platform in India. The company offers products, such as digital gift vouchers across categories, including, dining, e-commerce, electronics, entertainment, fashion, gaming, gifting, home needs, travel, and wellness. The company was formerly known as LKP Finance Limited ad changed its name to Gyftr Limited in April 2026. Gyftr Limited was incorporated in 1984 and is based in Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1646.62,
-  "pe_ratio": 82.77,
+  "market_cap_cr": 1631.33,
+  "pe_ratio": 82.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 63.52,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:50:36.752497",
-  "provider_reported_pb_ratio": 3.38,
-  "statements_retrieved_at": "2026-12-03T18:50:36.752497",
+  "retrieval_time": "2026-12-04T22:35:36.360023",
+  "provider_reported_pb_ratio": 3.34,
+  "statements_retrieved_at": "2026-12-04T22:35:36.360023",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Patel Engineering Limited, together with its subsidiaries, provides infrastructure and construction services in India and internationally. The company operates through EPC and Real Estate segments. It undertakes construction of dams, tunnels, micro-tunnels, hydroelectric, irrigation, highways, roads, bridges, railways, refinery, real estate, and township projects. The company is also involved in residential and commercial developments, including hospitals, hotels, government buildings, railway infrastructure, and water supply schemes. Patel Engineering Limited was incorporated in 1949 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2382.84,
-  "pe_ratio": 8.46,
+  "market_cap_cr": 2341.78,
+  "pe_ratio": 8.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 46.25,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:08:42.232922",
-  "provider_reported_pb_ratio": 0.54,
-  "statements_retrieved_at": "2026-12-03T19:08:42.232922",
+  "retrieval_time": "2026-12-04T22:56:27.294576",
+  "provider_reported_pb_ratio": 0.53,
+  "statements_retrieved_at": "2026-12-04T22:56:27.294576",
   "retained_fields": []
 }

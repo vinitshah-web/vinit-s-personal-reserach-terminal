@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Wanbury Limited manufactures and sells formulations and active pharmaceutical ingredients (API) in India and internationally. It offers formulations for anti-infectives, pain and analgesics, gastroenterology, rheumatology, respiratory, gynecology, and central nervous system, as well as for vitamins, minerals, and nutrition. The company also provides API products for antidiabetics, antidepressants, anti-histaminic, anaesthetic, anti-inflammatory, anti-coagulant, GERD, and gastric ulcer therapy, as well as antitussives and analgesics. Its API portfolio includes Metformin Hcl, Sertraline Hcl, Tramadol Hcl, Mefenamic Acid, Metformin Hcl DC, Diphenhydramine Citrate, Paroxetine, Diphenhydramine Hcl, and Anaesthetic API. The company was founded in 1988 and is headquartered in Navi Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 669.93,
-  "pe_ratio": 13.56,
+  "market_cap_cr": 650.8,
+  "pe_ratio": 13.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 58.45,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:26:56.732715",
-  "provider_reported_pb_ratio": 3.28,
-  "statements_retrieved_at": "2026-12-03T19:26:56.732715",
+  "retrieval_time": "2026-12-04T23:17:29.732916",
+  "provider_reported_pb_ratio": 3.18,
+  "statements_retrieved_at": "2026-12-04T23:17:29.732916",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Medical Care Facilities",
   "business_summary": "Nephrocare Health Services Limited provides dialysis healthcare services through a chain of kidney care clinics and dialysis centers in India, Uzbekistan, Nepal, and the Philippines. It provides In-clinic dialysis, dialysis on call, home hemodialysis, holiday dialysis, and dialysis on wheels services. The company was incorporated in 2009 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6893.06,
-  "pe_ratio": 53.79,
+  "market_cap_cr": 6862.79,
+  "pe_ratio": 53.56,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 118.43,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:05:32.762869",
-  "provider_reported_pb_ratio": 5.77,
-  "statements_retrieved_at": "2026-12-03T19:05:32.762869",
+  "retrieval_time": "2026-12-04T22:52:49.427479",
+  "provider_reported_pb_ratio": 5.74,
+  "statements_retrieved_at": "2026-12-04T22:52:49.427479",
   "retained_fields": []
 }

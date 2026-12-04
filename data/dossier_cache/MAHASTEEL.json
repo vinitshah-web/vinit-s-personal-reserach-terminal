@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Mahamaya Steel Industries Limited engages in the manufacture and sale of steel structures products in India. The company provides I-beams, channels, angles, H-beams, flats, railway sleepers, rounds, squares, billets, blooms, strips, joists, girders, and other related products for construction, automobile, railway, and power industries. The company was formerly known as Rajesh Strips Limited and changed its name to Mahamaya Steel Industries Limited in 2009. Mahamaya Steel Industries Limited was incorporated in 1988 and is based in Raipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2174.76,
-  "pe_ratio": 218.01,
+  "market_cap_cr": 2099.82,
+  "pe_ratio": 196.27,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 99.18,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:00:43.677609",
-  "provider_reported_pb_ratio": 13.34,
-  "statements_retrieved_at": "2026-12-03T19:00:43.677609",
+  "retrieval_time": "2026-12-04T22:47:19.766047",
+  "provider_reported_pb_ratio": 12.88,
+  "statements_retrieved_at": "2026-12-04T22:47:19.766047",
   "retained_fields": []
 }

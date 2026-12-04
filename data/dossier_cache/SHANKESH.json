@@ -5,15 +5,15 @@
   "industry": "Luxury Goods",
   "business_summary": "Shankesh Jewellers Limited provides handcrafted gold jewelry products and customization services in India. The company provides wholesale trade of 22-karat and 18-karat gold jewellery, including bangles, bridal jewellery, chokers, jhumkas, long and short necklace sets, mangal sutras, rings, and combined jewellery set in categories, such as antique, semi-antique, Calcutta, temple, gheru polish, and yellow/rhodium/rose gold jewellery. The company serves corporate jewellery brands and independent retailers, catering to their needs for weddings, festivals, and daily wear. The company was formerly known as Shankesh Jewellers Private Limited and changed its name to Shankesh Jewellers Limited in April 2025. The company was founded in 1987 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1065.68,
-  "pe_ratio": 7.13,
+  "market_cap_cr": 1055.39,
+  "pe_ratio": 7.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 41.0,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 14.7031,
   "fifty_two_week_high": 115.9,
-  "fifty_two_week_low": 71.4,
+  "fifty_two_week_low": 71.33,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:16:33.043197",
-  "provider_reported_pb_ratio": 1.77,
-  "statements_retrieved_at": "2026-12-03T19:16:33.043197",
+  "retrieval_time": "2026-12-04T23:05:27.160932",
+  "provider_reported_pb_ratio": 1.75,
+  "statements_retrieved_at": "2026-12-04T23:05:27.160932",
   "retained_fields": []
 }

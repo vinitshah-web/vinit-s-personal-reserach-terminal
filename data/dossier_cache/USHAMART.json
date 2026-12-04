@@ -5,13 +5,13 @@
   "industry": "Steel",
   "business_summary": "Usha Martin Limited, together with its subsidiaries, manufactures and sells steel wires, strands, wire ropes, wire drawing and allied machine, cord, and related accessories in India and internationally. The company offers wire ropes, including crane, mining, elevator, oil and offshore, fishing, general engineering, aerial transportation, structural, and forestry ropes, as well as conveyor cords. It also provides spring, welding, fencing, ACSR, needle, mesh, fishhook, CHQ, spoke, and brush wires; LRPC strands comprising compacted, indented, un-bonded polymer coated, and bonded polymer LRPC strands; and wire drawing, tabular stranding, planetary stranding, bunching, and wire treatment machines. In addition, the company offers pre-tensioning, and post-tensioning solutions; prestressing solutions; and optical fiber, aerial cables, micro ducts, hybrid category, FTTH/drop, aerial copper, duct copper, and jelly filled copper cables. It serves engineering, construction, infrastructure and structural, oil and offshore, crane, auto, elevator, utilities, mining, and fishing industries. The company was formerly known as Usha Beltron Limited and changed its name to Usha Martin Limited in May 2003. The company was founded in 1960 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 13764.99,
-  "pe_ratio": 25.75,
+  "market_cap_cr": 13691.92,
+  "pe_ratio": 25.62,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 108.47,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 30.4401,
+  "shares_outstanding_cr": 30.44,
   "fifty_two_week_high": 542.6,
   "fifty_two_week_low": 380.0,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:24:42.781210",
-  "provider_reported_pb_ratio": 4.17,
-  "statements_retrieved_at": "2026-12-03T19:24:42.781210",
+  "retrieval_time": "2026-12-04T23:14:53.774188",
+  "provider_reported_pb_ratio": 4.15,
+  "statements_retrieved_at": "2026-12-04T23:14:53.774188",
   "retained_fields": []
 }

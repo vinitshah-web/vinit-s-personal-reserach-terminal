@@ -5,14 +5,14 @@
   "industry": "Biotechnology",
   "business_summary": "Anthem Biosciences Limited operates as a contract research, development, and manufacturing organization in India, rest of Asia, North America, Europe, and internationally. It operates in two segments: Contract Manufacturing, Development & Discovery Services; and Speciality Ingredients. The company offers contract research development and manufacturing services, such as end-to-end services across the new chemical entity and new biological entity lifecycles, as well as engages in contract research, development, and manufacturing of development batches of molecules used for clinical trials up to commercial manufacturing for small molecules and biologics. It also manufactures and sells specialized fermentation-based active pharmaceutical ingredients, including probiotics, enzymes, peptides, nutritional actives, vitamin analogues, and biosimilars. The company was incorporated in 2006 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 57541.85,
-  "pe_ratio": 94.37,
+  "market_cap_cr": 58742.16,
+  "pe_ratio": 96.34,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 58.18,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 56.3528,
-  "fifty_two_week_high": 1042.8,
+  "fifty_two_week_high": 1048.9,
   "fifty_two_week_low": 579.15,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:33:34.031860",
-  "provider_reported_pb_ratio": 17.55,
-  "statements_retrieved_at": "2026-12-03T18:33:34.031860",
+  "retrieval_time": "2026-12-04T22:16:01.331283",
+  "provider_reported_pb_ratio": 17.92,
+  "statements_retrieved_at": "2026-12-04T22:16:01.331283",
   "retained_fields": []
 }

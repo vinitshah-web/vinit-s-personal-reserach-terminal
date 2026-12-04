@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Rana Sugars Limited engages in the manufacture of sugar, ethanol, and co-generation of power in India. It operates through three segments: Sugar Manufacturing, Ethanol/ENA Manufacturing, and Power Generation. The company offers sugar, molasses, and bagasse. It also provides ethanol, liquor, and various grades of alcohol, such as rectified spirit and potable grade extra neutral alcohol. In addition, the company generates the power from by-products bagasse of sugar. Further, it offers sugar beet pulp as cattle and poultry feed. The company was incorporated in 1991 and is based in Chandigarh, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 191.19,
-  "pe_ratio": 11.86,
+  "market_cap_cr": 203.78,
+  "pe_ratio": 13.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 36.11,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:12:06.402970",
-  "provider_reported_pb_ratio": 0.34,
-  "statements_retrieved_at": "2026-12-03T19:12:06.402970",
+  "retrieval_time": "2026-12-04T23:00:17.510202",
+  "provider_reported_pb_ratio": 0.37,
+  "statements_retrieved_at": "2026-12-04T23:00:17.510202",
   "retained_fields": []
 }

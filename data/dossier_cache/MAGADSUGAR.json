@@ -5,14 +5,14 @@
   "industry": "Confectioners",
   "business_summary": "Magadh Sugar & Energy Limited manufactures and sells sugar and its by-products in India and internationally. It operates in three segments: Sugar, Distillery, and Co-Generation. The company offers white crystal sugar, ethanol, industrial spirits, and bio-compost; and by-products, including molasses and press-mud. It also generates and transmits bagasse-based power. The company exports its products. Magadh Sugar & Energy Limited was founded in 1932 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 844.72,
-  "pe_ratio": 12.45,
+  "market_cap_cr": 883.76,
+  "pe_ratio": 14.22,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 605.22,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.4092,
-  "fifty_two_week_high": 634.95,
+  "fifty_two_week_high": 643.85,
   "fifty_two_week_low": 417.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:00:39.463372",
-  "provider_reported_pb_ratio": 0.99,
-  "statements_retrieved_at": "2026-12-03T19:00:39.463372",
+  "retrieval_time": "2026-12-04T22:47:15.098824",
+  "provider_reported_pb_ratio": 1.04,
+  "statements_retrieved_at": "2026-12-04T22:47:15.098824",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Somi Conveyor Beltings Limited manufactures and sells industrial conveyor belts in India. It offers general purpose, heat resistance, fire resistance, oil resistance, and steel cord conveyor belts; pipe conveyor belts; and combination of fabric belt and steel wires belt for cut resistance. It serves mining, cement, steel, power generation, and other heavy industries. The company was incorporated in 2000 and is based in Jodhpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 90.05,
-  "pe_ratio": 20.69,
+  "market_cap_cr": 88.2,
+  "pe_ratio": 20.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 70.81,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.178,
-  "fifty_two_week_high": 151.97,
+  "fifty_two_week_high": 138.87,
   "fifty_two_week_low": 71.41,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:18:53.986782",
-  "provider_reported_pb_ratio": 1.05,
-  "statements_retrieved_at": "2026-12-03T19:18:53.986782",
+  "retrieval_time": "2026-12-04T23:08:10.548109",
+  "provider_reported_pb_ratio": 1.02,
+  "statements_retrieved_at": "2026-12-04T23:08:10.548109",
   "retained_fields": []
 }

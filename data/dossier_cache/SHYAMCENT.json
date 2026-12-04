@@ -5,14 +5,14 @@
   "industry": "Steel",
   "business_summary": "Shyam Century Ferrous Limited does not have significant operations. It was previously engaged in the manufacturing and sale of ferro alloys. Shyam Century Ferrous Limited was incorporated in 2011 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 99.93,
+  "market_cap_cr": 100.78,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 7.29,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 21.2173,
-  "fifty_two_week_high": 7.03,
+  "fifty_two_week_high": 7.0,
   "fifty_two_week_low": 3.68,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:17:30.653791",
+  "retrieval_time": "2026-12-04T23:06:32.742941",
   "provider_reported_pb_ratio": 0.65,
-  "statements_retrieved_at": "2026-12-03T19:17:30.653791",
+  "statements_retrieved_at": "2026-12-04T23:06:32.742941",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Packaged Foods",
   "business_summary": "McLeod Russel India Limited, together with its subsidiaries, engages in the cultivation and production, and sale of tea in India, the United Kingdom, and Europe. It operates tea estates and blending units. The company was founded in 1869 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 421.79,
+  "market_cap_cr": 407.38,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T19:01:58.603599",
-  "provider_reported_pb_ratio": -28.5,
-  "statements_retrieved_at": "2026-12-03T19:01:58.603599",
+  "retrieval_time": "2026-12-04T22:48:44.661484",
+  "provider_reported_pb_ratio": -27.52,
+  "statements_retrieved_at": "2026-12-04T22:48:44.661484",
   "retained_fields": []
 }

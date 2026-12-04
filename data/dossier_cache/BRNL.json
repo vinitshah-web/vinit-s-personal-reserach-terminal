@@ -5,7 +5,7 @@
   "industry": "Infrastructure Operations",
   "business_summary": "Bharat Road Network Limited operates as a Build Operate-Transfer (BOT) company that owns, designs, develops, builds, operates, and transfers road and related services in India. It also engages in the development, implementation, operation, and maintenance of road and highway projects. In addition, the company provides project development and implementation; tolling operation and maintenance; highway management and development; claim and contracts management; and advisory and project management services, including construction supervision/debt syndication. The company was incorporated in 2006 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 122.57,
+  "market_cap_cr": 120.89,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-03T18:38:52.059990",
+  "retrieval_time": "2026-12-04T22:22:09.887839",
   "provider_reported_pb_ratio": 0.17,
-  "statements_retrieved_at": "2026-12-03T18:38:52.059990",
+  "statements_retrieved_at": "2026-12-04T22:22:09.887839",
   "retained_fields": []
 }
