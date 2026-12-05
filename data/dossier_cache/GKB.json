@@ -6,7 +6,7 @@
   "business_summary": "GKB Ophthalmics Limited engages in the manufacture and sale of unfinished ophthalmic lenses in India and internationally. It offers semifinished organic lenses, such as single vision, bifocal, and progressive. The company was incorporated in 1981 and is based in Mapusa, India.",
   "business_summary_reason": null,
   "market_cap_cr": 26.21,
-  "pe_ratio": 11.38,
+  "pe_ratio": 11.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 109.11,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:32:51.528081",
+  "retrieval_time": "2026-12-04T23:56:00.559512",
   "provider_reported_pb_ratio": 0.48,
-  "statements_retrieved_at": "2026-12-04T22:32:51.528081",
+  "statements_retrieved_at": "2026-12-04T23:56:00.559512",
   "retained_fields": []
 }

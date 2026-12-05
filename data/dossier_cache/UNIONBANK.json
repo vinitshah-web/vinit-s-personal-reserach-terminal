@@ -6,7 +6,7 @@
   "business_summary": "Union Bank of India provides banking products and services in India. It operates in four segments: Treasury Operations, Retail Banking Operations, Corporate and Wholesale Banking, and Other Banking Operations. The company provides its products and services to individuals, commercial enterprises, large corporates, public bodies, and institutional customers. Union Bank of India was incorporated in 1919 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 159519.46,
-  "pe_ratio": 7.13,
+  "pe_ratio": 7.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 186.92,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T23:14:34.246980",
+  "retrieval_time": "2026-12-05T00:41:25.661504",
   "provider_reported_pb_ratio": 1.12,
-  "statements_retrieved_at": "2026-12-04T23:14:34.246980",
+  "statements_retrieved_at": "2026-12-05T00:41:25.661504",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Real Estate - Diversified",
   "business_summary": "Unitech Limited together with its subsidiaries, engages in the real estate development and related activities in India. It is also involved in property management, hospitality, and investment businesses, as well as construction and allied services. The company was incorporated in 1971 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1169.49,
+  "market_cap_cr": 1161.64,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,13 +93,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T23:14:38.702088",
+  "retrieval_time": "2026-12-05T00:41:31.092974",
   "provider_reported_pb_ratio": -0.11,
-  "statements_retrieved_at": "2026-12-04T23:14:38.702088",
-  "previous_retrieval_time": "2026-12-03T19:24:29.690873",
+  "statements_retrieved_at": "2026-12-05T00:41:31.092974",
+  "previous_retrieval_time": "2026-12-04T23:14:38.702088",
   "retained_fields": [
-    "market_cap_cr",
-    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

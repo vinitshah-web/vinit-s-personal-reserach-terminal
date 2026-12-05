@@ -6,7 +6,7 @@
   "business_summary": "BIL Vyapar Limited does not have significant operations. Previously, it was engaged in the provision of media and publication services. The company was formerly known as Binani Industries Limited and changed its name to BIL Vyapar Limited in June 2025. BIL Vyapar Limited was founded in 1872 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 13.86,
-  "pe_ratio": 34.0,
+  "pe_ratio": 31.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -56.27,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:21:03.919092",
+  "retrieval_time": "2026-12-04T23:43:08.216983",
   "provider_reported_pb_ratio": -0.08,
-  "statements_retrieved_at": "2026-12-04T22:21:03.919092",
+  "statements_retrieved_at": "2026-12-04T23:43:08.216983",
   "retained_fields": []
 }

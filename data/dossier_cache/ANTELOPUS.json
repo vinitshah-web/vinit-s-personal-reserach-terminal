@@ -6,7 +6,7 @@
   "business_summary": "Antelopus Selan Energy Limited engages in oil and gas exploration and production. The company is based in Gurugram, India. Antelopus Selan Energy Limited operates as a subsidiary of Blackbuck Energy Investments Limited.",
   "business_summary_reason": null,
   "market_cap_cr": 2954.12,
-  "pe_ratio": 16.61,
+  "pe_ratio": 16.38,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 217.58,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:15:58.797223",
+  "retrieval_time": "2026-12-04T23:37:40.406997",
   "provider_reported_pb_ratio": 3.85,
-  "statements_retrieved_at": "2026-12-04T22:15:58.797223",
+  "statements_retrieved_at": "2026-12-04T23:37:40.406997",
   "retained_fields": []
 }

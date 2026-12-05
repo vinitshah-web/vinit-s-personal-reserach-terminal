@@ -6,7 +6,7 @@
   "business_summary": "HB Portfolio Limited invests and deals in securities and commodities in India. The company operates in two segments, Financial Services and Commodities Trading. The company was formerly known as HB Stockholdings Limited and changed its name to HB Portfolio Limited in February 1997. HB Portfolio Limited was incorporated in 1994 and is based in Gurugram, India.",
   "business_summary_reason": null,
   "market_cap_cr": 62.58,
-  "pe_ratio": 16.85,
+  "pe_ratio": 18.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 256.31,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:36:01.526306",
+  "retrieval_time": "2026-12-04T23:59:23.950801",
   "provider_reported_pb_ratio": 0.23,
-  "statements_retrieved_at": "2026-12-04T22:36:01.526306",
+  "statements_retrieved_at": "2026-12-04T23:59:23.950801",
   "retained_fields": []
 }

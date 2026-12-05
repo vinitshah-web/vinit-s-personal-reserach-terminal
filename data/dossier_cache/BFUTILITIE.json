@@ -6,7 +6,7 @@
   "business_summary": "BF Utilities Limited, together with its subsidiaries, engages in the infrastructure business in India. The company develops the Bangalore Mysore Infrastructure Corridor Project and operates a 30 kilometers bypass road connecting the twin cities of Hubli and Dharwad in North Karnataka. In addition, the company involved in electricity generation through windmills. The company was incorporated in 2000 and is based in Pune, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1726.68,
-  "pe_ratio": 12.6,
+  "pe_ratio": 12.05,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 93.36,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:20:39.738275",
+  "retrieval_time": "2026-12-04T23:42:40.616167",
   "provider_reported_pb_ratio": 4.91,
-  "statements_retrieved_at": "2026-12-04T22:20:39.738275",
+  "statements_retrieved_at": "2026-12-04T23:42:40.616167",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "Sunteck Realty Limited, together with its subsidiaries, engages in real estate construction and development in India. The company develops residential, office spaces, commercial and retail, and mixed-use properties under the Signature Island, Signia Isles, Signia Pearl, Sunteck Crescent Park, Sunteck Sky Park, Sunteck City, Sunteck World, and Sunteck Beach Residence names. It also leases real estate properties and provides incidental services. The company was incorporated in 1981 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 4884.7,
-  "pe_ratio": 21.97,
+  "pe_ratio": 21.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 251.57,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T23:10:02.439574",
+  "retrieval_time": "2026-12-05T00:36:32.540443",
   "provider_reported_pb_ratio": 1.32,
-  "statements_retrieved_at": "2026-12-04T23:10:02.439574",
+  "statements_retrieved_at": "2026-12-05T00:36:32.540443",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "HDFC Life Insurance Company Limited engages in the provision of individual and group insurance solutions in India. It offers insurance and investment products, such as protection, pension, savings, investment, annuity, and health, as well as term, investment, life insurance, and NRI plans. The company was formerly known as HDFC Standard Life Insurance Company Limited changed its name to HDFC Life Insurance Company Limited in January 2019. HDFC Life Insurance Company Limited was incorporated in 2000 and is headquartered in Mumbai, India. HDFC Life Insurance Company Limited operates as a subsidiary of HDFC Bank Limited.",
   "business_summary_reason": null,
   "market_cap_cr": 125095.58,
-  "pe_ratio": 62.26,
+  "pe_ratio": 60.81,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 87.33,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:36:15.076452",
+  "retrieval_time": "2026-12-04T23:59:39.673676",
   "provider_reported_pb_ratio": 6.59,
-  "statements_retrieved_at": "2026-12-04T22:36:15.076452",
+  "statements_retrieved_at": "2026-12-04T23:59:39.673676",
   "retained_fields": []
 }

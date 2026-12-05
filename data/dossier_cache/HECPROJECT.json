@@ -6,7 +6,7 @@
   "business_summary": "HEC Infra Projects Limited provides engineering, procurement, and construction for electro-mechanical projects in India. The company offers end-to-end services, such as design, supply, installation, and commissioning of overhead transmission lines, substations, underground cable lying, switchyard, water pumping stations, lighting systems, industrial and commercial electrification, solar PV plants, battery energy storage system, and mini/micro grid solar projects. It serves steel, chemical, cement, refineries, petrochemicals, gas and oil sector, textile, pharmaceuticals, power-generation plants, ports, commercial centers, banks, malls, multiplexes, call centers, software park, and SEZ industries. HEC Infra Projects Limited was founded in 1986 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": 111.1,
-  "pe_ratio": 8.81,
+  "pe_ratio": 8.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 64.03,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:36:44.415170",
+  "retrieval_time": "2026-12-05T00:00:12.963681",
   "provider_reported_pb_ratio": 1.6,
-  "statements_retrieved_at": "2026-12-04T22:36:44.415170",
+  "statements_retrieved_at": "2026-12-05T00:00:12.963681",
   "retained_fields": []
 }

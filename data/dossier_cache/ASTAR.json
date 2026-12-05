@@ -6,7 +6,7 @@
   "business_summary": "Asian Star Company Limited manufactures and sells diamond jewelry worldwide. It operates through two segments, Diamonds and Jewellery. The company provides generic, certified, mine-origin programme, and special-cut diamonds. In addition, it offers cocktail, European fashion, Indian fashion, men's, petite bridals, wedding, and ceramic indulgence jewellery. Further, it provides various cut and polished diamonds, and diamond studded jewelry. The company retails diamond jewelry through its jewellery boutique. Asian Star Company Limited was founded in 1971 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1037.08,
-  "pe_ratio": 29.71,
+  "pe_ratio": 29.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1055.69,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T22:17:43.718819",
+  "retrieval_time": "2026-12-04T23:39:32.805950",
   "provider_reported_pb_ratio": 0.61,
-  "statements_retrieved_at": "2026-12-04T22:17:43.718819",
+  "statements_retrieved_at": "2026-12-04T23:39:32.805950",
   "retained_fields": []
 }

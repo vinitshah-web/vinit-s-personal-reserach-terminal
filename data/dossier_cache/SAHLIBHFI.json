@@ -6,7 +6,7 @@
   "business_summary": "Shalibhadra Finance Limited operates as an asset finance company in India. The company offers new and used two-wheeler, used three/four-wheeler, auto rickshaw, cars, property, and consumer durable loans. It sells its products through its branches. The company serves the salaried class, agriculturists, and self-employed customers in the rural, semi-urban, and other under banked areas of Gujarat, Maharashtra, Madhya Pradesh, and Rajasthan. Shalibhadra Finance Limited was incorporated in 1992 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 266.23,
-  "pe_ratio": 13.38,
+  "pe_ratio": 11.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 59.25,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-04T23:02:52.551128",
+  "retrieval_time": "2026-12-05T00:28:44.192158",
   "provider_reported_pb_ratio": 1.45,
-  "statements_retrieved_at": "2026-12-04T23:02:52.551128",
+  "statements_retrieved_at": "2026-12-05T00:28:44.192158",
   "retained_fields": []
 }
