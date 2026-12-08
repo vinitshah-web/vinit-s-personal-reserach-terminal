@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "CCL Products (India) Limited engages in the production, trading, and distribution of coffee and related products in India. The company offers filter, premix, instant, and flavored coffee, including spray dried coffee powder and agglomerated coffee, freeze dried coffee, freeze concentrated liquid coffee, roast and ground coffee, and roasted coffee beans under the Continental brand. It also exports its products. The company was incorporated in 1961 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 13185.08,
-  "pe_ratio": 28.56,
+  "market_cap_cr": 13395.09,
+  "pe_ratio": 29.02,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 199.46,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T03:58:15.047062",
-  "provider_reported_pb_ratio": 4.96,
-  "statements_retrieved_at": "2026-12-08T03:58:15.047062",
+  "retrieval_time": "2026-12-08T05:37:40.175342",
+  "provider_reported_pb_ratio": 5.04,
+  "statements_retrieved_at": "2026-12-08T05:37:40.175342",
   "retained_fields": []
 }

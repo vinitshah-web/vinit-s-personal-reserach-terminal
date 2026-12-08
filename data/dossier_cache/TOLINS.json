@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Tolins Tyres Limited manufactures and sells tyres and tread rubber in India. It offers two-three-wheeler, light commercial vehicle, and agricultural tyres; precured tread rubber; and retreading products, including bonding gums, curing bag, camel back - conventional rubber, vulcanizing solutions, cushion gum, repair materials, and others. The company also exports its products in Middle East, East Africa, Jordan, Kenya, and Egypt. Tolins Tyres Limited was founded in 1982 and is based in Aluva, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 326.5,
-  "pe_ratio": 10.14,
+  "market_cap_cr": 327.33,
+  "pe_ratio": 10.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 94.45,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:41:24.517861",
-  "provider_reported_pb_ratio": 0.87,
-  "statements_retrieved_at": "2026-12-08T04:41:24.517861",
+  "retrieval_time": "2026-12-08T06:20:32.964170",
+  "provider_reported_pb_ratio": 0.88,
+  "statements_retrieved_at": "2026-12-08T06:20:32.964170",
   "retained_fields": []
 }

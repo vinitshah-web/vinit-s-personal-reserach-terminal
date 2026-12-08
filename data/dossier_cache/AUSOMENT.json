@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "AuSom Enterprise Limited operates as a trading company in India. It trades in commodities, bullions, gold jewelry, diamonds, derivatives, shares and securities, and units of mutual funds; manufactures and sells gold bars; and generates and distributes electric power through solar or wind power and other energy generation plant. The company was formerly known as Core Emballage Limited. AuSom Enterprise Limited was incorporated in 1984 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 189.35,
-  "pe_ratio": 7.08,
+  "market_cap_cr": 183.78,
+  "pe_ratio": 6.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 134.57,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T03:54:08.257661",
-  "provider_reported_pb_ratio": 1.03,
-  "statements_retrieved_at": "2026-12-08T03:54:08.257661",
+  "retrieval_time": "2026-12-08T05:33:35.555438",
+  "provider_reported_pb_ratio": 1.0,
+  "statements_retrieved_at": "2026-12-08T05:33:35.555438",
   "retained_fields": []
 }

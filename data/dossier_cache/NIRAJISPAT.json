@@ -5,8 +5,8 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Niraj Ispat Industries Limited manufactures and sells polyester buttons in two or four thread holes in India. Its products are used in dresses, sweaters, pouches, and shirts. Niraj Ispat Industries Limited was incorporated in 1985 and is based in Ghaziabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 15.84,
-  "pe_ratio": 10.32,
+  "market_cap_cr": 15.78,
+  "pe_ratio": 10.28,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": null,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:24:46.642220",
+  "retrieval_time": "2026-12-08T06:03:58.426908",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-08T04:24:46.642220",
+  "statements_retrieved_at": "2026-12-08T06:03:58.426908",
   "retained_fields": []
 }

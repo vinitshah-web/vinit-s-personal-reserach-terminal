@@ -5,7 +5,7 @@
   "industry": "Farm Products",
   "business_summary": "Shanti Overseas (India) Limited engages in the processing and trading of agri commodities in India. The company was founded in 2004 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6.55,
+  "market_cap_cr": 6.42,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:34:48.614073",
-  "provider_reported_pb_ratio": 1.64,
-  "statements_retrieved_at": "2026-12-08T04:34:48.614073",
+  "retrieval_time": "2026-12-08T06:14:00.265316",
+  "provider_reported_pb_ratio": 1.6,
+  "statements_retrieved_at": "2026-12-08T06:14:00.265316",
   "retained_fields": []
 }

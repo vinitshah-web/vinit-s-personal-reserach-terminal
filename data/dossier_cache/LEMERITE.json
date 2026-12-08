@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Le Merite Exports Limited, together with its subsidiaries, engages in the manufacturing, purchase, and sale of textile in India and internationally. It offers cotton, cotton blended, and synthetic yarns; greige and finished fabrics; and weaving job units, such as machinery details. The company was incorporated in 2003 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 68.43,
+  "market_cap_cr": 68.31,
   "pe_ratio": 117.23,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:17:41.761833",
-  "provider_reported_pb_ratio": 1.8,
-  "statements_retrieved_at": "2026-12-08T04:17:41.761833",
-  "previous_retrieval_time": "2026-12-05T00:09:56.925473",
+  "retrieval_time": "2026-12-08T05:56:56.711735",
+  "provider_reported_pb_ratio": 1.79,
+  "statements_retrieved_at": "2026-12-08T05:56:56.711735",
+  "previous_retrieval_time": "2026-12-08T04:17:41.761833",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

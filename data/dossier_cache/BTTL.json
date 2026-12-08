@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Bhilwara Technical Textiles Limited engages in the trading of yarns in India, Europe, Africa, Far East, and Southeast Asia. It trades in cotton raw white, cotton dyed, and cotton m\u00e9lange yarns. The company was incorporated in 2007 and is headquartered in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 210.14,
+  "market_cap_cr": 220.42,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T03:57:42.709620",
-  "provider_reported_pb_ratio": 1.38,
-  "statements_retrieved_at": "2026-12-08T03:57:42.709620",
+  "retrieval_time": "2026-12-08T05:37:07.440837",
+  "provider_reported_pb_ratio": 1.45,
+  "statements_retrieved_at": "2026-12-08T05:37:07.440837",
   "retained_fields": []
 }

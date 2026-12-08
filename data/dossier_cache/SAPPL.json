@@ -5,8 +5,8 @@
   "industry": "Paper & Paper Products",
   "business_summary": "Shree Ajit Pulp and Paper Limited manufactures and sells kraft paper in India. The company offers multilayer test liner and test liner paper used as packaging material for making corrugated boxes, paper carry bags, paper food boxes, reel wraps, duplex cartons, and corrugated small e-flute. It serves textiles, automobiles, appliances and consumer durables, retail, logistics, foods and beverages, fruits and vegetables, and pharmaceutical industries. Shree Ajit Pulp and Paper Limited was incorporated in 1995 and is based in Vapi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 278.78,
-  "pe_ratio": 8.5,
+  "market_cap_cr": 291.76,
+  "pe_ratio": 8.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 331.03,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:33:10.155093",
-  "provider_reported_pb_ratio": 0.95,
-  "statements_retrieved_at": "2026-12-08T04:33:10.155093",
+  "retrieval_time": "2026-12-08T06:12:21.650933",
+  "provider_reported_pb_ratio": 0.99,
+  "statements_retrieved_at": "2026-12-08T06:12:21.650933",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Integrated Freight & Logistics",
   "business_summary": "Western Carriers (India) Limited provides logistics and allied services in India. The company provides single window logistics, multi-modal transportation, rail, road, cargo handling, custom house agency, and ocean and air freight services, as well as labelling, product packaging, customs clearance, stevedoring, palletizing, fumigation, pre-shipment inspection, and containerization services. It also operates warehouse/redistribution centers. Western Carriers (India) Limited was founded in 1972 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 769.66,
-  "pe_ratio": 20.4,
+  "market_cap_cr": 763.95,
+  "pe_ratio": 20.76,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.94,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:45:12.529737",
-  "provider_reported_pb_ratio": 0.87,
-  "statements_retrieved_at": "2026-12-08T04:45:12.529737",
+  "retrieval_time": "2026-12-08T06:24:21.994722",
+  "provider_reported_pb_ratio": 0.86,
+  "statements_retrieved_at": "2026-12-08T06:24:21.994722",
   "retained_fields": []
 }

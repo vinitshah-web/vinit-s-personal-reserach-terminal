@@ -5,8 +5,8 @@
   "industry": "Real Estate Services",
   "business_summary": "Landmark Property Development Company Limited engages in the real estate development business in India. It also offers advisory and consultancy services. The company was formerly known as Konark Minerals Limited and changed its name to Landmark Property Development Company Limited in January 2008. Landmark Property Development Company Limited was incorporated in 1976 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 75.93,
-  "pe_ratio": 8.71,
+  "market_cap_cr": 74.72,
+  "pe_ratio": 8.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 3.53,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:18:34.790058",
-  "provider_reported_pb_ratio": 1.6,
-  "statements_retrieved_at": "2026-12-08T04:18:34.790058",
+  "retrieval_time": "2026-12-08T05:57:48.425928",
+  "provider_reported_pb_ratio": 1.58,
+  "statements_retrieved_at": "2026-12-08T05:57:48.425928",
   "retained_fields": []
 }

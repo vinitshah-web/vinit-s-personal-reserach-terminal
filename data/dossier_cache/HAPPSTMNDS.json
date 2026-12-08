@@ -5,8 +5,8 @@
   "industry": "Information Technology Services",
   "business_summary": "Happiest Minds Technologies Limited, together with its subsidiaries, provides information technology (IT) solutions and services in India, the Americas, Australia, Europe, Asia, the Middle East, and Africa. It operates in three segments: Infrastructure Management and Security Services (IMSS); Product and Digital Engineering Services (PDES); and Generative AI Business Services (GBS). The IMSS segment provides end-to-end infrastructure and security solutions comprising advisory, transformation, managed and hosted services, and secure intelligence solutions with specialization in cloud, virtualization and mobility across a multitude of industry verticals and geographies. Its PDES segment provides platform development, device engineering, quality assurance, experience engineering, and technology acceleration for enterprises and digital natives. The GBS Services segment offers process automation services, workflow optimization services, and predictive analysis services to integrate Generative AI into business processes. Happiest Minds Technologies Limited was incorporated in 2011 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4483.82,
-  "pe_ratio": 19.47,
+  "market_cap_cr": 4471.8,
+  "pe_ratio": 19.41,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 118.81,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:09:09.114952",
-  "provider_reported_pb_ratio": 2.51,
-  "statements_retrieved_at": "2026-12-08T04:09:09.114952",
+  "retrieval_time": "2026-12-08T05:48:28.511887",
+  "provider_reported_pb_ratio": 2.5,
+  "statements_retrieved_at": "2026-12-08T05:48:28.511887",
   "retained_fields": []
 }

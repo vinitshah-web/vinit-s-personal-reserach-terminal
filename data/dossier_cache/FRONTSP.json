@@ -5,8 +5,8 @@
   "industry": "Metal Fabrication",
   "business_summary": "Frontier Springs Limited engages in the production and sale of L.H.B. springs, hot coiled compression springs, air springs, and forging items in India. Its forging products include anti-roll bar assemblies, screw couplings, draft gear assemblies, hangers, knuckle throwers, top followers, wedge, and brake blocks. The company also offers air spring suspension systems. It serves railways, wagons, locomotives, carriages, coaches, heavy engineering industries, and original earth mover equipment manufacturers. Frontier Springs Limited was incorporated in 1981 and is based in Kanpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1794.31,
-  "pe_ratio": 26.94,
+  "market_cap_cr": 1786.39,
+  "pe_ratio": 26.82,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 185.06,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:05:43.133704",
-  "provider_reported_pb_ratio": 8.21,
-  "statements_retrieved_at": "2026-12-08T04:05:43.133704",
+  "retrieval_time": "2026-12-08T05:45:04.845870",
+  "provider_reported_pb_ratio": 8.17,
+  "statements_retrieved_at": "2026-12-08T05:45:04.845870",
   "retained_fields": []
 }

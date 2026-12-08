@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Manba Finance Limited, a non-banking finance company, provides financial solutions in India. The company offers new two and three-wheeler, electric two and three-wheeler, and pre-owned two-wheeler, used car, and car loans. It also provides personal and small business loans. Manba Finance Limited was incorporated in 1996 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 716.66,
-  "pe_ratio": 12.92,
+  "market_cap_cr": 713.06,
+  "pe_ratio": 12.74,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.46,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:19:31.892608",
-  "provider_reported_pb_ratio": 1.52,
-  "statements_retrieved_at": "2026-12-08T04:19:31.892608",
+  "retrieval_time": "2026-12-08T05:58:44.281785",
+  "provider_reported_pb_ratio": 1.51,
+  "statements_retrieved_at": "2026-12-08T05:58:44.281785",
   "retained_fields": []
 }

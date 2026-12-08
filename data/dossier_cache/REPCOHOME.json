@@ -5,8 +5,8 @@
   "industry": "Mortgage Finance",
   "business_summary": "Repco Home Finance Limited operates as a non-banking financial and housing finance company in India. It offers housing finance to purchase, construction, repairs, and renovations. The company was incorporated in 2000 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2234.38,
-  "pe_ratio": 4.55,
+  "market_cap_cr": 2230.63,
+  "pe_ratio": 4.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 684.43,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:31:02.006738",
+  "retrieval_time": "2026-12-08T06:10:10.854245",
   "provider_reported_pb_ratio": 0.52,
-  "statements_retrieved_at": "2026-12-08T04:31:02.006738",
+  "statements_retrieved_at": "2026-12-08T06:10:10.854245",
   "retained_fields": []
 }

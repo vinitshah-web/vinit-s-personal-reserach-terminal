@@ -5,7 +5,7 @@
   "industry": "Real Estate - Development",
   "business_summary": "Ansal Buildwell Limited promotes, constructs, and develops real estate properties in India. Its real estate portfolio includes high-rise commercial and residential complexes; environmental upgradation projects, farmlands, engineering projects, schools, technical and professional institutes, industrial estates; and integrated townships, residential and commercial complexes, multi-storeyed buildings, flats, houses, apartments, etc. The company undertakes civil engineering projects, such as dams, canals, and viaducts to critical hi-tech construction projects. Ansal Buildwell Limited was incorporated in 1983 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 54.88,
+  "market_cap_cr": 55.75,
   "pe_ratio": 11.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T03:52:10.118942",
-  "provider_reported_pb_ratio": 0.73,
-  "statements_retrieved_at": "2026-12-08T03:52:10.118942",
-  "previous_retrieval_time": "2026-12-04T23:37:39.136864",
+  "retrieval_time": "2026-12-08T05:31:40.963897",
+  "provider_reported_pb_ratio": 0.74,
+  "statements_retrieved_at": "2026-12-08T05:31:40.963897",
+  "previous_retrieval_time": "2026-12-08T03:52:10.118942",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

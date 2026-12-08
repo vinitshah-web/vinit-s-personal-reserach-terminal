@@ -5,8 +5,8 @@
   "industry": "Resorts & Casinos",
   "business_summary": "ITC Hotels Limited owns, operates, and manages hotels and resorts in India and internationally. The company operates under the ITC Hotels, Mementos, Storii, EPIQ Collection, Welcomhotel, Fortune Hotels, and WelcomHeritage brands. It also owns and operates golf club under the Classic Golf & Country Club name. The company was founded in 1975 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 40916.13,
-  "pe_ratio": 43.84,
+  "market_cap_cr": 41436.96,
+  "pe_ratio": 44.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.65,
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:13:26.340250",
-  "provider_reported_pb_ratio": 3.47,
-  "statements_retrieved_at": "2026-12-08T04:13:26.340250",
+  "retrieval_time": "2026-12-08T05:52:44.054444",
+  "provider_reported_pb_ratio": 3.51,
+  "statements_retrieved_at": "2026-12-08T05:52:44.054444",
   "retained_fields": []
 }

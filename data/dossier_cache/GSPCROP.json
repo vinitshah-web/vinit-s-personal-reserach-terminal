@@ -5,8 +5,8 @@
   "industry": "Agricultural Inputs",
   "business_summary": "GSP Crop Science Limited, together with its subsidiaries, engages in the manufacture and sale of agro chemicals in India and internationally. It offers insecticides, pesticides, and herbicides; and plant growth regulators and fungicides. The company serves farmers and institutional customers. It also exports its products. The company was incorporated in 1985 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2261.51,
-  "pe_ratio": 24.32,
+  "market_cap_cr": 2242.2,
+  "pe_ratio": 23.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 179.22,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:08:40.571656",
-  "provider_reported_pb_ratio": 2.71,
-  "statements_retrieved_at": "2026-12-08T04:08:40.571656",
+  "retrieval_time": "2026-12-08T05:47:59.874254",
+  "provider_reported_pb_ratio": 2.69,
+  "statements_retrieved_at": "2026-12-08T05:47:59.874254",
   "retained_fields": []
 }

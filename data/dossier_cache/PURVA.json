@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Puravankara Limited, together with its subsidiaries, is engaged in the business of real estate development. The company also designs, develops, constructs, and markets residential and commercial properties in India. Puravankara Limited was founded in 1975 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4709.79,
-  "pe_ratio": 16.66,
+  "market_cap_cr": 4692.01,
+  "pe_ratio": 16.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 79.97,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:29:25.534656",
-  "provider_reported_pb_ratio": 2.48,
-  "statements_retrieved_at": "2026-12-08T04:29:25.534656",
+  "retrieval_time": "2026-12-08T06:08:36.037642",
+  "provider_reported_pb_ratio": 2.47,
+  "statements_retrieved_at": "2026-12-08T06:08:36.037642",
   "retained_fields": []
 }

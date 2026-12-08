@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "HDFC Asset Management Company Limited is a publicly owned investment manager. The firm launches and manages equity, fixed income, and balanced mutual funds for its clients. It manages equity, fixed income, balanced, and real estate portfolios. The firm invests in public equity and fixed income markets. The firm employs fundamental analysis to make its investments. HDFC Asset Management Company Limited was founded on December 10,1999 and is based in Mumbai, Maharashtra. HDFC Asset Management Company Limited operates as a subsidiary of HDFC Bank Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 112537.95,
-  "pe_ratio": 37.86,
+  "market_cap_cr": 112997.25,
+  "pe_ratio": 38.02,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 200.96,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T04:09:31.880998",
-  "provider_reported_pb_ratio": 13.05,
-  "statements_retrieved_at": "2026-12-08T04:09:31.880998",
+  "retrieval_time": "2026-12-08T05:48:51.613531",
+  "provider_reported_pb_ratio": 13.1,
+  "statements_retrieved_at": "2026-12-08T05:48:51.613531",
   "retained_fields": []
 }

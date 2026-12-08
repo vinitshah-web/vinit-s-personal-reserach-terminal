@@ -5,14 +5,14 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Akums Drugs and Pharmaceuticals Limited manufactures and sells pharmaceutical products and active pharmaceutical ingredients India and internationally. The company provides drugs, ayurvedic, nutraceuticals, food and dietary supplements, derma and cosmetics, healthcare and hospital products, over-the-counter (OTC) products, active pharmaceutical ingredients, excipients, and compounds. It also offers branded formulations on various dosage forms, including tablets, hard and soft gelatin capsules, liquid orals, sachets, vials, ampoules, form-fill-seal products, topical preparations, eye drops, dry powder injections, and gummies for therapeutic areas, such as antiinfectives, pain management, gastroenterology, orthopaedics, cardio-diabetic care, critical care, respiratory, and gynaecology. In addition, the company operates as pharmaceutical contract development and manufacturing company. Akums Drugs and Pharmaceuticals Limited was incorporated in 2004 and is based in Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 13218.83,
-  "pe_ratio": 36.34,
+  "market_cap_cr": 13446.19,
+  "pe_ratio": 36.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 228.76,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 15.3102,
-  "fifty_two_week_high": 871.55,
+  "fifty_two_week_high": 886.7,
   "fifty_two_week_low": 409.3,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T03:51:10.442028",
-  "provider_reported_pb_ratio": 3.77,
-  "statements_retrieved_at": "2026-12-08T03:51:10.442028",
+  "retrieval_time": "2026-12-08T05:30:42.180069",
+  "provider_reported_pb_ratio": 3.84,
+  "statements_retrieved_at": "2026-12-08T05:30:42.180069",
   "retained_fields": []
 }
