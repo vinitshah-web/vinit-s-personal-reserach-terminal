@@ -12,7 +12,7 @@
   "book_value": 66.45,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.4686,
-  "fifty_two_week_high": 52.3,
+  "fifty_two_week_high": 51.85,
   "fifty_two_week_low": 28.95,
   "financial_statements": [
     {
@@ -20,7 +20,7 @@
       "period_end": "2025-03-31",
       "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
       "revenue_cr": 430.71,
-      "ebitda_cr": 52.61,
+      "ebitda_cr": null,
       "net_income_cr": 13.36,
       "operating_cash_flow_cr": 1.13,
       "capex_cr": 3.8,
@@ -35,7 +35,7 @@
       "period_end": "2024-03-31",
       "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
       "revenue_cr": 303.94,
-      "ebitda_cr": 33.37,
+      "ebitda_cr": null,
       "net_income_cr": 11.47,
       "operating_cash_flow_cr": 8.71,
       "capex_cr": 19.34,
@@ -50,7 +50,7 @@
       "period_end": "2023-03-31",
       "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
       "revenue_cr": 300.53,
-      "ebitda_cr": 36.5,
+      "ebitda_cr": null,
       "net_income_cr": 10.13,
       "operating_cash_flow_cr": 12.71,
       "capex_cr": 7.83,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-05T00:12:01.267970",
+  "retrieval_time": "2026-12-08T04:19:21.572711",
   "provider_reported_pb_ratio": 0.62,
-  "statements_retrieved_at": "2026-12-05T00:12:01.267970",
+  "statements_retrieved_at": "2026-12-08T04:19:21.572711",
   "retained_fields": []
 }
