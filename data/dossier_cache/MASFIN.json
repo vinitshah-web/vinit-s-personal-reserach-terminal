@@ -6,7 +6,7 @@
   "business_summary": "MAS Financial Services Limited, a non-banking finance company (NBFC), provides retail financing services for individuals and businesses in India. It operates through Financing Activities and Others segments. The company offers micro-enterprise, small and medium enterprise, business, two-wheeler, used car, salaried personal, commercial vehicle and property, and housing finance loans; project loans for real estate projects; loans to NBFCs; and loans against property. It also engages in insurance broking activities. MAS Financial Services Limited was incorporated in 1995 and is headquartered in Ahmedabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": 4486.43,
-  "pe_ratio": 10.75,
+  "pe_ratio": 10.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 177.47,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:29:23.011888",
+  "retrieval_time": "2026-12-09T02:45:42.269431",
   "provider_reported_pb_ratio": 1.39,
-  "statements_retrieved_at": "2026-12-09T01:29:23.011888",
+  "statements_retrieved_at": "2026-12-09T02:45:42.269431",
   "retained_fields": []
 }

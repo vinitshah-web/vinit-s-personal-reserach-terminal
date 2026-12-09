@@ -6,7 +6,7 @@
   "business_summary": "Uniphos Enterprises Limited engages in trading of agro commodities, chemicals, and other products in India. It also invests in securities and mutual funds. The company was incorporated in 1969 and is based in Mumbai, India. Uniphos Enterprises Limited is a subsidiary of Nerka Chemicals Private Limited.",
   "business_summary_reason": null,
   "market_cap_cr": 1535.99,
-  "pe_ratio": 39.87,
+  "pe_ratio": 41.05,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 338.31,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:51:34.877139",
+  "retrieval_time": "2026-12-09T03:11:46.671556",
   "provider_reported_pb_ratio": 0.33,
-  "statements_retrieved_at": "2026-12-09T01:51:34.877139",
+  "statements_retrieved_at": "2026-12-09T03:11:46.671556",
   "retained_fields": []
 }

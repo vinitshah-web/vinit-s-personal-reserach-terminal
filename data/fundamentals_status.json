@@ -12,11 +12,11 @@
       "unavailable": 442
     }
   },
-  "cross_listed_count": 1,
+  "cross_listed_count": 0,
   "failed_batches": [],
   "refreshed_count": 3081,
   "requested_count": 3542,
-  "retrieved_at": "2026-12-09T00:58:19.077886+00:00",
+  "retrieved_at": "2026-12-09T02:09:30.818582+00:00",
   "selected_instrument_count": 6117,
   "source": "Yahoo Finance quote feed",
   "source_class": "SECONDARY_AGGREGATOR",

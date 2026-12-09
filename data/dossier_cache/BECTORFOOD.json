@@ -6,7 +6,7 @@
   "business_summary": "Mrs. Bectors Food Specialities Limited manufactures and distributes various food products in India and internationally. The company provides biscuits, including cookies, creams, crackers, digestives, and glucose under the Mrs. Bector's Cremica brand. It also offers bakery products that includes breads, buns, kulchas, rusk, pizza bases, and cakes under the English Oven brand. The company exports its products. Mrs. Bectors Food Specialities Limited was founded in 1978 and is based in Gurugram, India.",
   "business_summary_reason": null,
   "market_cap_cr": 7254.8,
-  "pe_ratio": 46.07,
+  "pe_ratio": 45.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.44,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:05:39.130106",
+  "retrieval_time": "2026-12-09T02:17:54.377299",
   "provider_reported_pb_ratio": 5.44,
-  "statements_retrieved_at": "2026-12-09T01:05:39.130106",
+  "statements_retrieved_at": "2026-12-09T02:17:54.377299",
   "retained_fields": []
 }

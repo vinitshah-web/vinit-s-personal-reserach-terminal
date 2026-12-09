@@ -6,7 +6,7 @@
   "business_summary": "Modi's Navnirman Limited engages in the real estate business in India. The company develops residential and commercial and other projects. Modi's Navnirman Limited was founded in 2010 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 847.52,
-  "pe_ratio": 23.47,
+  "pe_ratio": 23.46,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 89.74,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:31:00.985911",
+  "retrieval_time": "2026-12-09T02:47:39.584014",
   "provider_reported_pb_ratio": 4.82,
-  "statements_retrieved_at": "2026-12-09T01:31:00.985911",
+  "statements_retrieved_at": "2026-12-09T02:47:39.584014",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "PTL Enterprises Limited engages in the leasing of plant to Apollo Tyres Limited. The company was formerly known as Premier Tyres Ltd. PTL Enterprises Limited was incorporated in 1959 and is based in Gurugram, India. PTL Enterprises Limited is a subsidiary of Sunrays Properties & Investment Co. Pvt. Ltd.",
   "business_summary_reason": null,
   "market_cap_cr": 511.77,
-  "pe_ratio": 12.27,
+  "pe_ratio": 12.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 63.71,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:38:37.251711",
+  "retrieval_time": "2026-12-09T02:56:31.237593",
   "provider_reported_pb_ratio": 0.61,
-  "statements_retrieved_at": "2026-12-09T01:38:37.251711",
+  "statements_retrieved_at": "2026-12-09T02:56:31.237593",
   "retained_fields": []
 }

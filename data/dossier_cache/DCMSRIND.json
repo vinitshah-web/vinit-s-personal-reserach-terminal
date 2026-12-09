@@ -6,7 +6,7 @@
   "business_summary": "DCM Shriram Industries Limited engages in the production and sale of sugar, alcohol, and power products in India and Nepal. It offers crystal sugar, breakfast, caster, icing, and bulk sugar; demerara pouches, cubes, and sachets; white sugar sachets and cubes; alcohol products, such as ethanol/anhydrous alcohol (AA), extra-neutral alcohol (ENA), rectified spirit, IMFL / IMIL, and country liquor for industrial, food and beverage, pharmaceutical, and ethanol blending program (EBP) sectors; alcohol by-products, as well as provides green power directly back to the power grid. DCM Shriram Industries Limited was founded in 1889 and is based in New Delhi, India.",
   "business_summary_reason": null,
   "market_cap_cr": 609.29,
-  "pe_ratio": 13.98,
+  "pe_ratio": 14.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.15,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:10:41.821536",
+  "retrieval_time": "2026-12-09T02:23:47.964309",
   "provider_reported_pb_ratio": 1.62,
-  "statements_retrieved_at": "2026-12-09T01:10:41.821536",
+  "statements_retrieved_at": "2026-12-09T02:23:47.964309",
   "retained_fields": []
 }

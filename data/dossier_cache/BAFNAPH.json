@@ -6,7 +6,7 @@
   "business_summary": "Bafna Pharmaceuticals Limited manufactures and sells finished pharmaceutical formulations in India. The company offers its products in various dosage forms, including tablets, capsules, and solid orals. It provides various products for cardiovascular and hypertension, potent oncology, anti-infectives, central nervous system, and diabetic related diseases, as well as provision of contract research and manufacturing services. It also exports its products to Europe, the United Kingdom, Australia, Sri Lanka, Africa, Philippines, Tanzania, and Nigeria. Bafna Pharmaceuticals Limited was founded in 1981 and is based in Chennai, India. The company operates as a subsidiary of SRJR Lifesciences LLP.",
   "business_summary_reason": null,
   "market_cap_cr": 1592.43,
-  "pe_ratio": 138.22,
+  "pe_ratio": 131.73,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.55,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:04:28.138970",
+  "retrieval_time": "2026-12-09T02:16:33.167752",
   "provider_reported_pb_ratio": 15.46,
-  "statements_retrieved_at": "2026-12-09T01:04:28.138970",
+  "statements_retrieved_at": "2026-12-09T02:16:33.167752",
   "retained_fields": []
 }

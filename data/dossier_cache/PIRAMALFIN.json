@@ -6,7 +6,7 @@
   "business_summary": "Piramal Finance Limited, a housing finance company, provides financing solutions to corporate and private customers in India. It offers housing loans, such as home, construction, and home renovation and extension loan; business loans, which include working capital loan, loan against property and secured business loan, as well as loans for growing business, consolidate business needs, and professionals; and real estate financing, corporate finance, emerging corporate lending, and capital markets and advisory services. Piramal Finance Limited was formerly known as Piramal Capital & Housing Finance Limited and changed its name to Piramal Finance Limited in March 2022. The company was incorporated in 1984 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 44459.17,
-  "pe_ratio": 22.44,
+  "pe_ratio": 23.02,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1360.41,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T01:37:03.838124",
+  "retrieval_time": "2026-12-09T02:54:44.312968",
   "provider_reported_pb_ratio": 1.38,
-  "statements_retrieved_at": "2026-12-09T01:37:03.838124",
+  "statements_retrieved_at": "2026-12-09T02:54:44.312968",
   "retained_fields": []
 }
