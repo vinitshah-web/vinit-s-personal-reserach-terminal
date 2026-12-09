@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Indian Railway Finance Corporation Limited engages in leasing of rolling stock and railway infrastructure assets in India. The company also engages in lending business to other entities under the Ministry of Railways; and borrowing funds from commercial markets, financial markets to finance the acquisition/creation of assets that are leased out to the Indian Railways. Indian Railway Finance Corporation Limited was incorporated in 1986 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 104744.08,
-  "pe_ratio": 14.21,
+  "market_cap_cr": 104482.7,
+  "pe_ratio": 14.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 46.39,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:52:29.031879",
-  "provider_reported_pb_ratio": 1.73,
-  "statements_retrieved_at": "2026-12-08T05:52:29.031879",
+  "retrieval_time": "2026-12-09T01:22:43.228699",
+  "provider_reported_pb_ratio": 1.72,
+  "statements_retrieved_at": "2026-12-09T01:22:43.228699",
   "retained_fields": []
 }

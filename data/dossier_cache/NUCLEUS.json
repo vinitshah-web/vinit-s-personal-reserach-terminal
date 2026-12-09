@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "Nucleus Software Exports Limited provides lending and transaction banking products to the financial services industry in India, the Far East, South East Asia, Europe, the Middle East, Africa, Australia, and internationally. It offers FinnOne Neo, a next-generation digital lending platform for intelligent, scalable, and customer-centric lending ecosystems; and FinnAxia, an integrated global transaction banking platform for payments, liquidity management, cash management, and corporate banking operations; and Nucleus Software Digital Services. The company also offers nucleus software digital services. In addition, it provides testing, consulting, application development, maintenance, and infrastructure management services. Nucleus Software Exports Limited was founded in 1986 and is headquartered in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1657.05,
-  "pe_ratio": 16.51,
+  "market_cap_cr": 1670.21,
+  "pe_ratio": 16.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 350.78,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:04:28.021525",
-  "provider_reported_pb_ratio": 1.79,
-  "statements_retrieved_at": "2026-12-08T06:04:28.021525",
+  "retrieval_time": "2026-12-09T01:34:36.387453",
+  "provider_reported_pb_ratio": 1.81,
+  "statements_retrieved_at": "2026-12-09T01:34:36.387453",
   "retained_fields": []
 }

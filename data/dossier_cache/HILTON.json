@@ -5,8 +5,8 @@
   "industry": "Metal Fabrication",
   "business_summary": "Hilton Metal Forging Limited manufactures steel forgings, flanges, and forged fitting for railways, oil and gas, refinery, and pharmaceutical industries in India. The company offers stainless steel, high pressure, threaded, blind, weld neck, and socket welded flanges; railway wheel forgings; and forged and hydraulic fittings. It also provides engineered parts; crank shafts; body bonnets; stub ends; forged components; top deck covers; and Christmas tree components. The company also exports its products. Hilton Metal Forging Limited was incorporated in 2005 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 95.26,
-  "pe_ratio": 13.61,
+  "market_cap_cr": 93.05,
+  "pe_ratio": 13.29,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.53,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:49:42.568556",
-  "provider_reported_pb_ratio": 0.43,
-  "statements_retrieved_at": "2026-12-08T05:49:42.568556",
+  "retrieval_time": "2026-12-09T01:19:57.257811",
+  "provider_reported_pb_ratio": 0.42,
+  "statements_retrieved_at": "2026-12-09T01:19:57.257811",
   "retained_fields": []
 }

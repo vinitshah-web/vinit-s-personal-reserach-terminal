@@ -5,15 +5,15 @@
   "industry": "Software - Infrastructure",
   "business_summary": "C. E. Info Systems Limited provides digital mapping, geospatial software, navigation, and location-based IoT technologies solutions in India and internationally. The company offers digital maps as a service, platform as a service, and software as a service. It also provides mGIS, geospatial and analytics, and ML/AI engine for processing geospatial data; IoT and telematics solutions, InTouch platform, workmate, and hardware and sensors; and Map portal, Mappls app, Mappls gadgets, Mappls pin, Political map of India, and India maps. In addition, the company offers NCASE Automotive Suite, NaviMaps, Mappls App, Mappls Gadgets, and Navigation SDK. Further, it provides map APIs and SDKs, combat covid APIs, InTouch SDK, workmate APIs, and GIS and analytics APIs. Additionally, it offers drone services, including DroneTech and solutions for drones. The company sells its products under the MapmyIndia and Mappls brand names. It serves enterprises, automotive OEMs, government organizations, developers, and individual customers. The company has a partnership with ClarityX to launch Geo-FI, a comprehensive geo-intelligence stake for lending. C. E. Info Systems Limited was founded in 1992 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4369.79,
-  "pe_ratio": 28.39,
+  "market_cap_cr": 4359.92,
+  "pe_ratio": 28.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 177.04,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.4814,
   "fifty_two_week_high": 1752.5,
-  "fifty_two_week_low": 787.1,
+  "fifty_two_week_low": 785.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:59:00.633113",
-  "provider_reported_pb_ratio": 4.5,
-  "statements_retrieved_at": "2026-12-08T05:59:00.633113",
+  "retrieval_time": "2026-12-09T01:29:12.026374",
+  "provider_reported_pb_ratio": 4.49,
+  "statements_retrieved_at": "2026-12-09T01:29:12.026374",
   "retained_fields": []
 }

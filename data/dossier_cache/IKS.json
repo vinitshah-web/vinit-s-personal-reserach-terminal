@@ -5,8 +5,8 @@
   "industry": "Health Information Services",
   "business_summary": "Inventurus Knowledge Solutions Limited operates as a technology-enabled healthcare solutions provider. The company offers a care enablement platform and associated services predominantly to healthcare enterprises in the United States, Canada, and Australia. The company offers a platform that serves healthcare organizations, including health systems/ integrated delivery networks, academic medical centers, multi-specialty medical groups, single-specialty medical groups, ancillary healthcare organizations, and other outpatient healthcare delivery organizations. Inventurus Knowledge Solutions Limited was incorporated in 2006 and is based in Navi Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 26431.86,
-  "pe_ratio": 33.62,
+  "market_cap_cr": 26482.19,
+  "pe_ratio": 33.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 199.22,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:51:05.016193",
-  "provider_reported_pb_ratio": 7.91,
-  "statements_retrieved_at": "2026-12-08T05:51:05.016193",
+  "retrieval_time": "2026-12-09T01:21:21.012108",
+  "provider_reported_pb_ratio": 7.92,
+  "statements_retrieved_at": "2026-12-09T01:21:21.012108",
   "retained_fields": []
 }

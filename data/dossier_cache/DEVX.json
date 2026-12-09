@@ -5,14 +5,14 @@
   "industry": "Real Estate Services",
   "business_summary": "Dev Accelerator Limited develops and licenses fully serviced office space and allied services in India and internationally. It also offers payroll and facility management; design and execution services; enterprise workspace designing and building, and custom software development services. The company serves large corporates, MNCs, SMEs, and startup. Dev Accelerator Limited was founded in 2017 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 420.37,
-  "pe_ratio": 26.99,
+  "market_cap_cr": 404.3,
+  "pe_ratio": 25.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 23.47,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 9.7965,
-  "fifty_two_week_high": 47.0,
+  "fifty_two_week_high": 46.25,
   "fifty_two_week_low": 29.95,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:40:51.851446",
-  "provider_reported_pb_ratio": 1.83,
-  "statements_retrieved_at": "2026-12-08T05:40:51.851446",
+  "retrieval_time": "2026-12-09T01:11:07.647186",
+  "provider_reported_pb_ratio": 1.76,
+  "statements_retrieved_at": "2026-12-09T01:11:07.647186",
   "retained_fields": []
 }

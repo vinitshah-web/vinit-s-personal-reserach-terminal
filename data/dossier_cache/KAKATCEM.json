@@ -5,7 +5,7 @@
   "industry": "Building Materials",
   "business_summary": "Kakatiya Cement Sugar and Industries Limited produces, manufactures, refines, and sells Portland cement in India. It operates through Cement, Sugar, and Power segments. The company produces, manufactures, refines, and prepares Portland cement; and generates and distributes power. It is also involved in the crushing of sugarcane. The company was formerly known as Kakatiya Cements Limited. Kakatiya Cement Sugar and Industries Limited was incorporated in 1979 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 77.04,
+  "market_cap_cr": 76.07,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:54:22.131494",
-  "provider_reported_pb_ratio": 0.45,
-  "statements_retrieved_at": "2026-12-08T05:54:22.131494",
+  "retrieval_time": "2026-12-09T01:24:36.065371",
+  "provider_reported_pb_ratio": 0.44,
+  "statements_retrieved_at": "2026-12-09T01:24:36.065371",
   "retained_fields": []
 }

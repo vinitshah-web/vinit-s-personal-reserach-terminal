@@ -5,7 +5,7 @@
   "industry": "Leisure",
   "business_summary": "Atlas Cycles (Haryana) Limited manufactures and sells bicycles in India. The company was formerly known as Atlas Cycle Industries Ltd and changed its name to Atlas Cycles (Haryana) Limited in April 2002. The company was incorporated in 1950 and is based in Sonepat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 57.3,
+  "market_cap_cr": 56.92,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:33:24.642246",
+  "retrieval_time": "2026-12-09T01:03:45.542390",
   "provider_reported_pb_ratio": 0.15,
-  "statements_retrieved_at": "2026-12-08T05:33:24.642246",
+  "statements_retrieved_at": "2026-12-09T01:03:45.542390",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Asset Management",
   "business_summary": "360 One Wam Limited, together with its subsidiaries, provides wealth and asset management services in India. It operates through the Wealth Management and Asset Management segments. The Wealth Management segment engages in the distribution of financial products, advisory, broking and research, discretionary and non-discretionary portfolio management services, corporate treasury solutions, estate planning, and managing financial products in advisory. This segment is also involved in lending and investment activities. The Asset Management segment engages in the management of pooled funds under various products and structures, such as mutual funds, alternative asset funds, portfolio management and related activities, including advisory and offshore spanning public and private equity, fixed income, and real assets. It serves ultra-high net worth individuals, family offices, and institutional clients. The company was formerly known as IIFL Wealth Management Limited and changed its name to 360 One Wam Limited in January 2023. 360 One Wam Limited was incorporated in 2008 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 54077.21,
-  "pe_ratio": 42.1,
+  "market_cap_cr": 54198.72,
+  "pe_ratio": 42.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 254.43,
   "dividend_yield_pct": 1.0993,
   "shares_outstanding_cr": 43.3937,
-  "fifty_two_week_high": 1250.0,
+  "fifty_two_week_high": 1255.0,
   "fifty_two_week_low": 906.05,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:28:24.925150",
-  "provider_reported_pb_ratio": 4.9,
-  "statements_retrieved_at": "2026-12-08T05:28:24.925150",
+  "retrieval_time": "2026-12-09T00:58:44.278885",
+  "provider_reported_pb_ratio": 4.91,
+  "statements_retrieved_at": "2026-12-09T00:58:44.278885",
   "retained_fields": []
 }

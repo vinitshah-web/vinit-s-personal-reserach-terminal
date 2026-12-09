@@ -5,8 +5,8 @@
   "industry": "Chemicals",
   "business_summary": "DMCC Speciality Chemicals Limited manufactures and sells specialty and commodity chemicals in India and internationally. The company offers base, boron, functional, and life science chemicals. It also provides custom manufacturing and technology services. The company's products are used in agrochemicals, construction chemicals, cosmetics, detergents, dyes, electroplating, emulsions, fertilizers, fire retardants, ink, paper, pharmaceutical intermediates, pigments, polymers, textile processing, thermal paper coating, and water treatment. The company was formerly known as The Dharamsi Morarji Chemical Company Limited and changed its name to DMCC Speciality Chemicals Limited in October 2022. DMCC Speciality Chemicals Limited was incorporated in 1919 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 589.83,
-  "pe_ratio": 15.75,
+  "market_cap_cr": 585.09,
+  "pe_ratio": 15.62,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 105.94,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:41:32.654873",
-  "provider_reported_pb_ratio": 2.23,
-  "statements_retrieved_at": "2026-12-08T05:41:32.654873",
+  "retrieval_time": "2026-12-09T01:11:48.437844",
+  "provider_reported_pb_ratio": 2.21,
+  "statements_retrieved_at": "2026-12-09T01:11:48.437844",
   "retained_fields": []
 }

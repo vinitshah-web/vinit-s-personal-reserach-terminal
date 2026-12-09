@@ -5,7 +5,7 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Windsor Machines Limited engages in the manufacture and sale of plastic processing machinery in India and internationally. It operates through the Injection Moulding Machine, Pipe Extrusion, and and Blown Film segment. The company offers injection molding machines that are used for various applications, including households, thermoware, furniture, healthcare, white goods, electrical and electronics, and automobile industries; pipe extrusion lines for applications, such as agriculture, drip irrigation, and potable drinking water solutions; and blown film lines. The company was formerly known as DGP Windsor India Limited and changed its name to Windsor Machines Limited in February 2005. Windsor Machines Limited was incorporated in 1963 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2980.15,
+  "market_cap_cr": 2947.56,
   "pe_ratio": 525.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:24:41.602493",
-  "provider_reported_pb_ratio": 4.24,
-  "statements_retrieved_at": "2026-12-08T06:24:41.602493",
-  "previous_retrieval_time": "2026-12-08T04:45:32.743756",
+  "retrieval_time": "2026-12-09T01:54:28.897941",
+  "provider_reported_pb_ratio": 4.19,
+  "statements_retrieved_at": "2026-12-09T01:54:28.897941",
+  "previous_retrieval_time": "2026-12-08T06:24:41.602493",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

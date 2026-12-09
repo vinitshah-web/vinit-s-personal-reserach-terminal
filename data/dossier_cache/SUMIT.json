@@ -5,14 +5,14 @@
   "industry": "Real Estate - Development",
   "business_summary": "Sumit Woods Limited, together with its subsidiaries, engages in the real estate development in India. The company develops and sells residential, commercial, and retail properties. It also provides incidental, maintenance, and project management services. Sumit Woods Limited was incorporated in 1986 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 186.65,
-  "pe_ratio": 29.77,
+  "market_cap_cr": 191.82,
+  "pe_ratio": 31.56,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 40.03,
   "dividend_yield_pct": 0.5001,
   "shares_outstanding_cr": 4.7859,
-  "fifty_two_week_high": 74.0,
+  "fifty_two_week_high": 73.89,
   "fifty_two_week_low": 31.74,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:17:40.766677",
-  "provider_reported_pb_ratio": 0.97,
-  "statements_retrieved_at": "2026-12-08T06:17:40.766677",
+  "retrieval_time": "2026-12-09T01:47:34.581252",
+  "provider_reported_pb_ratio": 1.0,
+  "statements_retrieved_at": "2026-12-09T01:47:34.581252",
   "retained_fields": []
 }

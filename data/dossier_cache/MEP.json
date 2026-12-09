@@ -12,7 +12,7 @@
   "book_value": -73.08,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 18.3446,
-  "fifty_two_week_high": 2.21,
+  "fifty_two_week_high": 2.2,
   "fifty_two_week_low": 0.5,
   "financial_statements": [
     {
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:59:50.664253",
+  "retrieval_time": "2026-12-09T01:30:01.986435",
   "provider_reported_pb_ratio": -0.01,
-  "statements_retrieved_at": "2026-12-08T05:59:50.664253",
+  "statements_retrieved_at": "2026-12-09T01:30:01.986435",
   "retained_fields": []
 }

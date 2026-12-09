@@ -5,8 +5,8 @@
   "industry": "Building Materials",
   "business_summary": "Deccan Cements Limited engages in the manufacture and sale of cement in India. The company offers ordinary Portland cement (OPC), portland pozzolana, and sulphate resistance portland cement products, as well as other specialty cement products, such as rapid hardening, sulphate-resistant, high alumina, oil well cement, and 53-S grade OPC for railway applications. It also engages in the production and sale of power from thermal, hydel, and wind sources; and trades in tile adhesives. Deccan Cements Limited was incorporated in 1979 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 691.69,
-  "pe_ratio": 117.85,
+  "market_cap_cr": 707.17,
+  "pe_ratio": 120.49,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 544.48,
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:40:29.238168",
-  "provider_reported_pb_ratio": 0.91,
-  "statements_retrieved_at": "2026-12-08T05:40:29.238168",
-  "previous_retrieval_time": "2026-12-08T04:01:04.389188",
+  "retrieval_time": "2026-12-09T01:10:45.568602",
+  "provider_reported_pb_ratio": 0.93,
+  "statements_retrieved_at": "2026-12-09T01:10:45.568602",
+  "previous_retrieval_time": "2026-12-08T05:40:29.238168",
   "retained_fields": [
     "previous_retrieval_time"
   ]

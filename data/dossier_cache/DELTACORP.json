@@ -5,14 +5,14 @@
   "industry": "Resorts & Casinos",
   "business_summary": "Delta Corp Limited, together with its subsidiaries, operates in the gaming and entertainment, and hospitality businesses in India and internationally. It operates through Casino Gaming, Hospitality, and Real Estate segments. The Casino Gaming segment operates offshore casinos, including Deltin Royale, Deltin JAQK, and King Casino in Goa; land-based casinos, such as Deltin Suites Casino and Deltin Zuri in Goa, and Deltin Denzong in Sikkim. The Hospitality segment operates The Deltin, a five-star hotel, which includes rooms, gourmet restaurants, and bars, as well as indoor event place, swimming pools, and indoor and outdoor games located in Daman; and Deltin Suites, an all-suite hotel with a casino, restaurant, a bar, and a gym and spa facilities located in Goa. The Real Estate segment offers destinations, mixed-use land solutions, and residential redevelopment projects services. Delta Corp Limited was incorporated in 1990 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2254.1,
+  "market_cap_cr": 2224.11,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 71.73,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 26.7771,
-  "fifty_two_week_high": 88.6,
+  "fifty_two_week_high": 89.4,
   "fifty_two_week_low": 48.3,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:40:43.707637",
-  "provider_reported_pb_ratio": 1.17,
-  "statements_retrieved_at": "2026-12-08T05:40:43.707637",
+  "retrieval_time": "2026-12-09T01:10:59.667780",
+  "provider_reported_pb_ratio": 1.16,
+  "statements_retrieved_at": "2026-12-09T01:10:59.667780",
   "retained_fields": []
 }

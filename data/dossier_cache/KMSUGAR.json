@@ -5,14 +5,14 @@
   "industry": "Confectioners",
   "business_summary": "K.M. Sugar Mills Limited engages in manufacturing and sells of sugar in India. The company operates through Sugar and Distillery segments. It also produces and sells various grades of sugar in jute bags and PP bags; and rectified spirit, ethanol, and extra neutral alcohol. In addition, the company offers molasses, bagasse, and industrial alcohol. Further, it operates a 25 MW bagasse-based co-generation power plant at Motinagar, Ayodhya, Uttar Pradesh. K.M. The company was founded in 1942 and is based in Faizabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 328.72,
+  "market_cap_cr": 328.99,
   "pe_ratio": 5.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 38.56,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 9.2,
-  "fifty_two_week_high": 36.82,
+  "fifty_two_week_high": 38.1,
   "fifty_two_week_low": 23.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:55:34.884969",
+  "retrieval_time": "2026-12-09T01:25:49.020133",
   "provider_reported_pb_ratio": 0.93,
-  "statements_retrieved_at": "2026-12-08T05:55:34.884969",
+  "statements_retrieved_at": "2026-12-09T01:25:49.020133",
   "retained_fields": []
 }

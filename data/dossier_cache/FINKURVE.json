@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Finkurve Financial Services Limited, a non-banking financial company, provides loans and financial services in India. It offers personal loans; loans against gold jewelry; and other secured and unsecured lending, as well as inter-corporate loans. The company was formerly known as Sanjay Leasing Limited and changed its name to Finkurve Financial Services Limited in March 2012. Finkurve Financial Services Limited was incorporated in 1984 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 909.11,
-  "pe_ratio": 26.97,
+  "market_cap_cr": 893.13,
+  "pe_ratio": 26.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 25.83,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:44:36.240775",
-  "provider_reported_pb_ratio": 2.42,
-  "statements_retrieved_at": "2026-12-08T05:44:36.240775",
+  "retrieval_time": "2026-12-09T01:14:50.944407",
+  "provider_reported_pb_ratio": 2.38,
+  "statements_retrieved_at": "2026-12-09T01:14:50.944407",
   "retained_fields": []
 }

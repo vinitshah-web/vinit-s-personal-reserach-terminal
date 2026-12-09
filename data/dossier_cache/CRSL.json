@@ -5,7 +5,7 @@
   "industry": "Information Technology Services",
   "business_summary": "Cressanda Railway Solutions Limited, together with its subsidiaries, provides railway auxiliary services in India. It offers transit display advertising, railway concierge services, personalized support, onboard Wi-Fi, entertainment, and digital media solutions. The company also develops a rail-way focused app that provides integrated passenger services. It serves railways, wholesalers, distributors, government institutions, consumers, and other allied companies. The company was formerly known as Cressanda Solutions Limited and changed its name to Cressanda Railway Solutions Limited in December 2023. Cressanda Railway Solutions Limited was founded in 1983 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 80.4,
+  "market_cap_cr": 79.55,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 41.4903,
   "fifty_two_week_high": 3.56,
-  "fifty_two_week_low": 1.85,
+  "fifty_two_week_low": 1.82,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:39:39.598020",
-  "provider_reported_pb_ratio": 0.56,
-  "statements_retrieved_at": "2026-12-08T05:39:39.598020",
+  "retrieval_time": "2026-12-09T01:09:56.756871",
+  "provider_reported_pb_ratio": 0.55,
+  "statements_retrieved_at": "2026-12-09T01:09:56.756871",
   "retained_fields": []
 }

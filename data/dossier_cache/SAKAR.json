@@ -5,15 +5,15 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Sakar Healthcare Limited research, develops, manufactures, and sells pharmaceutical products in India. The company offers general and oncology products in various forms, such as liquid orals, cephalosporin tablets, capsules, dry powder syrups and injections, liquid injectable (SVP) in ampoules, vials and lyophilized injections, and oral solid dosages. It also exports its products to Southeast Asia, Asia, Africa-Anglo and Francophone, MENA countries, and the United States. Sakar Healthcare Limited was incorporated in 2004 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2311.44,
-  "pe_ratio": 55.92,
+  "market_cap_cr": 2364.33,
+  "pe_ratio": 55.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 155.5,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.195,
   "fifty_two_week_high": 1229.85,
-  "fifty_two_week_low": 352.5,
+  "fifty_two_week_low": 361.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:11:52.627588",
-  "provider_reported_pb_ratio": 6.77,
-  "statements_retrieved_at": "2026-12-08T06:11:52.627588",
+  "retrieval_time": "2026-12-09T01:41:55.024108",
+  "provider_reported_pb_ratio": 6.93,
+  "statements_retrieved_at": "2026-12-09T01:41:55.024108",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Beta Drugs Limited develops, manufactures, and sells anti-cancer bulk drugs and finished dosages in India. The company offers cosmeceutical and oncology products. It also manufactures active pharmaceutical ingredients (API) and pharmaceutical formulation intermediates (PFI). The company exports its products. Beta Drugs Limited was founded in 1985 and is based in Panchkula, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1745.47,
-  "pe_ratio": 35.56,
+  "market_cap_cr": 1739.39,
+  "pe_ratio": 35.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 241.55,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:35:32.825236",
-  "provider_reported_pb_ratio": 7.13,
-  "statements_retrieved_at": "2026-12-08T05:35:32.825236",
+  "retrieval_time": "2026-12-09T01:05:52.268668",
+  "provider_reported_pb_ratio": 7.1,
+  "statements_retrieved_at": "2026-12-09T01:05:52.268668",
   "retained_fields": []
 }

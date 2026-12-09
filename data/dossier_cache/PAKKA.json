@@ -5,8 +5,8 @@
   "industry": "Paper & Paper Products",
   "business_summary": "Pakka Limited engages in the manufacture and dealing of paper and moulded products in India and internationally. It operates through Paper, Pulp, and Other Products; and Moulded Products segments. The company offers agro-based pulp; compostable and recyclable flexible packaging; moulded food service ware; food wrap and carry papers; tableware products; and bleached, unbleached, and colored paper, as well as regenerative packaging solutions. It sells its products under the CHUK brand. The company was formerly known as Yash Pakka Limited and changed its name to Pakka Limited in July 2023. Pakka Limited was incorporated in 1981 and is based in Ayodhya, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 390.01,
-  "pe_ratio": 19.3,
+  "market_cap_cr": 379.45,
+  "pe_ratio": 18.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 111.47,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:05:45.557504",
-  "provider_reported_pb_ratio": 0.68,
-  "statements_retrieved_at": "2026-12-08T06:05:45.557504",
+  "retrieval_time": "2026-12-09T01:35:53.099071",
+  "provider_reported_pb_ratio": 0.66,
+  "statements_retrieved_at": "2026-12-09T01:35:53.099071",
   "retained_fields": []
 }

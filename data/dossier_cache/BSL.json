@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "BSL Limited, a textile company, engages in the manufacture and sale of various yarns and fabrics in India and internationally. The company offers polyester viscose, worsted and cotton yarns, poly wool, vortex, and cotton yarns; and polyester viscose, worsted spinning, and fashion fabrics. It also provides suits for men; pure wool; and furnishings, including curtains, upholsteries, madeups, and silk fabrics. The company offers its products under the Geoffrey Hammonds, Geoffrey Hammonds Insignia, Unicare, and Basilio brand names. It also exports its products. BSL Limited was incorporated in 1970 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 124.9,
-  "pe_ratio": 24.82,
+  "market_cap_cr": 123.13,
+  "pe_ratio": 24.46,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 120.71,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.0292,
-  "fifty_two_week_high": 170.75,
+  "fifty_two_week_high": 169.79,
   "fifty_two_week_low": 98.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:37:01.264497",
-  "provider_reported_pb_ratio": 1.01,
-  "statements_retrieved_at": "2026-12-08T05:37:01.264497",
+  "retrieval_time": "2026-12-09T01:07:20.306688",
+  "provider_reported_pb_ratio": 0.99,
+  "statements_retrieved_at": "2026-12-09T01:07:20.306688",
   "retained_fields": []
 }

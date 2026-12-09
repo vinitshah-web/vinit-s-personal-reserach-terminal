@@ -5,14 +5,14 @@
   "industry": "Packaged Foods",
   "business_summary": "Regaal Resources Limited operates as a maize milling company that manufactures and sells maize starch and its derivatives in India. The company offers starches, such as native starches maize and oxidized starch, yellow and white dextrin, and organic gulal. It also provides corn flour, icing sugar, baking and custard powder; liquid glucose and maltodextrin powder; maize germ, maize gluten, maize fibre, maize enrich fiber, maize steep liquor; and dextrose anhydrous and monohydrate, cationic starch, carboxymethyl starch, pregel starch, and spray starch. The company was incorporated in 2012 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1094.0,
-  "pe_ratio": 16.57,
+  "market_cap_cr": 1081.85,
+  "pe_ratio": 16.39,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 50.86,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.2994,
-  "fifty_two_week_high": 107.55,
+  "fifty_two_week_high": 108.0,
   "fifty_two_week_low": 57.27,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:09:57.215879",
-  "provider_reported_pb_ratio": 2.09,
-  "statements_retrieved_at": "2026-12-08T06:09:57.215879",
+  "retrieval_time": "2026-12-09T01:40:02.332133",
+  "provider_reported_pb_ratio": 2.07,
+  "statements_retrieved_at": "2026-12-09T01:40:02.332133",
   "retained_fields": []
 }

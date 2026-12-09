@@ -5,14 +5,14 @@
   "industry": "Auto Parts",
   "business_summary": "Carraro India Limited manufactures and sells automotive equipment, parts, and components in India and internationally. The company offers mechanical transmissions, clutches, hydraulic lifts and planetary drives, and axles for agricultural tractors; and construction equipment, including components, parts and spares, backhoe loaders, soil compactors, cranes, self-loading concrete mixers, and small motor graders. It also provides gears, shafts, and ring gears for industrial, automotive, and material handling applications. The company was incorporated in 1997 and is based in Pune, India. Carraro India Limited operates as a subsidiary of Carraro International S.E.",
   "business_summary_reason": null,
-  "market_cap_cr": 3660.39,
-  "pe_ratio": 30.36,
+  "market_cap_cr": 3856.81,
+  "pe_ratio": 28.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 104.13,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.6852,
-  "fifty_two_week_high": 667.55,
+  "fifty_two_week_high": 689.9,
   "fifty_two_week_low": 416.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:37:31.857905",
-  "provider_reported_pb_ratio": 6.18,
-  "statements_retrieved_at": "2026-12-08T05:37:31.857905",
+  "retrieval_time": "2026-12-09T01:07:50.111561",
+  "provider_reported_pb_ratio": 6.51,
+  "statements_retrieved_at": "2026-12-09T01:07:50.111561",
   "retained_fields": []
 }

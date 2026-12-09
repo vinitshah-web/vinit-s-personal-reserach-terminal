@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Vardhman Polytex Limited manufactures and sells yarns and garments in India. It operates through Textiles and Real Estate segments. The company offers carded, combed, organic, and BCI cotton yarns; cotton polyester yarns; and grey and dyed value-added yarns. Vardhman Polytex Limited was incorporated in 1980 and is based in Ludhiana, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 264.38,
+  "market_cap_cr": 264.89,
   "pe_ratio": 0.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:22:30.169187",
-  "provider_reported_pb_ratio": -1.27,
-  "statements_retrieved_at": "2026-12-08T06:22:30.169187",
+  "retrieval_time": "2026-12-09T01:52:19.843760",
+  "provider_reported_pb_ratio": -1.28,
+  "statements_retrieved_at": "2026-12-09T01:52:19.843760",
   "retained_fields": []
 }

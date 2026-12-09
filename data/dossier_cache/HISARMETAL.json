@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Hisar Metal Industries Limited manufactures and sells cold rolled precision stainless steel strips, stainless steel welded tubes and pipes, and stainless-steel plumbing pipes and fittings in India. It also exports its products. Hisar Metal Industries Limited was incorporated in 1990 and is based in Hisar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 78.03,
-  "pe_ratio": 14.57,
+  "market_cap_cr": 77.18,
+  "pe_ratio": 14.81,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 127.36,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:49:57.242040",
-  "provider_reported_pb_ratio": 1.13,
-  "statements_retrieved_at": "2026-12-08T05:49:57.242040",
+  "retrieval_time": "2026-12-09T01:20:12.295985",
+  "provider_reported_pb_ratio": 1.12,
+  "statements_retrieved_at": "2026-12-09T01:20:12.295985",
   "retained_fields": []
 }

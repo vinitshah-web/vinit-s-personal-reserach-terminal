@@ -5,14 +5,14 @@
   "industry": "Diagnostics & Research",
   "business_summary": "Vijaya Diagnostic Centre Limited provides diagnostic services for patients in India. The company offers laboratory services, including clinical pathology, microbiology, haematology, serology, histopathology, cytogenetics, biochemistry, and molecular diagnostics; radiology services, such as CT scan, magnetic resonance imaging (MRI) scan, ultrasound, X-ray, cardiology, and gastroenterology; and advance radiology service comprising nuclear medicine, positron emission tomography CT, and MRI-3T services. It also provides health checkups and home sample collection services, as well as test services. Vijaya Diagnostic Centre Limited was founded in 1981 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 16966.21,
-  "pe_ratio": 83.52,
+  "market_cap_cr": 16887.93,
+  "pe_ratio": 83.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 102.76,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.3007,
-  "fifty_two_week_high": 1659.2,
+  "fifty_two_week_high": 1659.7,
   "fifty_two_week_low": 848.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:23:05.406681",
-  "provider_reported_pb_ratio": 16.03,
-  "statements_retrieved_at": "2026-12-08T06:23:05.406681",
+  "retrieval_time": "2026-12-09T01:52:54.330281",
+  "provider_reported_pb_ratio": 15.95,
+  "statements_retrieved_at": "2026-12-09T01:52:54.330281",
   "retained_fields": []
 }

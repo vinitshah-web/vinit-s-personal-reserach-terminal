@@ -5,8 +5,8 @@
   "industry": "Metal Fabrication",
   "business_summary": "Ardee Industries Limited engages in the recovery and recycling of end-of-life energy storage products and non-ferrous scrap while claiming resources from waste streams. The company's products include pure lead and lead alloys comprising lead calcium, lead antimony, lead tin, lead silver, and lead cadmium alloys that applies in energy storage, e-mobility, automotive, chemical, and other industries. It operates in India, Singapore, Hong Kong, South Korea, Switzerland, United Arab Emirates, Japan, Saudi Arabia, and United States of America. The company was incorporated in 1993 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1248.51,
-  "pe_ratio": 16.71,
+  "market_cap_cr": 1234.96,
+  "pe_ratio": 16.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.89,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:32:20.491903",
-  "provider_reported_pb_ratio": 2.66,
-  "statements_retrieved_at": "2026-12-08T05:32:20.491903",
+  "retrieval_time": "2026-12-09T01:02:42.067039",
+  "provider_reported_pb_ratio": 2.63,
+  "statements_retrieved_at": "2026-12-09T01:02:42.067039",
   "retained_fields": []
 }

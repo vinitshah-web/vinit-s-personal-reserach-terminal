@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "TARC Limited engages in real estate development in India. It is involved in the construction and development of residential projects, commercial projects, township projects, SEZ, IT park, and malls; sale of real estate units, including land, plots, apartments, commercial units, and development rights; and Co-development of projects; and rental of investment properties. The company was formerly known as Anant Raj Global Limited and changed its name to TARC Limited. TARC Limited was incorporated in 2016 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3753.03,
-  "pe_ratio": 489.15,
+  "market_cap_cr": 3707.89,
+  "pe_ratio": 483.27,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 37.1,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:18:58.402020",
-  "provider_reported_pb_ratio": 3.43,
-  "statements_retrieved_at": "2026-12-08T06:18:58.402020",
+  "retrieval_time": "2026-12-09T01:48:51.613422",
+  "provider_reported_pb_ratio": 3.39,
+  "statements_retrieved_at": "2026-12-09T01:48:51.613422",
   "retained_fields": []
 }

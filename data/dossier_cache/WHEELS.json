@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Wheels India Limited, together with its subsidiary, manufactures and sells automotive and industrial components in India and internationally. The company provides steel, cast aluminum, forged aluminum, and wire wheel for use in passenger and light cargo vehicles, trucks, trailers, buses, agriculture and farm equipment, off-road vehicles, and defense vehicles; vehicle chassis and suspensions; wind turbines; fabricated and precision products for construction, mining vehicle, and other equipment; hydraulic cylinders for energy equipment and off-road vehicles; and railway products, such as bogie frames and bolsters. It also offers components and structures for windmill, railways, and thermal power plants. The company was incorporated in 1960 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6190.7,
-  "pe_ratio": 29.41,
+  "market_cap_cr": 6224.01,
+  "pe_ratio": 29.56,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 615.39,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:24:37.467187",
-  "provider_reported_pb_ratio": 3.74,
-  "statements_retrieved_at": "2026-12-08T06:24:37.467187",
+  "retrieval_time": "2026-12-09T01:54:25.023782",
+  "provider_reported_pb_ratio": 3.77,
+  "statements_retrieved_at": "2026-12-09T01:54:25.023782",
   "retained_fields": []
 }

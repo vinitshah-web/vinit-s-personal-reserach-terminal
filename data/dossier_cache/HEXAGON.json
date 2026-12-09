@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Hexagon Nutrition Limited operates as a nutraceutical business focused on the development and supply of micronutrient premixes, clinical nutrition, and therapeutic food in India and internationally. The company provides ready-to-use supplementary food (RUSF), ready-to-use therapeutic food (RUTF), health and wellness products, and home fortification solutions. It also develops functional foods, dietary supplements, plant-based nutritional alternatives, maternal and geriatric nutrition products, and condition-specific formulations aimed at managing lifestyle disorders, such as cardiovascular health, and obesity. It serves food companies and nutraceutical industry. The company exports its products to Southeast Asia, the Middle East, Africa, Latin America, and Pacific. Hexagon Nutrition Limited was founded in 1991 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 760.37,
-  "pe_ratio": 34.37,
+  "market_cap_cr": 761.23,
+  "pe_ratio": 34.41,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.2,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:49:31.409519",
+  "retrieval_time": "2026-12-09T01:19:46.246602",
   "provider_reported_pb_ratio": 2.79,
-  "statements_retrieved_at": "2026-12-08T05:49:31.409519",
+  "statements_retrieved_at": "2026-12-09T01:19:46.246602",
   "retained_fields": []
 }

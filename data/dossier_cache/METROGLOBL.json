@@ -5,8 +5,8 @@
   "industry": "Conglomerates",
   "business_summary": "MetroGlobal Limited engages in trading of chemicals, textiles, minerals, ores, metals, and precious metals in India, China, the United States, South Africa, and the Middle East. It develops residential, commercial, and industrial construction projects. The company also provides financial services. MetroGlobal Limited was incorporated in 1992 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 138.76,
-  "pe_ratio": 6.12,
+  "market_cap_cr": 140.03,
+  "pe_ratio": 6.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 344.65,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T05:59:57.788712",
+  "retrieval_time": "2026-12-09T01:30:08.756256",
   "provider_reported_pb_ratio": 0.33,
-  "statements_retrieved_at": "2026-12-08T05:59:57.788712",
+  "statements_retrieved_at": "2026-12-09T01:30:08.756256",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Oil & Gas Refining & Marketing",
   "business_summary": "Petronet LNG Limited engages in the import, storage, regasification, and supply of liquefied natural gas (LNG) in India. It owns and operates an LNG import and regasification terminal with name plate capacity of 22.5 MMTPA located in Dahej, Gujarat; and an LNG terminal with name plate capacity of 5 MMTPA located in Kochi, Kerala. The company was incorporated in 1998 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 50895.0,
-  "pe_ratio": 10.98,
+  "market_cap_cr": 50940.01,
+  "pe_ratio": 10.99,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 161.6,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-08T06:06:33.116302",
+  "retrieval_time": "2026-12-09T01:36:40.280954",
   "provider_reported_pb_ratio": 2.1,
-  "statements_retrieved_at": "2026-12-08T06:06:33.116302",
+  "statements_retrieved_at": "2026-12-09T01:36:40.280954",
   "retained_fields": []
 }
