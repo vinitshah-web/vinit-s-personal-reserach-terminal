@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Lincoln Pharmaceuticals Limited engages in manufacturing and trading of pharmaceutical products in India and internationally. The company offers products in the areas of anticold, antibiotic, otolaryngology, pain management, gastro, anti-malarial, anti-fungal, corticosteroids and cosmo-derma, anti-diabetic, anti-hypertensive, anti-infective, anti-bacterial, gynecology, cardio and CNS, respiratory system, and dyslipidemic; and branded generics in the form of tablets, capsules, injectables, dry syrups, sprays, ointments etc. It exports its products to Europe, Canada, Latin and North America, Africa, Asia, and South East Asia. Lincoln Pharmaceuticals Limited was incorporated in 1979 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1023.72,
-  "pe_ratio": 10.58,
+  "market_cap_cr": 1021.72,
+  "pe_ratio": 10.56,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 405.24,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:44:15.472333",
+  "retrieval_time": "2026-12-10T07:08:59.378814",
   "provider_reported_pb_ratio": 1.26,
-  "statements_retrieved_at": "2026-12-10T05:44:15.472333",
+  "statements_retrieved_at": "2026-12-10T07:08:59.378814",
   "retained_fields": []
 }

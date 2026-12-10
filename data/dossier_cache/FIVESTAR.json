@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Five-Star Business Finance Limited operates as a non-banking financial company in India. The company offers business and other loans to small business owners and self-employed individuals, as well as for other purposes such as business expansion, home renovation/improvement and other mortgage purposes, including marriage, education, emergency. It also provides mortgage loans. Five-Star Business Finance Limited was incorporated in 1984 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 11094.3,
-  "pe_ratio": 9.93,
+  "market_cap_cr": 11052.97,
+  "pe_ratio": 10.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 267.75,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:31:53.851649",
+  "retrieval_time": "2026-12-10T06:51:23.460405",
   "provider_reported_pb_ratio": 1.4,
-  "statements_retrieved_at": "2026-12-10T05:31:53.851649",
+  "statements_retrieved_at": "2026-12-10T06:51:23.460405",
   "retained_fields": []
 }

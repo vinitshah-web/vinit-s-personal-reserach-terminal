@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Capri Global Capital Limited, a non-banking financial company, provides financial services in India. It offers home loans; micro, small, and medium enterprises (MSME) loans; construction finance; small business loans; loans against property; and gold loans, as well as indirect lending, car loan distribution, and insurance distribution services. The company was formerly known as Money Matters Financial Services Limited and changed its name to Capri Global Capital Limited in July 2013. The company was incorporated in 1994 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 22841.54,
-  "pe_ratio": 16.36,
+  "market_cap_cr": 23038.78,
+  "pe_ratio": 16.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 82.75,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:25:19.677005",
-  "provider_reported_pb_ratio": 2.87,
-  "statements_retrieved_at": "2026-12-10T05:25:19.677005",
+  "retrieval_time": "2026-12-10T06:42:05.576420",
+  "provider_reported_pb_ratio": 2.89,
+  "statements_retrieved_at": "2026-12-10T06:42:05.576420",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Farm Products",
   "business_summary": "The Grob Tea Company Limited engages in the cultivation, manufacture and sale of tea in India. The company was incorporated in 1895 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 108.45,
-  "pe_ratio": 10.63,
+  "market_cap_cr": 108.9,
+  "pe_ratio": 10.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 990.76,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:34:35.124503",
-  "provider_reported_pb_ratio": 0.94,
-  "statements_retrieved_at": "2026-12-10T05:34:35.124503",
+  "retrieval_time": "2026-12-10T06:55:13.366834",
+  "provider_reported_pb_ratio": 0.95,
+  "statements_retrieved_at": "2026-12-10T06:55:13.366834",
   "retained_fields": []
 }

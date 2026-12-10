@@ -5,7 +5,7 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Kitex Garments Limited manufactures and sells fabric and readymade garments for infants and children in India, the United States, and internationally. It also manufactures and exports knitted fabrics and infant garments. Kitex Garments Limited was incorporated in 1992 and is headquartered in Ernakulam, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3464.32,
+  "market_cap_cr": 3442.57,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:42:26.990047",
-  "provider_reported_pb_ratio": 3.34,
-  "statements_retrieved_at": "2026-12-10T05:42:26.990047",
+  "retrieval_time": "2026-12-10T07:06:25.079619",
+  "provider_reported_pb_ratio": 3.32,
+  "statements_retrieved_at": "2026-12-10T07:06:25.079619",
   "retained_fields": []
 }

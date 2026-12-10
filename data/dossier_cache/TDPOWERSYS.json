@@ -5,8 +5,8 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "TD Power Systems Limited, together with its subsidiaries, manufactures and sells AC generators and electric motors in India and internationally. The company offers steam turbine, gas turbine, hydro turbine, gas engine, and diesel engine generators; and induction, traction, and synchronous motors; and hydro, and diesel power plants, as well as geothermal and wind applications. It also provides design and manufacturing services; spares and refurbishment services; and after-sales services. The company's products are used in data centers, renewable energy, oil and gas, thermal power, railways, steel, marine, pulp and paper, sugar and ethanol, textiles, irrigation, and cement plants applications. TD Power Systems Limited was incorporated in 1999 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 21369.92,
-  "pe_ratio": 60.93,
+  "market_cap_cr": 21339.38,
+  "pe_ratio": 60.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 42.7,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:05:56.903656",
-  "provider_reported_pb_ratio": 15.57,
-  "statements_retrieved_at": "2026-12-10T06:05:56.903656",
+  "retrieval_time": "2026-12-10T07:40:11.651046",
+  "provider_reported_pb_ratio": 15.55,
+  "statements_retrieved_at": "2026-12-10T07:40:11.651046",
   "retained_fields": []
 }

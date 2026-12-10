@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Gujarat Themis Biosyn Limited engages in the manufacture of pharmaceuticals, medicinal chemicals, and active pharmaceutical ingredients in India and internationally. The company offers bulk drugs on job work basis in India. Its products include Rifamycin-S, an intermediate for the treatment of tuberculosis, Mycobacterium avium complex, leprosy, and Legionnaires' disease; Rifamycin-O, an antibiotic for the treatment of traveller's diarrhea, irritable bowel syndrome, and hepatic encephalopathy; and Lovastatin. The company was incorporated in 1981 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4950.19,
-  "pe_ratio": 189.52,
+  "market_cap_cr": 4889.38,
+  "pe_ratio": 187.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 87.96,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:35:19.467865",
-  "provider_reported_pb_ratio": 4.07,
-  "statements_retrieved_at": "2026-12-10T05:35:19.467865",
+  "retrieval_time": "2026-12-10T06:56:17.833100",
+  "provider_reported_pb_ratio": 4.02,
+  "statements_retrieved_at": "2026-12-10T06:56:17.833100",
   "retained_fields": []
 }

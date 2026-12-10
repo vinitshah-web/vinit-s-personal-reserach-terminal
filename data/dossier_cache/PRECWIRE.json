@@ -5,8 +5,8 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "Precision Wires India Limited manufactures and sells insulated enamelled winding wires and other insulated electric conductors in India and internationally. The company offers enamelled round and rectangular winding wires, continuously transposed conductors, paper/mica/nomex insulated copper conductors, and submersible winding wires. It serves static and rotating electric equipment, auto-electrical, electronics, refrigeration and air conditioning, consumable durables, etc., as well as small consumers through dealer-sector. Precision Wires India Limited was incorporated in 1989 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 7337.91,
-  "pe_ratio": 39.82,
+  "market_cap_cr": 7319.63,
+  "pe_ratio": 40.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 53.38,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:54:39.162400",
-  "provider_reported_pb_ratio": 7.52,
-  "statements_retrieved_at": "2026-12-10T05:54:39.162400",
+  "retrieval_time": "2026-12-10T07:23:50.073422",
+  "provider_reported_pb_ratio": 7.5,
+  "statements_retrieved_at": "2026-12-10T07:23:50.073422",
   "retained_fields": []
 }

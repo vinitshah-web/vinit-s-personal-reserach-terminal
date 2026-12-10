@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Industrial Investment Trust Limited, a non-banking financial company, engages in the investment activities in India. It invests in equity shares, mutual funds, fixed deposits, and treasury bills. The company also provides loan against property and securities; lease rental discounting; and corporate loans. In addition, it engages in the real estate activities and construction of residential complexes, as well as offers advisory and consultancy services. The company was incorporated in 1933 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 202.95,
-  "pe_ratio": 88.98,
+  "market_cap_cr": 198.6,
+  "pe_ratio": 87.07,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 193.59,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:38:07.359928",
-  "provider_reported_pb_ratio": 0.5,
-  "statements_retrieved_at": "2026-12-10T05:38:07.359928",
+  "retrieval_time": "2026-12-10T07:00:17.898258",
+  "provider_reported_pb_ratio": 0.49,
+  "statements_retrieved_at": "2026-12-10T07:00:17.898258",
   "retained_fields": []
 }

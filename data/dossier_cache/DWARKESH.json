@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Dwarikesh Sugar Industries Limited engages in the manufacture and sale of sugar in India. It is also involved in the co-generation and sale of power; manufacture of industrial alcohol, molasses, and ethanol; and production of hand sanitizers and liquid carbon dioxide. The company was formerly known as Dwarka Sugar Limited and changed its name to Dwarikesh Sugar Industries Limited in April 1994. Dwarikesh Sugar Industries Limited was incorporated in 1993 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 915.57,
-  "pe_ratio": 26.85,
+  "market_cap_cr": 929.47,
+  "pe_ratio": 27.26,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 42.66,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:29:13.861154",
-  "provider_reported_pb_ratio": 1.16,
-  "statements_retrieved_at": "2026-12-10T05:29:13.861154",
+  "retrieval_time": "2026-12-10T06:47:39.439248",
+  "provider_reported_pb_ratio": 1.18,
+  "statements_retrieved_at": "2026-12-10T06:47:39.439248",
   "retained_fields": []
 }

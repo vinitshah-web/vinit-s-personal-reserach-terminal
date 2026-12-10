@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "KSE Limited manufactures and sells ready mixed cattle feed products in India. The company operates through Animal Feed, Oil Cake Processing, and Dairy segments. It provides ready-mixed animal feed and feed supplements, de-oiled coconut cakes, refined coconut, solvent extracted coconut oils, milk products, and ice creams under the Vesta brand name. The company offers its products through a network of dealers and retailers. KSE Limited was incorporated in 1963 and is based in Thrissur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 516.7,
-  "pe_ratio": 41.83,
+  "market_cap_cr": 513.7,
+  "pe_ratio": 41.59,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 101.43,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:43:16.013102",
-  "provider_reported_pb_ratio": 1.59,
-  "statements_retrieved_at": "2026-12-10T05:43:16.013102",
+  "retrieval_time": "2026-12-10T07:07:35.486840",
+  "provider_reported_pb_ratio": 1.58,
+  "statements_retrieved_at": "2026-12-10T07:07:35.486840",
   "retained_fields": []
 }

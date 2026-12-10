@@ -5,8 +5,8 @@
   "industry": "Building Materials",
   "business_summary": "J.K. Cement Limited manufactures and sells cement and its related products in India and internationally. The company offers grey cement products; JKMaxx paints, including interior and exterior emulsions, distemper, enamel, and primers; wall putty; and white cement. It also provides tile adhesives and grouts; and wood finishes, as well as construction chemicals solutions. The company was founded in 1975 and is headquartered in Kanpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 39445.44,
-  "pe_ratio": 40.86,
+  "market_cap_cr": 39337.27,
+  "pe_ratio": 40.75,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 950.7,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:40:40.306125",
-  "provider_reported_pb_ratio": 5.37,
-  "statements_retrieved_at": "2026-12-10T05:40:40.306125",
+  "retrieval_time": "2026-12-10T07:03:53.986704",
+  "provider_reported_pb_ratio": 5.35,
+  "statements_retrieved_at": "2026-12-10T07:03:53.986704",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Bigbloc Construction Limited, together with its subsidiaries, engages in manufacturing, sales, and marketing of aerated autoclave concrete blocks in India. The company offers AAC wall panels, block jointing mortar, tile adhesives and gypsum plaster, and other construction chemicals. It markets its products under the NXTBLOC, NXTPLAST, NXTFIX, and ZMARTBUILD brand names. Bigbloc Construction Limited was founded in 2010 and is based in Surat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 432.51,
-  "pe_ratio": 436.43,
+  "market_cap_cr": 432.37,
+  "pe_ratio": 436.29,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 9.28,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:23:15.703735",
+  "retrieval_time": "2026-12-10T06:39:06.202477",
   "provider_reported_pb_ratio": 3.29,
-  "statements_retrieved_at": "2026-12-10T05:23:15.703735",
+  "statements_retrieved_at": "2026-12-10T06:39:06.202477",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Financial Data & Stock Exchanges",
   "business_summary": "CRISIL Limited, an analytical company, provides ratings, research, and risk and policy consulting services in India, Europe, North America, and internationally. It operates through two segment, Rating Services; and Research, Analytics and Solutions. The company offers credit ratings for corporates, banks, and bank loans; credit analysis services; grading services; and analytical services. It also provides research and risk solutions, industry reports, customized research assignments, subscription to data services, training, and advisory services; and a range of risk management tools, analytics, and solutions for financial institutions, banks, and corporates. The company was formerly known as The Credit Rating Information Services of India Limited and changed its name to CRISIL Limited in December 2003. CRISIL Limited was incorporated in 1987 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 28520.71,
+  "market_cap_cr": 28521.44,
   "pe_ratio": 32.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:26:50.037973",
+  "retrieval_time": "2026-12-10T06:44:15.346583",
   "provider_reported_pb_ratio": 8.72,
-  "statements_retrieved_at": "2026-12-10T05:26:50.037973",
+  "statements_retrieved_at": "2026-12-10T06:44:15.346583",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Footwear & Accessories",
   "business_summary": "AKI India Limited manufactures and trades leather and leather goods in India. It also exports its products. The company was formerly known as AKI India Private Limited and changed its name to AKI India Limited. AKI India Limited was incorporated in 1994 and is based in Kanpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 52.33,
-  "pe_ratio": 20.28,
+  "market_cap_cr": 50.67,
+  "pe_ratio": 16.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2.94,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:18:02.895832",
-  "provider_reported_pb_ratio": 1.73,
-  "statements_retrieved_at": "2026-12-10T05:18:02.895832",
+  "retrieval_time": "2026-12-10T06:31:41.326994",
+  "provider_reported_pb_ratio": 1.67,
+  "statements_retrieved_at": "2026-12-10T06:31:41.326994",
   "retained_fields": []
 }

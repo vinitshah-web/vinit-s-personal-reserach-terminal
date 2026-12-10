@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Ginni Filaments Limited manufactures and sells textile products in India and internationally. The company offers non-woven fabrics comprising viscose-polyester blends, polyester, viscose, and cotton enriched blends that are used in personal care, hygiene, and medical industries. It also provides garments; wipes and cosmetics; and hygiene, hair care, skin care, body care, women care, medical, home care, and baby care products. The company sells its products under the GINNI brand name. Ginni Filaments Limited was incorporated in 1982 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 318.62,
-  "pe_ratio": 8.94,
+  "market_cap_cr": 316.48,
+  "pe_ratio": 8.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 29.64,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T05:33:10.622878",
-  "provider_reported_pb_ratio": 1.26,
-  "statements_retrieved_at": "2026-12-10T05:33:10.622878",
+  "retrieval_time": "2026-12-10T06:53:13.489281",
+  "provider_reported_pb_ratio": 1.25,
+  "statements_retrieved_at": "2026-12-10T06:53:13.489281",
   "retained_fields": []
 }
