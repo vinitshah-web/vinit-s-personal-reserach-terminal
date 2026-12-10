@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Indiabulls Limited, together with its subsidiaries, engages in the in financial services and digital platforms business in India. The company engages in real estate development, stock broking, asset reconstruction, digital payments and financial services, and equipment leasing. The company was formerly known as Yaari Digital Integrated Services Limited and changed its name to Indiabulls Limited in October 2025. Indiabulls Limited was incorporated in 2007 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6398.83,
-  "pe_ratio": 11.62,
+  "market_cap_cr": 6246.31,
+  "pe_ratio": 11.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 16.3,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:35:39.252713",
-  "provider_reported_pb_ratio": 1.73,
-  "statements_retrieved_at": "2026-12-09T02:35:39.252713",
+  "retrieval_time": "2026-12-10T05:37:36.823708",
+  "provider_reported_pb_ratio": 1.68,
+  "statements_retrieved_at": "2026-12-10T05:37:36.823708",
   "retained_fields": []
 }

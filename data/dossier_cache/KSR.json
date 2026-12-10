@@ -5,8 +5,8 @@
   "industry": "Footwear & Accessories",
   "business_summary": "KSR Footwear Limited engages in the manufacturing and wholesale trading of footwear products and accessories in India. It offers men, womens, kids, boys, and girls collection products in EVA, basic and premium Hawaii, PVC, PVC DIP, PU, and stuck on varieties. The company sells its products under Khadim, Kalypso, Fitnxt, Fliers, Dunford, Wash n Wear, Pugo, and Schooldays brands through dealer outlets and multi-brand stores. KSR Footwear Limited was incorporated in 2023 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 55.76,
-  "pe_ratio": 5.87,
+  "market_cap_cr": 54.36,
+  "pe_ratio": 5.83,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 42.04,
@@ -63,10 +63,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:42:22.533553",
-  "provider_reported_pb_ratio": 0.72,
-  "statements_retrieved_at": "2026-12-09T02:42:22.533553",
-  "previous_retrieval_time": "2026-12-09T01:26:35.739944",
+  "retrieval_time": "2026-12-10T05:43:21.186983",
+  "provider_reported_pb_ratio": 0.7,
+  "statements_retrieved_at": "2026-12-10T05:43:21.186983",
+  "previous_retrieval_time": "2026-12-09T02:42:22.533553",
   "retained_fields": [
     "previous_retrieval_time"
   ]

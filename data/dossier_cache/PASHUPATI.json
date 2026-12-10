@@ -5,15 +5,15 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Pashupati Cotspin Limited engages in the ginning, manufacture, processing, and sale of cotton bales, cotton yarn, and black cotton seeds (delineate seeds) in India. It offers yarn cones, cotton cakes, and seed; eli twist and lycra cotton yarn and wash oil. The company also offers BCI, organic, and other types of cotton yarns. Pashupati Cotspin Limited was founded in 1997 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1004.65,
-  "pe_ratio": 67.0,
+  "market_cap_cr": 907.19,
+  "pe_ratio": 65.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.41,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 39.46,
   "fifty_two_week_high": 62.196,
-  "fifty_two_week_low": 25.46,
+  "fifty_two_week_low": 22.99,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:53:52.354587",
-  "provider_reported_pb_ratio": 5.77,
-  "statements_retrieved_at": "2026-12-09T02:53:52.354587",
+  "retrieval_time": "2026-12-10T05:52:59.047128",
+  "provider_reported_pb_ratio": 5.21,
+  "statements_retrieved_at": "2026-12-10T05:52:59.047128",
   "retained_fields": []
 }

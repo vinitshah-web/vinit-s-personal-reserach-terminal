@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Nestl\u00e9 India Limited engages in the manufacture and sale of food products in India and internationally. It offers milk products and nutrition, including dairy whitener, condensed milk, UHT milk, yogurt, maternal and infant formula, baby foods, health care nutrition; prepared dishes and cooking aids, such as noodles, sauces, seasonings, pasta, cereals, and pet foods; powdered and liquid beverages comprising instant coffee and tea, as well as ready to drink beverages; and confectionery items consisting of bar countlines, tablets, and sugar confectionery products. The company was incorporated in 1959 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 251837.86,
-  "pe_ratio": 61.75,
+  "market_cap_cr": 249948.09,
+  "pe_ratio": 61.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 29.98,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:50:23.124791",
-  "provider_reported_pb_ratio": 43.56,
-  "statements_retrieved_at": "2026-12-09T02:50:23.124791",
+  "retrieval_time": "2026-12-10T05:50:02.609196",
+  "provider_reported_pb_ratio": 43.23,
+  "statements_retrieved_at": "2026-12-10T05:50:02.609196",
   "retained_fields": []
 }

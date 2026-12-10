@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Keystone Realtors Limited engages in the real estate construction, development, and other related activities in India. It develops residential portfolios, such as cluster redevelopments, integrated townships, commercial developments, and plotted development, as well as luxury residences, gated communities, and rise towers. The company also develops commercial and residential buildings; and villa plot projects. Keystone Realtors Limited was incorporated in 1995 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4860.2,
-  "pe_ratio": 23.4,
+  "market_cap_cr": 4702.26,
+  "pe_ratio": 22.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 240.1,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:59:46.480862",
-  "provider_reported_pb_ratio": 1.6,
-  "statements_retrieved_at": "2026-12-09T02:59:46.480862",
+  "retrieval_time": "2026-12-10T05:58:05.606123",
+  "provider_reported_pb_ratio": 1.55,
+  "statements_retrieved_at": "2026-12-10T05:58:05.606123",
   "retained_fields": []
 }

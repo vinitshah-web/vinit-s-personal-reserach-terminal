@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Vaswani Industries Limited engages in the manufacture and trading of iron and steel products in India. It operates through the Iron & Steel, Power, Real Estate, and Agri Division segments. The company offers alloy ingots, billets and blooms, power and sponge irons, as well as value-added products, including induction furnace, steel billets, rolling mill, thermo-mechanically treated bars, and forging and casting products. It also generates electricity through waste heat recovery boilers with an installed capacity of 11.5 megawatts. Vaswani Industries Limited was incorporated in 2003 and is headquartered in Raipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 143.07,
-  "pe_ratio": 26.51,
+  "market_cap_cr": 141.2,
+  "pe_ratio": 26.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 47.99,
@@ -93,12 +93,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T03:12:45.014742",
-  "provider_reported_pb_ratio": 0.86,
-  "statements_retrieved_at": "2026-12-09T03:12:45.014742",
-  "previous_retrieval_time": "2026-12-09T01:52:23.918001",
+  "retrieval_time": "2026-12-10T06:09:00.513810",
+  "provider_reported_pb_ratio": 0.85,
+  "statements_retrieved_at": "2026-12-10T06:09:00.513810",
+  "previous_retrieval_time": "2026-12-09T03:12:45.014742",
   "retained_fields": [
-    "pe_ratio",
     "previous_retrieval_time"
   ]
 }

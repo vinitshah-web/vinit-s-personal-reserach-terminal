@@ -5,14 +5,14 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Eris Lifesciences Limited, together with its subsidiaries, provides domestic branded formulations for chronic and sub-chronic therapies in India and internationally. The company offers various branded formulations in various therapeutic areas, such as anti\u0096diabetes, cardiovascular, nutrition, dermatology, neuroscience, gynecology, nephrology, and oncology, as well as central nervous system, women's health, GLP-1, and vitamins/minerals/nutrients. It also provides patient care services, including ambulatory blood pressure measurement, ambulatory electrocardiogram monitoring, continuous glucose monitoring system, sleep device, antenatal care, and early neuropathy screening solutions, as well as polycystic ovary syndrome screening, diagnosis, and management. The company offers its products through wholesale drug distributors, stockists, retail and e-commerce pharmacies. Eris Lifesciences Limited was incorporated in 2007 and is headquartered in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18126.19,
-  "pe_ratio": 25.41,
+  "market_cap_cr": 17826.52,
+  "pe_ratio": 25.28,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 298.95,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 13.8739,
-  "fifty_two_week_high": 1740.0,
+  "fifty_two_week_high": 1700.0,
   "fifty_two_week_low": 1069.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:27:32.510710",
-  "provider_reported_pb_ratio": 4.37,
-  "statements_retrieved_at": "2026-12-09T02:27:32.510710",
+  "retrieval_time": "2026-12-10T05:30:51.057352",
+  "provider_reported_pb_ratio": 4.3,
+  "statements_retrieved_at": "2026-12-10T05:30:51.057352",
   "retained_fields": []
 }

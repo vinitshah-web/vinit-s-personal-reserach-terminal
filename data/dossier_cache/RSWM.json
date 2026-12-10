@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "RSWM Limited operates as a textile manufacturer in India, Europe, the Middle East, Africa, South East and Far East Asia, and the United States. The company operates through Yarn and Fabric segments. It offers cotton, synthetic, core-spun, hollow-core, zero-twist, melange, eco-friendly, specialty, and recycled yarns used for knitting, weaving, suiting, shirting, home furnishings, carpets, sewing threads, and industrial textiles. The company was formerly known as Rajasthan Spinning & Weaving Mills Ltd. RSWM Limited was incorporated in 1960 and is headquartered in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1027.29,
-  "pe_ratio": 12.67,
+  "market_cap_cr": 1030.11,
+  "pe_ratio": 12.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 333.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:59:28.882685",
-  "provider_reported_pb_ratio": 0.65,
-  "statements_retrieved_at": "2026-12-09T02:59:28.882685",
+  "retrieval_time": "2026-12-10T05:57:50.355263",
+  "provider_reported_pb_ratio": 0.66,
+  "statements_retrieved_at": "2026-12-10T05:57:50.355263",
   "retained_fields": []
 }

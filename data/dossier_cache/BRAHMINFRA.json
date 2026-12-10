@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Brahmaputra Infrastructure Limited, together with its subsidiaries, operates as an infrastructure company in India. The company operates through two segments: EPC Division and Real Estate Division. The company offers engineering, procurement, and construction services for infrastructure projects, such as bridges, flyovers, highways, airports, flood protection, building construction, and tunnel and mining projects. It also develops real estate properties, such as shopping malls, city centers, and industrial parks. Brahmaputra Infrastructure Limited was founded in 1987 and is based in Guwahati, India.",
   "business_summary_reason": null,
-  "market_cap_cr": null,
-  "pe_ratio": 6.06,
+  "market_cap_cr": 370.22,
+  "pe_ratio": 5.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 131.43,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": null,
+  "shares_outstanding_cr": 2.9018,
   "fifty_two_week_high": 194.65,
-  "fifty_two_week_low": 134.83,
+  "fifty_two_week_low": 124.52,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:19:37.460618",
-  "provider_reported_pb_ratio": 1.06,
-  "statements_retrieved_at": "2026-12-09T02:19:37.460618",
+  "retrieval_time": "2026-12-10T05:24:10.080947",
+  "provider_reported_pb_ratio": 0.97,
+  "statements_retrieved_at": "2026-12-10T05:24:10.080947",
   "retained_fields": []
 }

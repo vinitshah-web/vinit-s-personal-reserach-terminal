@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Reliance Industrial Infrastructure Limited engages in the infrastructure and support services activities in India. The company is involved in setting up and operating industrial infrastructure; transportation of petroleum products, natural gas, and raw water through its pipelines; and other infrastructure support services. It primarily operates in Mumbai and the Rasayani regions of Maharashtra, as well as the Surat and Jamnagar belts of Gujarat. The company was formerly known as CPPL Limited and changed its name to Reliance Industrial Infrastructure Limited in March 1994. Reliance Industrial Infrastructure Limited is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1051.04,
-  "pe_ratio": 88.56,
+  "market_cap_cr": 1041.98,
+  "pe_ratio": 86.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 306.12,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:58:41.399156",
-  "provider_reported_pb_ratio": 2.27,
-  "statements_retrieved_at": "2026-12-09T02:58:41.399156",
+  "retrieval_time": "2026-12-10T05:57:09.483848",
+  "provider_reported_pb_ratio": 2.25,
+  "statements_retrieved_at": "2026-12-10T05:57:09.483848",
   "retained_fields": []
 }

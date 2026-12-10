@@ -5,15 +5,15 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "S&S Power Switchgear Limited, together with its subsidiaries, provides transmission and distribution equipment for the power sector in India and the United Kingdom. The company provides center and double break, pantograph, knee type, and vertical break disconnectors; and spare parts and replacement components including mechanical parts, electrical contacts, insulators, operating mechanisms, and arc suppression systems. It also provides repair, refurbishment, and replacement service; retrofit solutions; and technical services. The company was incorporated in 1975 and is headquartered in Maraimalai Nagar, India. S&S Power Switchgear Limited is a subsidiary of Hamilton & Company Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 322.36,
-  "pe_ratio": 39.88,
+  "market_cap_cr": 320.76,
+  "pe_ratio": 37.83,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 72.23,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.2342,
   "fifty_two_week_high": 444.95,
-  "fifty_two_week_low": 193.5,
+  "fifty_two_week_low": 224.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:59:51.110120",
-  "provider_reported_pb_ratio": 3.62,
-  "statements_retrieved_at": "2026-12-09T02:59:51.110120",
+  "retrieval_time": "2026-12-10T05:58:09.647712",
+  "provider_reported_pb_ratio": 3.6,
+  "statements_retrieved_at": "2026-12-10T05:58:09.647712",
   "retained_fields": []
 }

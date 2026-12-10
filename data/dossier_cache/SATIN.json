@@ -5,15 +5,15 @@
   "industry": "Credit Services",
   "business_summary": "Satin Creditcare Network Limited, a non-banking finance company, provides micro finance services in India. The company offers microcredit to economically active women in rural, semi-urban, and urban regions; loans for income generating purposes, such as agriculture, transportation, trading, and production related business activities; water and sanitation loans; loans for clean energy and various business needs; and loans to corporate institutions and micro finance companies. It also provides financing solutions for solar energy, purchase of bicycles, home appliances, and mobile phones for small businesses and individuals; micro, small, and medium enterprise loans for merchants, retailers, wholesalers, manufacturers, service providers, salaried, self-employed professionals, and agri businesses; and housing loans. The company was formerly known as Satin Leasing & Finance Private Limited and changed its name to Satin Creditcare Network Limited in April 2000. Satin Creditcare Network Limited was incorporated in 1990 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2712.41,
-  "pe_ratio": 5.09,
+  "market_cap_cr": 2646.2,
+  "pe_ratio": 4.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 288.21,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.9988,
   "fifty_two_week_high": 274.14,
-  "fifty_two_week_low": 135.81,
+  "fifty_two_week_low": 136.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T03:01:04.921462",
-  "provider_reported_pb_ratio": 0.86,
-  "statements_retrieved_at": "2026-12-09T03:01:04.921462",
+  "retrieval_time": "2026-12-10T05:59:09.605745",
+  "provider_reported_pb_ratio": 0.83,
+  "statements_retrieved_at": "2026-12-10T05:59:09.605745",
   "retained_fields": []
 }

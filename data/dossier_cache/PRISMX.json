@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Prismx Global Ventures Limited trades in commodities, shares, and securities in India. The company operates through Trading and Finance Business segment. It also offers digital media and financial investment services. The company was formerly known as Gromo Trade & Consultancy Limited and changed its name to Prismx Global Ventures Limited in January 2020. Prismx Global Ventures Limited was incorporated in 1973 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 20.64,
-  "pe_ratio": 4.7,
+  "market_cap_cr": 20.2,
+  "pe_ratio": 4.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2.03,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:56:02.843819",
+  "retrieval_time": "2026-12-10T05:54:54.016462",
   "provider_reported_pb_ratio": 0.23,
-  "statements_retrieved_at": "2026-12-09T02:56:02.843819",
+  "statements_retrieved_at": "2026-12-10T05:54:54.016462",
   "retained_fields": []
 }

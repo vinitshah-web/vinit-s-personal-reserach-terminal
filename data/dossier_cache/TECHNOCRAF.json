@@ -5,14 +5,14 @@
   "industry": "Infrastructure Operations",
   "business_summary": "Technocraft Ventures Limited engages in the engineering, procurement, and construction (EPC) turnkey projects. It develops EPC of water supply scheme projects (WSSPs), sewerage networks, sewerage treatment plants (STPs), wastewater treatment plants, transmission mains, and reservoirs water and wastewater infrastructures; EPC of road and highway projects; residential buildings; power transmission and distribution networks, electrical substations, and electrification schemes; trenchless, pipeline installation, and micro tunnelling works; and operation and maintenance of micro-tunneling and trenchless methods, STPs, water supply scheme projects, and sewer networks. The company was incorporated in 1998 and is based in Noida, India. Technocraft Ventures Limited operates as a subsidiary of Kartikey Constructions.",
   "business_summary_reason": null,
-  "market_cap_cr": 2233.99,
-  "pe_ratio": 41.26,
+  "market_cap_cr": 2251.22,
+  "pe_ratio": 41.22,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 115.95,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.9606,
-  "fifty_two_week_high": 574.8,
+  "fifty_two_week_high": 578.4,
   "fifty_two_week_low": 284.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T03:09:18.432820",
-  "provider_reported_pb_ratio": 4.86,
-  "statements_retrieved_at": "2026-12-09T03:09:18.432820",
+  "retrieval_time": "2026-12-10T06:06:05.614245",
+  "provider_reported_pb_ratio": 4.9,
+  "statements_retrieved_at": "2026-12-10T06:06:05.614245",
   "retained_fields": []
 }

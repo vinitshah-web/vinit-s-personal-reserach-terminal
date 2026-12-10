@@ -5,14 +5,14 @@
   "industry": "Packaged Foods",
   "business_summary": "Ganges Securities Limited, through its subsidiaries, engages in the manufacture and sale of tea and other related agricultural produce in India. It also invests and deals in securities and in immovable properties. The company was incorporated in 2015 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 120.22,
-  "pe_ratio": 30.2,
+  "market_cap_cr": 118.04,
+  "pe_ratio": 28.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 637.26,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.0004,
-  "fifty_two_week_high": 149.99,
+  "fifty_two_week_high": 147.96,
   "fifty_two_week_low": 103.31,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:29:39.168768",
+  "retrieval_time": "2026-12-10T05:32:37.136267",
   "provider_reported_pb_ratio": 0.19,
-  "statements_retrieved_at": "2026-12-09T02:29:39.168768",
+  "statements_retrieved_at": "2026-12-10T05:32:37.136267",
   "retained_fields": []
 }

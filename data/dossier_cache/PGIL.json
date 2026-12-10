@@ -5,14 +5,14 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Pearl Global Industries Limited, together with its subsidiaries, manufactures and sells readymade garments in India and internationally. The company offers knits, wovens, denim, outerwear, sleepwear and lounge, childrenswear, woven and knit garments, womenswear, menswear, activewear, and athleisure. It is also involved in the trading of ready-to-wear apparel; and skill development business. The company was formerly known as House of Pearl Fashions Limited. Pearl Global Industries Limited was incorporated in 1987 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14186.8,
-  "pe_ratio": 39.25,
+  "market_cap_cr": 14299.66,
+  "pe_ratio": 39.86,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 180.34,
-  "dividend_yield_pct": 0.5987,
+  "dividend_yield_pct": 0.6009,
   "shares_outstanding_cr": 9.2513,
-  "fifty_two_week_high": 1567.9,
+  "fifty_two_week_high": 1571.0,
   "fifty_two_week_low": 675.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:54:27.804180",
-  "provider_reported_pb_ratio": 8.5,
-  "statements_retrieved_at": "2026-12-09T02:54:27.804180",
+  "retrieval_time": "2026-12-10T05:53:31.083121",
+  "provider_reported_pb_ratio": 8.57,
+  "statements_retrieved_at": "2026-12-10T05:53:31.083121",
   "retained_fields": []
 }

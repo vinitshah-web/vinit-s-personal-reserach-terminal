@@ -5,15 +5,15 @@
   "industry": "Packaged Foods",
   "business_summary": "Euro India Fresh Foods Limited manufactures and markets indian snacks and beverages products under the euro brand name in india. It chips, fryums, namkeen, khakhra, funfill, getmore, bhel, bhakhri, chikki, farali, mango pulp, indian sweets, freshly frozen pulp, celebration packs, as well as authentic indian breads and snacks including tandoor naan, punjabi samosa, and paratha. The company also provides fruit beverages, carbonated, and sparker energy drinks under the euro Fresho and Euro Lemoni names. The company also provides bakery and celebration products. In addition, it exports its products, as well as offers distributes through online grocery and retail platforms. Euro India Fresh Foods Limited was incorporated in 2009 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 570.4,
-  "pe_ratio": 105.99,
+  "market_cap_cr": 589.0,
+  "pe_ratio": 109.45,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 33.79,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.48,
   "fifty_two_week_high": 381.96,
-  "fifty_two_week_low": 204.98,
+  "fifty_two_week_low": 205.47,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:26:18.258844",
-  "provider_reported_pb_ratio": 6.81,
-  "statements_retrieved_at": "2026-12-09T02:26:18.258844",
+  "retrieval_time": "2026-12-10T05:29:45.674655",
+  "provider_reported_pb_ratio": 7.03,
+  "statements_retrieved_at": "2026-12-10T05:29:45.674655",
   "retained_fields": []
 }

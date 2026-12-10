@@ -5,14 +5,14 @@
   "industry": "Real Estate - Development",
   "business_summary": "Nila Infrastructures Limited constructs and develops infrastructure and real estate projects in India. It is involved in the construction of civic urban infrastructure projects, including bus stations, multi-stored car parking, medical campus, bus terminals, commercial and office complex, and other projects, as well as EPC and industrial development, media utility, and PPP projects. The company also develops residential real estate properties, such as flats and apartments; and constructs and leases commercial properties. In addition, it engages in slum rehabilitation and housing redevelopment. The company serves government and private sector clients. Nila Infrastructures Limited was incorporated in 1990 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 272.57,
-  "pe_ratio": 9.11,
+  "market_cap_cr": 276.12,
+  "pe_ratio": 9.35,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 5.33,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 39.3889,
-  "fifty_two_week_high": 10.15,
+  "fifty_two_week_high": 10.08,
   "fifty_two_week_low": 5.81,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:51:09.442391",
-  "provider_reported_pb_ratio": 1.3,
-  "statements_retrieved_at": "2026-12-09T02:51:09.442391",
+  "retrieval_time": "2026-12-10T05:50:43.105902",
+  "provider_reported_pb_ratio": 1.31,
+  "statements_retrieved_at": "2026-12-10T05:50:43.105902",
   "retained_fields": []
 }

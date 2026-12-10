@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Euro Panel Products Limited engages in the manufacture and supply of aluminum composite panels (ACP) in India and Europe. The company provides ACP, HPL, core composite, and honeycomb panels; fire retardant, zinc composite, solid aluminum, and engineered solid panels; and ACP louvers and fins. It offers its products under the Eurobond brand through a network of dealers and distributors. The company also exports its products. It serves pharma/hospitals, automobile, corporate signage, transport, metro and railways, petroleum, government, construction, and banking sectors. The company was founded in 2002 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 311.39,
-  "pe_ratio": 13.29,
+  "market_cap_cr": 308.7,
+  "pe_ratio": 12.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 69.44,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:27:55.108215",
-  "provider_reported_pb_ratio": 1.83,
-  "statements_retrieved_at": "2026-12-09T02:27:55.108215",
+  "retrieval_time": "2026-12-10T05:31:09.968705",
+  "provider_reported_pb_ratio": 1.81,
+  "statements_retrieved_at": "2026-12-10T05:31:09.968705",
   "retained_fields": []
 }

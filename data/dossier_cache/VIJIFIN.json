@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Viji Finance Limited, a non-banking finance company, provides financial products and services in India. It offers personal and business loans, loans against property, gold and education loans, corporate and housing finance, infrastructure/project finance, personal finance, and medical equipment loan services. Viji Finance Limited was formerly known as Panjon Finance Limited and changed its name to Viji Finance Limited in September 2012. Viji Finance Limited was incorporated in 1994 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 270.27,
-  "pe_ratio": 35.45,
+  "market_cap_cr": 244.17,
+  "pe_ratio": 33.03,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2.2,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T03:13:22.865670",
-  "provider_reported_pb_ratio": 5.32,
-  "statements_retrieved_at": "2026-12-09T03:13:22.865670",
+  "retrieval_time": "2026-12-10T06:09:33.211435",
+  "provider_reported_pb_ratio": 4.81,
+  "statements_retrieved_at": "2026-12-10T06:09:33.211435",
   "retained_fields": []
 }

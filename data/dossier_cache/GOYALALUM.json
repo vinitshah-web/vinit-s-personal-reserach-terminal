@@ -5,8 +5,8 @@
   "industry": "Aluminum",
   "business_summary": "Goyal Aluminiums Limited engages in the trading of aluminium and other metals in India. It offers aluminum coils, aluminum section, aluminum sheet, stainless steel, rubber bidding, aluminum giril, and other aluminum parts products. Goyal Aluminiums Limited was incorporated in 2017 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 119.32,
-  "pe_ratio": 34.83,
+  "market_cap_cr": 117.47,
+  "pe_ratio": 35.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.97,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-09T02:31:29.560207",
-  "provider_reported_pb_ratio": 4.25,
-  "statements_retrieved_at": "2026-12-09T02:31:29.560207",
+  "retrieval_time": "2026-12-10T05:34:08.650051",
+  "provider_reported_pb_ratio": 4.18,
+  "statements_retrieved_at": "2026-12-10T05:34:08.650051",
   "retained_fields": []
 }
