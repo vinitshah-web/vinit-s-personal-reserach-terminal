@@ -5,15 +5,15 @@
   "industry": "Steel",
   "business_summary": "S.A.L. Steel Limited manufactures and sells ferro alloys and sponge iron in India. The company offers low silicon and high carbon ferro chrome products for use in steelmaking. It also provides direct reduced iron for use as a substitute for scrap in induction and electric arc furnaces. The company was incorporated in 2003 and is based in Gurugram, India. S.A.L. Steel Limited operates as a subsidiary of Sree Metaliks Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 1290.02,
-  "pe_ratio": 57.86,
+  "market_cap_cr": 1278.15,
+  "pe_ratio": 57.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 11.08,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 14.4767,
   "fifty_two_week_high": 102.4,
-  "fifty_two_week_low": 33.15,
+  "fifty_two_week_low": 33.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:29:36.235687",
-  "provider_reported_pb_ratio": 8.04,
-  "statements_retrieved_at": "2026-12-10T07:29:36.235687",
+  "retrieval_time": "2026-12-11T08:07:46.943128",
+  "provider_reported_pb_ratio": 7.97,
+  "statements_retrieved_at": "2026-12-11T08:07:46.943128",
   "retained_fields": []
 }

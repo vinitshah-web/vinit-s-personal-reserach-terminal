@@ -5,14 +5,14 @@
   "industry": "Apparel Retail",
   "business_summary": "Baazar Style Retail Limited engages in the retail of various apparel and non-apparel consumer products in India. It offers topwear, ethnic wear, bottomwear, and nightwear for women, and for boys and girls; shirts, t-shirts, trousers, sportswear, winter wear, and accessories for men; footwear, bags, accessories, toys, stationery, and travel products; skincare, cosmetics, hygiene and grooming essentials; and home and living products, such as kitchenware, home d\u00e9cor, and appliances. The company operates retail stores under the Style Baazar, Express Baazar, and Mega Baazar names. Baazar Style Retail Limited was incorporated in 2013 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4693.24,
+  "market_cap_cr": 4867.7,
   "pe_ratio": 87.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 73.87,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 7.9117,
-  "fifty_two_week_high": 609.5,
+  "fifty_two_week_high": 623.0,
   "fifty_two_week_low": 229.95,
   "financial_statements": [
     {
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:37:18.470800",
-  "provider_reported_pb_ratio": 8.03,
-  "statements_retrieved_at": "2026-12-10T07:37:18.470800",
-  "previous_retrieval_time": "2026-12-10T06:03:58.659069",
+  "retrieval_time": "2026-12-11T08:13:54.468810",
+  "provider_reported_pb_ratio": 8.33,
+  "statements_retrieved_at": "2026-12-11T08:13:54.468810",
+  "previous_retrieval_time": "2026-12-10T07:37:18.470800",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

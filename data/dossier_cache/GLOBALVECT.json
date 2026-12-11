@@ -5,7 +5,7 @@
   "industry": "Airports & Air Services",
   "business_summary": "Global Vectra Helicorp Limited provides helicopter services for the oil and gas sector in India. The company engages in maintenance, repair and overhaul services. It also offers heli-pilgrimage, airborne geophysical surveys, LIDAR mapping, offshore crew change, oil and gas logistics support, geophysical missions, VIP/VVIP transportation, election flying, corporate travel, defence support, RBI operations, anti-Naxal operations, utility and infrastructure support, emergency response, charter services, underslung cargo operations, remote logistics missions, and government support services. It operates a fleet of approximately 25 helicopters. The company was incorporated in 1998 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 174.9,
+  "market_cap_cr": 171.89,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:53:34.695252",
-  "provider_reported_pb_ratio": -3.36,
-  "statements_retrieved_at": "2026-12-10T06:53:34.695252",
+  "retrieval_time": "2026-12-11T07:38:59.745127",
+  "provider_reported_pb_ratio": -3.3,
+  "statements_retrieved_at": "2026-12-11T07:38:59.745127",
   "retained_fields": []
 }

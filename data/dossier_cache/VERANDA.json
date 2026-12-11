@@ -5,15 +5,15 @@
   "industry": "Education & Training Services",
   "business_summary": "Veranda Learning Solutions Limited operates as an education company in India. The company offers educational services and integrated learning solutions in online, offline hybrid and offline blended models to students, professional career aspirants, graduates, professionals, and working professionals enrolled with courses through career-defining competitive exams, professional courses, exam-oriented courses, short term upskilling, and reskilling courses. It also provides long term and short-term preparatory courses, as well as preparing for exams, such as UPSC, State Public Service commission, staff selection commission, banking, insurance, railways, software upskilling, and Chartered Accountancy; and customized short term skilling courses, long term courses, and other corporate courses. Veranda Learning Solutions Limited was incorporated in 2018 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 186.64,
-  "pe_ratio": 1.15,
+  "market_cap_cr": 176.61,
+  "pe_ratio": 1.09,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 53.76,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 9.6507,
   "fifty_two_week_high": 267.45,
-  "fifty_two_week_low": 18.85,
+  "fifty_two_week_low": 18.12,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:44:55.149368",
-  "provider_reported_pb_ratio": 0.36,
-  "statements_retrieved_at": "2026-12-10T07:44:55.149368",
+  "retrieval_time": "2026-12-11T08:19:56.987810",
+  "provider_reported_pb_ratio": 0.34,
+  "statements_retrieved_at": "2026-12-11T08:19:56.987810",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Steel",
   "business_summary": "Manaksia Steels Limited manufactures and sells secondary steel products in India and internationally. The company offers cold rolled sheets used for interior and exterior panels of automobiles, buses, and commercial vehicles; galvanized corrugated sheets applied in rural housing and factory buildings; galvanized plain sheets used in manufacturing rural housing, factory buildings, containers and water tanks; and pre-painted galvanized coils and sheets for construction and architectural work, such as roofing, cladding, and paneling. In addition, the company offers hot dipped galvanized steel sheets and coils used in building materials, automobiles, white goods, and electronics appliances industry, as well as offers color coated sheets and coils. Further, it provides pre-painted profile, galvanised corrugated, and galvalume (Alu Zinc) coils and sheets. Manaksia Steels Limited was incorporated in 2001 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1048.41,
-  "pe_ratio": 13.29,
+  "market_cap_cr": 996.18,
+  "pe_ratio": 13.07,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 57.84,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 6.5534,
-  "fifty_two_week_high": 164.0,
+  "fifty_two_week_high": 162.98,
   "fifty_two_week_low": 45.11,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:10:59.772968",
-  "provider_reported_pb_ratio": 2.77,
-  "statements_retrieved_at": "2026-12-10T07:10:59.772968",
+  "retrieval_time": "2026-12-11T07:53:02.635079",
+  "provider_reported_pb_ratio": 2.63,
+  "statements_retrieved_at": "2026-12-11T07:53:02.635079",
   "retained_fields": []
 }

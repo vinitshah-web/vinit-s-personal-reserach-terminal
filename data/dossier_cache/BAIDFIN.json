@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Baid Finserv Limited operates as a non-banking finance company in India. The company provides car, new and used commercial vehicle, gold, small and medium enterprises, tractors, construction equipment, and other asset backed loans, as well as loan against property. It also offers life, dwelling, and motor insurance products. The company was formerly known as Baid Leasing and Finance Co. Ltd. and changed its name to Baid Finserv Limited in July 2022. Baid Finserv Limited was incorporated in 1991 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 147.83,
-  "pe_ratio": 8.77,
+  "market_cap_cr": 160.63,
+  "pe_ratio": 9.62,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 15.36,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:36:43.900025",
-  "provider_reported_pb_ratio": 0.59,
-  "statements_retrieved_at": "2026-12-10T06:36:43.900025",
+  "retrieval_time": "2026-12-11T07:25:29.084153",
+  "provider_reported_pb_ratio": 0.65,
+  "statements_retrieved_at": "2026-12-11T07:25:29.084153",
   "retained_fields": []
 }

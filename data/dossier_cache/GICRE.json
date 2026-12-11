@@ -5,7 +5,7 @@
   "industry": "Insurance - Reinsurance",
   "business_summary": "General Insurance Corporation of India engages in the provision of reinsurance services in India and internationally. It provides property, energy, marine, engineering, liability, spares, health, agriculture/weather, motor and workmen compensation, aviation, life, marine hull, cargo and offshore energy, credit, and miscellaneous products. The company was incorporated in 1972 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 58456.61,
+  "market_cap_cr": 58325.03,
   "pe_ratio": 6.47,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:53:06.487251",
+  "retrieval_time": "2026-12-11T07:38:37.401715",
   "provider_reported_pb_ratio": 0.58,
-  "statements_retrieved_at": "2026-12-10T06:53:06.487251",
+  "statements_retrieved_at": "2026-12-11T07:38:37.401715",
   "retained_fields": []
 }

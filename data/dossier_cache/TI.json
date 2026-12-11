@@ -5,14 +5,14 @@
   "industry": "Beverages - Wineries & Distilleries",
   "business_summary": "Tilaknagar Industries Ltd. engages in the manufacture and sale of Indian made foreign liquor and its related products in India. The company offers brandy under the Mansion House, Monarch Legacy, and Courier Napoleon brands; rum under the Madiraa brand; whisky under the Mansion House, Imperial Blue, Seven Islands, and Senate Royale brands; and gin under the Blue Lagoon brand, as well as extra neutral alcohol and cocktails. It also exports its products in Africa, the Middle East, East and South-East Asia, North America, and Europe. Tilaknagar Industries Ltd. was incorporated in 1933 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14052.59,
+  "market_cap_cr": 13928.57,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 122.0,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 24.8038,
-  "fifty_two_week_high": 607.8,
+  "fifty_two_week_high": 610.2,
   "fifty_two_week_low": 381.55,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:41:07.629512",
-  "provider_reported_pb_ratio": 4.64,
-  "statements_retrieved_at": "2026-12-10T07:41:07.629512",
+  "retrieval_time": "2026-12-11T08:16:58.124163",
+  "provider_reported_pb_ratio": 4.6,
+  "statements_retrieved_at": "2026-12-11T08:16:58.124163",
   "retained_fields": []
 }

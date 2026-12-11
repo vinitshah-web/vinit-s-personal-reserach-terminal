@@ -5,14 +5,14 @@
   "industry": "Lodging",
   "business_summary": "EIH Limited, together with its subsidiaries, owns and manages hotels and cruisers under the Oberoi, Trident, and Maidens brand names in India and internationally. It is involved in flight catering, airport restaurants, project management and corporate, resorts, and air charters activities. The company also rents investment properties. EIH Limited was incorporated in 1949 and is based in Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 22262.96,
-  "pe_ratio": 28.9,
+  "market_cap_cr": 22378.66,
+  "pe_ratio": 29.05,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.82,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 62.5364,
-  "fifty_two_week_high": 391.9,
+  "fifty_two_week_high": 379.9,
   "fifty_two_week_low": 271.15,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:48:26.752691",
-  "provider_reported_pb_ratio": 4.1,
-  "statements_retrieved_at": "2026-12-10T06:48:26.752691",
+  "retrieval_time": "2026-12-11T07:34:54.515889",
+  "provider_reported_pb_ratio": 4.12,
+  "statements_retrieved_at": "2026-12-11T07:34:54.515889",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Radhika Jeweltech Limited engages in the manufacture and retail of jewelry in India. The company operates retail outlets that sell platinum, bespoke, gold and gold jewellery, loose diamond and diamond jewellery, as well as customized and polki jewelry. Radhika Jeweltech Limited was founded in 1987 and is based in Rajkot, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 681.0,
-  "pe_ratio": 8.19,
+  "market_cap_cr": 673.32,
+  "pe_ratio": 7.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 37.54,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:25:33.336943",
-  "provider_reported_pb_ratio": 1.54,
-  "statements_retrieved_at": "2026-12-10T07:25:33.336943",
+  "retrieval_time": "2026-12-11T08:04:32.099077",
+  "provider_reported_pb_ratio": 1.52,
+  "statements_retrieved_at": "2026-12-11T08:04:32.099077",
   "retained_fields": []
 }

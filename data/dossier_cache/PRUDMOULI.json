@@ -5,14 +5,14 @@
   "industry": "Confectioners",
   "business_summary": "Prudential Sugar Corporation Ltd. owns and operates sugar mills. Prudential Sugar Corporation Ltd. is based in Chittoor, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 41.44,
-  "pe_ratio": 7.34,
+  "market_cap_cr": 39.7,
+  "pe_ratio": 6.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": null,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.2252,
-  "fifty_two_week_high": 25.32,
+  "fifty_two_week_high": 23.98,
   "fifty_two_week_low": 11.26,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:24:31.665232",
+  "retrieval_time": "2026-12-11T08:03:44.490514",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-10T07:24:31.665232",
+  "statements_retrieved_at": "2026-12-11T08:03:44.490514",
   "retained_fields": []
 }

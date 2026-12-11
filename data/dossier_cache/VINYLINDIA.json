@@ -5,14 +5,14 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Vinyl Chemicals (India) Limited engages in the trading of chemicals in India. The company trades in vinyl acetate monomer. The company was incorporated in 1986 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 507.0,
-  "pe_ratio": 16.55,
+  "market_cap_cr": 535.13,
+  "pe_ratio": 18.67,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 74.06,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.8337,
-  "fifty_two_week_high": 293.7,
+  "fifty_two_week_high": 300.9,
   "fifty_two_week_low": 161.0,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:45:44.394460",
-  "provider_reported_pb_ratio": 3.73,
-  "statements_retrieved_at": "2026-12-10T07:45:44.394460",
+  "retrieval_time": "2026-12-11T08:20:35.390260",
+  "provider_reported_pb_ratio": 3.94,
+  "statements_retrieved_at": "2026-12-11T08:20:35.390260",
   "retained_fields": []
 }

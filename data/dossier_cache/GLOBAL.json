@@ -5,14 +5,14 @@
   "industry": "Education & Training Services",
   "business_summary": "Global Education Limited provides educational and consultancy services in India. It operates through two segments, Educational Training and Development Activities; and Educational Business Support Activities. The company offers infrastructural facilities, online examinations, and training, including medical training, soft skill development, marketing, and publicity through various modes, such as print media, television advertisement, and related services to educational institutions, corporates, and banks. It also provides management advisory services; financial management advisory services; publication; marketing and branding services; training; placements; web design and development; IT managed services and solution; public relation; digital marketing; metro branding; assessment center; cybervidya, and financial advisory services. In addition, the company supplies computer hardware and accessories, tools, and printed materials, such as prospectus, journals, books, and stationery items, etc. for educational institutions. Global Education Limited was incorporated in 2011 and is based in Nagpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 788.97,
-  "pe_ratio": 20.0,
+  "market_cap_cr": 828.88,
+  "pe_ratio": 21.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 30.01,
-  "dividend_yield_pct": 0.313,
+  "dividend_yield_pct": 0.3105,
   "shares_outstanding_cr": 5.0902,
-  "fifty_two_week_high": 163.8,
+  "fifty_two_week_high": 163.4,
   "fifty_two_week_low": 73.36,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:53:31.693723",
-  "provider_reported_pb_ratio": 5.16,
-  "statements_retrieved_at": "2026-12-10T06:53:31.693723",
+  "retrieval_time": "2026-12-11T07:38:57.404351",
+  "provider_reported_pb_ratio": 5.43,
+  "statements_retrieved_at": "2026-12-11T07:38:57.404351",
   "retained_fields": []
 }

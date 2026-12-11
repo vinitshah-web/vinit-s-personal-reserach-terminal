@@ -5,7 +5,7 @@
   "industry": "Lodging",
   "business_summary": "The Byke Hospitality Limited operates in the hospitality business in India. The company operates hotels, resorts, and service apartments. The Byke Hospitality Limited was incorporated in 1990 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 143.51,
+  "market_cap_cr": 141.15,
   "pe_ratio": 0.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:40:57.627827",
-  "provider_reported_pb_ratio": 0.6,
-  "statements_retrieved_at": "2026-12-10T06:40:57.627827",
+  "retrieval_time": "2026-12-11T07:28:52.330359",
+  "provider_reported_pb_ratio": 0.59,
+  "statements_retrieved_at": "2026-12-11T07:28:52.330359",
   "retained_fields": []
 }

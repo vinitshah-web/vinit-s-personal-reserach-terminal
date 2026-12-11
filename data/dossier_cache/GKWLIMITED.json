@@ -5,8 +5,8 @@
   "industry": "Specialty Business Services",
   "business_summary": "GKW Limited provides warehousing and logistics solutions in India. It operates in two segments: Warehousing, and Investment and Treasury. The company leases warehousing facilities; and invests in bank deposits, equity instruments, bonds and mutual funds, and alternative investment funds. It serves its services to textile, lubricants, agricultural tools, paints, jewellery, consumer products, hosiery products, plywood and laminates, pet products, E-commerce, and telecommunication industries. The company was formerly known as Guest Keen Williams Limited. GKW Limited was incorporated in 1931 and is headquartered in Howrah, India. GKW Limited is a subsidiary of Matrix Commercial Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 984.53,
-  "pe_ratio": 69.45,
+  "market_cap_cr": 984.47,
+  "pe_ratio": 69.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4515.07,
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:53:23.073304",
+  "retrieval_time": "2026-12-11T07:38:50.479867",
   "provider_reported_pb_ratio": 0.37,
-  "statements_retrieved_at": "2026-12-10T06:53:23.073304",
-  "previous_retrieval_time": "2026-12-10T05:33:17.143640",
+  "statements_retrieved_at": "2026-12-11T07:38:50.479867",
+  "previous_retrieval_time": "2026-12-10T06:53:23.073304",
   "retained_fields": [
     "previous_retrieval_time"
   ]

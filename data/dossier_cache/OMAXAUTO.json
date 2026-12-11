@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Omax Autos Limited manufactures and sells automotive sheet metal components, frames, long members, and assemblies in India. The company offers chassis assemblies, cross members, bumpers, cross car beam sub-assemblies, fender support brackets, holding brackets for number plates and rear tail lights, rear cross members, side rails, and sub structures for commercial vehicles. It also provides roofs, side walls, underframes, bogie frames, vertical and horizontal dampers, stainless steel benches, bio-toilets, electric loco shells, and diesel locomotives for railways and heavy fabrication industries. The company was incorporated in 1983 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 454.79,
-  "pe_ratio": 8.88,
+  "market_cap_cr": 458.69,
+  "pe_ratio": 8.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 167.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:19:41.223881",
-  "provider_reported_pb_ratio": 1.27,
-  "statements_retrieved_at": "2026-12-10T07:19:41.223881",
+  "retrieval_time": "2026-12-11T07:59:50.970309",
+  "provider_reported_pb_ratio": 1.28,
+  "statements_retrieved_at": "2026-12-11T07:59:50.970309",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Soma Textiles & Industries Limited engages in the execution of highway and road construction projects in India. The company was formerly known as R.B. Rodda & Co. Ltd. and changed its name to Soma Textiles & Industries Limited in January 1992. The company was incorporated in 1940 and is headquartered in Ahmedabad, India. Soma Textiles & Industries Limited operates as a subsidiary of Roadway Solutions India Infra Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 266.66,
-  "pe_ratio": 22.11,
+  "market_cap_cr": 253.35,
+  "pe_ratio": 20.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 51.92,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:35:42.740745",
-  "provider_reported_pb_ratio": 1.51,
-  "statements_retrieved_at": "2026-12-10T07:35:42.740745",
+  "retrieval_time": "2026-12-11T08:12:37.541367",
+  "provider_reported_pb_ratio": 1.44,
+  "statements_retrieved_at": "2026-12-11T08:12:37.541367",
   "retained_fields": []
 }

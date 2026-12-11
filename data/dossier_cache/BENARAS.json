@@ -5,8 +5,8 @@
   "industry": "Lodging",
   "business_summary": "Benares Hotels Limited operates hotels in India. It operates hotels under the Taj Ganges and Taj Nadesar Palace names in Varanasi and The Ginger Hotel name in Gondia, Maharashtra. The company was incorporated in 1971 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1333.67,
-  "pe_ratio": 30.12,
+  "market_cap_cr": 1331.85,
+  "pe_ratio": 29.82,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1724.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T06:38:29.485997",
-  "provider_reported_pb_ratio": 5.95,
-  "statements_retrieved_at": "2026-12-10T06:38:29.485997",
+  "retrieval_time": "2026-12-11T07:26:53.602221",
+  "provider_reported_pb_ratio": 5.94,
+  "statements_retrieved_at": "2026-12-11T07:26:53.602221",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Aerospace & Defense",
   "business_summary": "Rossell Techsys Limited provides engineering and manufacturing solutions for the global aerospace and defense industry in India and internationally. The company provides electrical wiring interconnection system (EWIS) services to rotary and fixed wing military platforms, commercial platforms, weapon systems, avionics, land systems, and marine and space systems, as well as EWIS installation services. It also offers custom electronics assemblies, including hardware, software, firmware, systems engineering, and others for data acquisition and control, power management, signal conditioning interfaces and high-fidelity processing, instrumentation, control systems, communication systems, avionics systems, and electronic systems; and test systems and solutions, as well as fully automatic, semi-automatic, and manual test equipment. In addition, the company provides aftermarket services which include customer training, site surveys and preparation, installation, testing and commissioning, spare parts coordination and liaison, laboratory setup, repairs and rework, obsolescence management, reverse engineering, alternate sourcing, conversions, service life extensions, localizations and indigenization, and modernization, as well as serving as a single point of contact (SPOC) for and representing global OEMs. The company was founded in 2011 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6231.91,
-  "pe_ratio": 193.75,
+  "market_cap_cr": 6224.35,
+  "pe_ratio": 205.36,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 45.05,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.7696,
-  "fifty_two_week_high": 1767.5,
+  "fifty_two_week_high": 1760.0,
   "fifty_two_week_low": 551.9,
   "financial_statements": [
     {
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-10T07:28:00.671955",
-  "provider_reported_pb_ratio": 36.56,
-  "statements_retrieved_at": "2026-12-10T07:28:00.671955",
+  "retrieval_time": "2026-12-11T08:06:31.602793",
+  "provider_reported_pb_ratio": 36.51,
+  "statements_retrieved_at": "2026-12-11T08:06:31.602793",
   "retained_fields": []
 }
