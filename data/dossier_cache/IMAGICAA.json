@@ -5,15 +5,15 @@
   "industry": "Entertainment",
   "business_summary": "Imagicaaworld Entertainment Limited develops and operates theme-based entertainment destinations in India. It operates through Parks and Hotel Divisions. The company operates theme, water, and snow parks under the Imagicaa brand; and operates a hotel under the Novotel Imagicaa Khopoli brand. It also provides food and beverage, merchandise, and other services; parking, lockers, sponsorships, revenue sharing agreements, lease rentals, etc.; hotel accommodation; and operates devotional park, and park and hotel restaurants. It serves individuals, schools, corporate groups, event organizers, and weddings. The company was formerly known as Adlabs Entertainment Limited and changed its name to Imagicaaworld Entertainment Limited in April 2020. Imagicaaworld Entertainment Limited was incorporated in 2010 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2227.72,
-  "pe_ratio": 290.77,
+  "market_cap_cr": 2195.31,
+  "pe_ratio": 286.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 25.3,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 58.9344,
   "fifty_two_week_high": 62.0,
-  "fifty_two_week_low": 36.84,
+  "fifty_two_week_low": 36.8,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:44:31.546401",
-  "provider_reported_pb_ratio": 1.49,
-  "statements_retrieved_at": "2026-12-11T07:44:31.546401",
+  "retrieval_time": "2026-12-12T07:46:47.548479",
+  "provider_reported_pb_ratio": 1.47,
+  "statements_retrieved_at": "2026-12-12T07:46:47.548479",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Packaging & Containers",
   "business_summary": "Hitech Corporation Limited engages in rigid plastic packaging solution business in India. The company offers bottles, cans, caps and closures, custom enhancement, drums, jars, and pails for paints and coatings, lubricants, agrochemicals, food and beverages, pharmaceuticals, nutraceuticals, personal and home care, specialty chemicals and industrial applications. The company was formerly known as Hitech Plast Limited and changed its name to Hitech Corporation Limited in May 2017. Hitech Corporation Limited was incorporated in 1991 and is headquartered in Mumbai, India. Hitech Corporation Limited is a subsidiary of Geetanjali Trading and Investments Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 709.36,
-  "pe_ratio": 35.06,
+  "market_cap_cr": 708.33,
+  "pe_ratio": 35.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 173.29,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:43:12.728328",
+  "retrieval_time": "2026-12-12T07:45:09.124674",
   "provider_reported_pb_ratio": 2.38,
-  "statements_retrieved_at": "2026-12-11T07:43:12.728328",
+  "statements_retrieved_at": "2026-12-12T07:45:09.124674",
   "retained_fields": []
 }

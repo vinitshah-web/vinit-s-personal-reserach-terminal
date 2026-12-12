@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Valiant Laboratories Limited operates as an active pharmaceutical ingredient/bulk drug manufacturing company in India and internationally. The company manufactures paracetamol in various grades, such as Indian/British/European/the United States pharmacopoeias for the treatment of headaches, muscle aches, arthritis, back aches, toothaches, cold, and fever. It also manufactures and sells specialty chemicals and chemical intermediates, including chlorophenol derivatives, benzene-based specialty chemicals and other chemical intermediates to agrochemicals, pharmaceuticals, dyes and pigments, polymers, personal care, and allied industries. The company was formerly known as Bharat Chemicals and changed its name to Valiant Laboratories Limited in August 2021. The company was founded in 1980 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 483.11,
-  "pe_ratio": 32.11,
+  "market_cap_cr": 483.38,
+  "pe_ratio": 31.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 64.32,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:19:28.073111",
+  "retrieval_time": "2026-12-12T08:29:54.959897",
   "provider_reported_pb_ratio": 1.38,
-  "statements_retrieved_at": "2026-12-11T08:19:28.073111",
+  "statements_retrieved_at": "2026-12-12T08:29:54.959897",
   "retained_fields": []
 }

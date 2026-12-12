@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Faze Three Limited manufactures and exports home textile products and auto fabrics in India, the United States, the United Kingdom, Europe, and internationally. The company offers bathmats, rugs, blankets, throws, cushions, durries, hand tufted carpets, cushion covers, curtains, chairpads, poly cotton and cotton mask, table covers, patio mats, seat covers, floor coverings, etc.; and recycled yarn, germieshield, microcapsules, boost yarn, and ani-flammatory yarn, as well as provides outdoor textiles, pet products, and beach products. It markets its products under the AA Living and NatureStep brand names. The company serves retailers, hotels, automotive, and cruises. Faze Three Limited was founded in 1982 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1501.88,
-  "pe_ratio": 29.45,
+  "market_cap_cr": 1589.75,
+  "pe_ratio": 31.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 197.78,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.4271,
-  "fifty_two_week_high": 686.5,
+  "fifty_two_week_high": 700.0,
   "fifty_two_week_low": 322.1,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:36:50.199590",
-  "provider_reported_pb_ratio": 3.13,
-  "statements_retrieved_at": "2026-12-11T07:36:50.199590",
+  "retrieval_time": "2026-12-12T07:37:13.563337",
+  "provider_reported_pb_ratio": 3.31,
+  "statements_retrieved_at": "2026-12-12T07:37:13.563337",
   "retained_fields": []
 }

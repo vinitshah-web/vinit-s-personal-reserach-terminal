@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Kolte-Patil Developers Limited operates as a real estate development company in India. It constructs and develops residential complexes, commercial spaces, IT parks, and integrated townships; rents immovable properties; and provides project management services for managing and developing real estate projects. It serves retail clients, middle-income groups, and high-net worth individuals. The company markets its projects under the Kolte-Patil and 24K brands. Kolte-Patil Developers Limited was founded in 1970 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4223.39,
-  "pe_ratio": 30.12,
+  "market_cap_cr": 4190.58,
+  "pe_ratio": 29.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 152.76,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:49:38.240848",
-  "provider_reported_pb_ratio": 3.12,
-  "statements_retrieved_at": "2026-12-11T07:49:38.240848",
+  "retrieval_time": "2026-12-12T07:53:04.758494",
+  "provider_reported_pb_ratio": 3.09,
+  "statements_retrieved_at": "2026-12-12T07:53:04.758494",
   "retained_fields": []
 }

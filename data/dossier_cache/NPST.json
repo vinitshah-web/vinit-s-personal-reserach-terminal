@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "Network People Services Technologies Limited develops banking and payments infrastructure for Banks and financial institutions, payment aggregators, and consumers in India. The company operates as a technology service provider (TSP) and payment platform-as-a-service (PPaaS) provider. It also offers online and offline transaction processing, banking super apps, fraud prevention, dispute management, and compliance technology. Network People Services Technologies Limited was incorporated in 2013 and is based in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3632.96,
-  "pe_ratio": 73.38,
+  "market_cap_cr": 3637.34,
+  "pe_ratio": 72.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 220.87,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:59:13.024608",
-  "provider_reported_pb_ratio": 7.88,
-  "statements_retrieved_at": "2026-12-11T07:59:13.024608",
+  "retrieval_time": "2026-12-12T08:05:00.233375",
+  "provider_reported_pb_ratio": 7.89,
+  "statements_retrieved_at": "2026-12-12T08:05:00.233375",
   "retained_fields": []
 }

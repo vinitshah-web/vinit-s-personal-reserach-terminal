@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Subros Limited engages in the manufacture and sale of thermal products for automotive applications in India and internationally. The company offers compressors, HVAC, radiators, condensers, evaporators, heaters, tubes and hoses, bus and rail AC kit, transport and commercial cooling solutions. The company was incorporated in 1985 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4201.51,
-  "pe_ratio": 24.68,
+  "market_cap_cr": 4206.08,
+  "pe_ratio": 24.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 200.97,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:13:58.805427",
-  "provider_reported_pb_ratio": 3.2,
-  "statements_retrieved_at": "2026-12-11T08:13:58.805427",
+  "retrieval_time": "2026-12-12T08:23:12.118164",
+  "provider_reported_pb_ratio": 3.21,
+  "statements_retrieved_at": "2026-12-12T08:23:12.118164",
   "retained_fields": []
 }

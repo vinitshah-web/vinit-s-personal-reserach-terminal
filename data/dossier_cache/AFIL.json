@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Akme Fintrade (India) Limited, a non-banking financial company, provides lending services in India. The company offers two-wheeler, four-wheeler, old vehicle, business, solar rooftop, mahila udyog, farm equipment, corporate, and working capital loans, as well as loan against property. It serves individuals and businesses. The company was founded in 1995 and is headquartered in Udaipur City, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 439.44,
-  "pe_ratio": 9.43,
+  "market_cap_cr": 430.48,
+  "pe_ratio": 9.24,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.75,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:20:46.693098",
-  "provider_reported_pb_ratio": 0.91,
-  "statements_retrieved_at": "2026-12-11T07:20:46.693098",
+  "retrieval_time": "2026-12-12T07:17:31.731838",
+  "provider_reported_pb_ratio": 0.89,
+  "statements_retrieved_at": "2026-12-12T07:17:31.731838",
   "retained_fields": []
 }

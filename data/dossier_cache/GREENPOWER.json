@@ -5,8 +5,8 @@
   "industry": "Utilities - Independent Power Producers",
   "business_summary": "Orient Green Power Company Limited, an independent power producer of renewable power, engages in the generation and sale of wind energy in India and Croatia. As of March 31, 2026, it had an aggregate installed capacity of 396 megawatt. The company was incorporated in 2006 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 964.23,
-  "pe_ratio": 14.95,
+  "market_cap_cr": 963.06,
+  "pe_ratio": 14.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.75,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:40:16.390178",
+  "retrieval_time": "2026-12-12T07:41:31.285476",
   "provider_reported_pb_ratio": 0.76,
-  "statements_retrieved_at": "2026-12-11T07:40:16.390178",
+  "statements_retrieved_at": "2026-12-12T07:41:31.285476",
   "retained_fields": []
 }

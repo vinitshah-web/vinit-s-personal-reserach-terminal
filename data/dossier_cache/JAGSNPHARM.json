@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Jagsonpal Pharmaceuticals Limited engages in the manufacturing, selling, and trading of pharmaceutical products and active pharmaceutical ingredients in India and internationally. It offers pharmaceutical formulations and products in the areas of gynaecology, orthopaedics, dermatology, and paediatrics. The company provides drugs in the form of tablets, softgels, injections, capsules, and syrups. Jagsonpal Pharmaceuticals Limited was incorporated in 1978 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1328.18,
-  "pe_ratio": 29.47,
+  "market_cap_cr": 1321.5,
+  "pe_ratio": 29.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 36.42,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:46:41.976378",
-  "provider_reported_pb_ratio": 5.52,
-  "statements_retrieved_at": "2026-12-11T07:46:41.976378",
+  "retrieval_time": "2026-12-12T07:49:25.039621",
+  "provider_reported_pb_ratio": 5.49,
+  "statements_retrieved_at": "2026-12-12T07:49:25.039621",
   "retained_fields": []
 }

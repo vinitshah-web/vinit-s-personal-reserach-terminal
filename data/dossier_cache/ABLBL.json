@@ -5,14 +5,14 @@
   "industry": "Apparel Retail",
   "business_summary": "Aditya Birla Lifestyle Brands Limited engages in the retail of garments and accessories in India and the Middle East. The company is also involved in the western wear business under the lifestyle brands, including Louis Philippe, Simon Carter, Van Heusen, Allen Solly, and Peter England brands; the sportswear business under the Reebok brand; and the innerwear business under the Van Heusen brand, as well as offers youth wear and casual wear under the American Eagle brand name. It operates a chain of apparel and accessories retail stores. The company was incorporated in 2024 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 9448.67,
-  "pe_ratio": 47.72,
+  "market_cap_cr": 9442.6,
+  "pe_ratio": 47.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 11.88,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 121.4638,
-  "fifty_two_week_high": 131.37,
+  "fifty_two_week_high": 130.76,
   "fifty_two_week_low": 69.2,
   "financial_statements": [
     {
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:19:38.065515",
-  "provider_reported_pb_ratio": 6.55,
-  "statements_retrieved_at": "2026-12-11T07:19:38.065515",
+  "retrieval_time": "2026-12-12T07:16:06.856643",
+  "provider_reported_pb_ratio": 6.54,
+  "statements_retrieved_at": "2026-12-12T07:16:06.856643",
   "retained_fields": []
 }

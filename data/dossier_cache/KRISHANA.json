@@ -5,8 +5,8 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Krishana Phoschem Limited engages in the manufacturing, Distribution, sales, and marketing of fertilizers and chemicals under the Annadata and Bharat brands in India. It provides single super phosphate (SSP), benefited rock phosphate, di-ammonium phosphate (DAP) / nitrogen, phosphorus, and potassium (NPK), sulphuric acid, phosphoric acid, imported nitrogen, phosphorus, and potassium (NPK). It sells its products to retailers, distributors, and traders. The company was incorporated in 2004 and is based in Bhilwara, India. Krishana Phoschem Limited is a subsidiary of Ostwal Phoschem (India) Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 7658.89,
-  "pe_ratio": 48.2,
+  "market_cap_cr": 7666.62,
+  "pe_ratio": 48.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.09,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:50:00.836238",
-  "provider_reported_pb_ratio": 11.21,
-  "statements_retrieved_at": "2026-12-11T07:50:00.836238",
+  "retrieval_time": "2026-12-12T07:53:33.115837",
+  "provider_reported_pb_ratio": 11.23,
+  "statements_retrieved_at": "2026-12-12T07:53:33.115837",
   "retained_fields": []
 }

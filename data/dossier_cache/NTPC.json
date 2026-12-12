@@ -5,8 +5,8 @@
   "industry": "Utilities - Regulated Electric",
   "business_summary": "NTPC Limited operates as an integrated power company in India and Mauritius. It operates through two segments: Generation and Others. The company generates power from fossil fuels, hydro, solar, wind, nuclear, and renewable energy sources. It also engages in the coal mining and energy trading business. NTPC Limited was incorporated in 1975 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 311747.83,
-  "pe_ratio": 10.79,
+  "market_cap_cr": 308547.94,
+  "pe_ratio": 10.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 220.17,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:59:21.845331",
-  "provider_reported_pb_ratio": 1.46,
-  "statements_retrieved_at": "2026-12-11T07:59:21.845331",
+  "retrieval_time": "2026-12-12T08:05:11.474970",
+  "provider_reported_pb_ratio": 1.45,
+  "statements_retrieved_at": "2026-12-12T08:05:11.474970",
   "retained_fields": []
 }

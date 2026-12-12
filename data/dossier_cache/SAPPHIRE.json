@@ -5,7 +5,7 @@
   "industry": "Restaurants",
   "business_summary": "Sapphire Foods India Limited owns and operates restaurants. The company engages in the franchisee business of KFC, Pizza Hut, and Taco Bell restaurants in India, Sri Lanka, and Maldives. Sapphire Foods India Limited was incorporated in 2009 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6734.72,
+  "market_cap_cr": 6769.79,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:08:09.614047",
-  "provider_reported_pb_ratio": 4.47,
-  "statements_retrieved_at": "2026-12-11T08:08:09.614047",
+  "retrieval_time": "2026-12-12T08:16:03.896497",
+  "provider_reported_pb_ratio": 4.49,
+  "statements_retrieved_at": "2026-12-12T08:16:03.896497",
   "retained_fields": []
 }

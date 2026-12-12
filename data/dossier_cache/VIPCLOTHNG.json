@@ -5,8 +5,8 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "VIP Clothing Limited engages in the manufacture, trading, marketing, and distribution of garments in India. The company provides innerwear and socks for men and women under the VIP, Frenchie, Feelings, Leader, and Brat brand names. It also exports its products. The company was formerly known as Maxwell Industries Limited and changed its name to VIP Clothing Limited in October 2016. VIP Clothing Limited was founded in 1971 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 154.75,
-  "pe_ratio": 18.87,
+  "market_cap_cr": 153.67,
+  "pe_ratio": 18.74,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 21.57,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:20:36.387563",
-  "provider_reported_pb_ratio": 0.8,
-  "statements_retrieved_at": "2026-12-11T08:20:36.387563",
+  "retrieval_time": "2026-12-12T08:31:20.471530",
+  "provider_reported_pb_ratio": 0.79,
+  "statements_retrieved_at": "2026-12-12T08:31:20.471530",
   "retained_fields": []
 }

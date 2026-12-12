@@ -5,13 +5,13 @@
   "industry": "Software - Application",
   "business_summary": "Ramco Systems Limited operates as an enterprise software company in the United States, Europe, the Asia-Pacific, India, and the Middle East, and Africa. The company provides aviation, aerospace & defense that includes maintenance, repair, and overhaul; engine MRO; maintenance & engineering; defense asset management; flight operations; and feet technical management. The company also offers ERP, including enterprise asset management, production, finance, and supply chain, project and facility management. In addition, it provides payroll, comprising daily HR, payroll workspace, managed services, BInGO, and Chia AI assistant. Further, the company offers logistics software, such as transport management, warehouse management, fleet management, finance and accounting, hub management and rating and billing. Additionally, it provides computer programming, consultancy, hosting, and related services. Ramco Systems Limited was incorporated in 1997 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2198.55,
-  "pe_ratio": 75.26,
+  "market_cap_cr": 2225.82,
+  "pe_ratio": 75.35,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 99.56,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 3.7646,
+  "shares_outstanding_cr": 3.7726,
   "fifty_two_week_high": 967.5,
   "fifty_two_week_low": 342.1,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:05:00.428761",
-  "provider_reported_pb_ratio": 5.87,
-  "statements_retrieved_at": "2026-12-11T08:05:00.428761",
+  "retrieval_time": "2026-12-12T08:12:08.980778",
+  "provider_reported_pb_ratio": 5.93,
+  "statements_retrieved_at": "2026-12-12T08:12:08.980778",
   "retained_fields": []
 }

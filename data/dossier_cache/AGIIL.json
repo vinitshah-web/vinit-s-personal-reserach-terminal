@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Agi Infra Limited, together with its subsidiary, engages in the real estate and construction businesses in India. The company primarily constructs and develops commercial building and residential housing projects. It also operates cold storage facilities that provide storing, trading, dealing, and distribution of vegetables, fruits, dry fruits, etc., as well as leases or rents the cold chain facilities. The company was formerly known as G. I. Builders Private Limited and changed its name to AGI Infra Limited in June 2012. Agi Infra Limited was incorporated in 2005 and is based in Jalandhar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4686.0,
-  "pe_ratio": 38.42,
+  "market_cap_cr": 4744.89,
+  "pe_ratio": 39.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 41.91,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:20:54.510655",
-  "provider_reported_pb_ratio": 8.26,
-  "statements_retrieved_at": "2026-12-11T07:20:54.510655",
+  "retrieval_time": "2026-12-12T07:17:41.305688",
+  "provider_reported_pb_ratio": 8.36,
+  "statements_retrieved_at": "2026-12-12T07:17:41.305688",
   "retained_fields": []
 }

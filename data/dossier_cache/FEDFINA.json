@@ -5,13 +5,13 @@
   "industry": "Credit Services",
   "business_summary": "Fedbank Financial Services Limited, a non-banking finance company (NBFC), provides financing services to individuals and businesses in India. It offers loan products, including gold, home, and property loans. The company was incorporated in 1995 and is headquartered in Mumbai, India. Fedbank Financial Services Limited operates as a subsidiary of The Federal Bank Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 4787.14,
-  "pe_ratio": 11.08,
+  "market_cap_cr": 4802.01,
+  "pe_ratio": 11.13,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.17,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 37.5227,
+  "shares_outstanding_cr": 37.5333,
   "fifty_two_week_high": 178.48,
   "fifty_two_week_low": 119.07,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:36:57.203795",
+  "retrieval_time": "2026-12-12T07:37:21.622413",
   "provider_reported_pb_ratio": 1.48,
-  "statements_retrieved_at": "2026-12-11T07:36:57.203795",
+  "statements_retrieved_at": "2026-12-12T07:37:21.622413",
   "retained_fields": []
 }

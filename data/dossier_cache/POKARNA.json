@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Pokarna Limited, together with its subsidiaries, engages in the quarrying, manufacturing, processing, and selling of granites in India, China, the United States, and internationally. It operates through the Granite and Quartz Surfaces segments. The company offers granite raw blocks, processed slabs, tiles, countertops, and monuments in various colors and patterns. It also manufactures, processes, and sells quartz surfaces under the Quantra brand. The company exports its products. Pokarna Limited was incorporated in 1991 and is based in Secunderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2185.78,
-  "pe_ratio": 18.71,
+  "market_cap_cr": 2151.68,
+  "pe_ratio": 17.35,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 300.85,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:02:32.874647",
-  "provider_reported_pb_ratio": 2.34,
-  "statements_retrieved_at": "2026-12-11T08:02:32.874647",
+  "retrieval_time": "2026-12-12T08:09:04.244312",
+  "provider_reported_pb_ratio": 2.31,
+  "statements_retrieved_at": "2026-12-12T08:09:04.244312",
   "retained_fields": []
 }

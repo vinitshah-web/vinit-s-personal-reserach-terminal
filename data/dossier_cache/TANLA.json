@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "Tanla Platforms Limited, together with its subsidiaries, provides cloud communication platforms as a service solution to enterprises in India and internationally. The company operates Wisely Platform, an API-led intelligent platform-of-platforms, which serves as a unified hub for digital interactions to craft solutions and provide experiences in the realm of communication, privacy, and security. It also offers Wisely Anti-Phishing Platform against SMS phishing; Trubloq for protecting customers from spam; Wisely Consent, a consent management solution that ensures compliance for enterprise customer communications on SMS and voice channels; messaging as a platform, which deliver business messaging with ai-powered automation; and Surbo that elevates customer engagement with surbo's conversation ai. In addition, the company offers Wise Albert for digital interactions, as well as email, RCS business messaging, SMS, Truecaller business messaging, voice, and WhatsApp business API solutions. The company was formerly known as Tanla Solutions Limited and changed its name to Tanla Platforms Limited in October 2020. Tanla Platforms Limited was incorporated in 1995 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 8469.07,
-  "pe_ratio": 15.53,
+  "market_cap_cr": 8478.32,
+  "pe_ratio": 15.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 205.25,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:15:36.180449",
-  "provider_reported_pb_ratio": 3.12,
-  "statements_retrieved_at": "2026-12-11T08:15:36.180449",
+  "retrieval_time": "2026-12-12T08:25:09.140246",
+  "provider_reported_pb_ratio": 3.13,
+  "statements_retrieved_at": "2026-12-12T08:25:09.140246",
   "retained_fields": []
 }

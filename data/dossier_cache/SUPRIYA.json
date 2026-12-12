@@ -5,13 +5,13 @@
   "industry": "Biotechnology",
   "business_summary": "Supriya Lifescience Limited engages in the research and development, manufacture, and sale of bulk drugs and pharmaceutical chemicals in India and internationally. The company offers active pharmaceuticals ingredients in antihistamine, anti-allergic, anti-asthmatic, decongestant, analgesic/anti-pyretic/anesthetic, anti\u0096hypertensive, vitamins, anti-malarial, and anti-gout areas. It also provides finished formulation products. In addition, the company offers GelHeal, a wound care solution; and Quickblue, an oral cancer detection kit. Further, it develops drugs in the areas of anti-depressant, anti-inflammatory, contrast media, hormones, antibiotic, smoking cessation, anti-diabetic/obesity, anti-ataxia, decongestant, veterinary API, anti-cancer, allogeneic hematopoietic stem cell transplantation, and anti-migraine. Supriya Lifescience Limited was founded in 1987 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 5800.4,
-  "pe_ratio": 32.89,
+  "market_cap_cr": 5741.92,
+  "pe_ratio": 32.46,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 154.21,
   "dividend_yield_pct": 0.1423,
-  "shares_outstanding_cr": 8.0483,
+  "shares_outstanding_cr": 8.0363,
   "fifty_two_week_high": 1085.0,
   "fifty_two_week_low": 545.5,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:14:37.951987",
-  "provider_reported_pb_ratio": 4.67,
-  "statements_retrieved_at": "2026-12-11T08:14:37.951987",
+  "retrieval_time": "2026-12-12T08:24:01.221409",
+  "provider_reported_pb_ratio": 4.63,
+  "statements_retrieved_at": "2026-12-12T08:24:01.221409",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Engineering & Construction",
   "business_summary": "R.P.P. Infra Projects Limited, together with its subsidiaries, engages in the construction and infrastructure development activities in India and internationally. It operates through three segments: Buildings, Water Management, and Infrastructure. The company undertakes construction across multiple infrastructure verticals like roads, buildings, industrial structures, power, irrigation, and water management. It also engages in construction contracts; non-specialised wholesale trade; Real estate development; deals in various merchandise and articles; and infrastructure project related consultancy services. In addition, the company acts as a distributor, agent, trader, merchant, contractor, broker, clearing agents, freight contractors, forwarding agents, licensing agents, and general brokers, as well as a special purpose vehicle for foreign investments. R.P.P. Infra Projects Limited was founded in 1988 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 232.95,
+  "market_cap_cr": 233.05,
   "pe_ratio": 57.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:06:39.498503",
+  "retrieval_time": "2026-12-12T08:14:10.390680",
   "provider_reported_pb_ratio": 0.43,
-  "statements_retrieved_at": "2026-12-11T08:06:39.498503",
-  "previous_retrieval_time": "2026-12-10T07:28:10.564956",
+  "statements_retrieved_at": "2026-12-12T08:14:10.390680",
+  "previous_retrieval_time": "2026-12-11T08:06:39.498503",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

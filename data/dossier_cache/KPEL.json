@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "K.P. Energy Limited provides balance of plant solutions for renewable energy sector in India. It operates through Infrastructure Development, Sale of Power, and Operation & Maintenance Services segments. The company offers solutions for wind power and wind-solar hybrid power project development, which comprises site identification, meticulous site preparation, efficient construction and erection, seamless power evacuation, and ongoing operations and maintenance services, as well as engineering, procurement, construction, and commissioning services. It has a portfolio of 48.5 MW operational renewable energy assets, including 37 MW of wind and 11.5 MW DC solar energy assets. K.P. Energy Limited was incorporated in 2010 and is based in Surat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1087.82,
-  "pe_ratio": 6.18,
+  "market_cap_cr": 1084.16,
+  "pe_ratio": 6.13,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 85.86,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:49:50.441808",
-  "provider_reported_pb_ratio": 1.87,
-  "statements_retrieved_at": "2026-12-11T07:49:50.441808",
+  "retrieval_time": "2026-12-12T07:53:20.432852",
+  "provider_reported_pb_ratio": 1.86,
+  "statements_retrieved_at": "2026-12-12T07:53:20.432852",
   "retained_fields": []
 }

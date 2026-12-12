@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Sarla Performance Fibers Limited, together with its subsidiaries, manufactures and sells polyester and nylon yarns in India and internationally. It operates through two segments, Manufacturing of Yarn and Generation of Wind Power. The company offers textured polyester, textured nylon stretch, high bulk textured polyester, high tenacity, covered, dyed, and barre-free nylon yarns; and textured sewing and specialty sewing threads. It also owns 9 turbines aggregating 14.75 MW of wind power generation; and solar panels with a capacity of 7.25MW. The company was formerly known as Sarla Polyester Limited and changed its name to Sarla Performance Fibers Limited in 2006. Sarla Performance Fibers Limited was incorporated in 1993 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 720.77,
+  "market_cap_cr": 709.96,
   "pe_ratio": 206.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:08:14.459073",
-  "provider_reported_pb_ratio": 1.63,
-  "statements_retrieved_at": "2026-12-11T08:08:14.459073",
-  "previous_retrieval_time": "2026-12-10T07:30:11.402830",
+  "retrieval_time": "2026-12-12T08:16:09.512645",
+  "provider_reported_pb_ratio": 1.6,
+  "statements_retrieved_at": "2026-12-12T08:16:09.512645",
+  "previous_retrieval_time": "2026-12-11T08:08:14.459073",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

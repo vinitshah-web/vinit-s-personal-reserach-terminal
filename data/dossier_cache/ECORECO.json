@@ -5,7 +5,7 @@
   "industry": "Waste Management",
   "business_summary": "Eco Recycling Limited operates as an e-waste management company in India. It is involved in the recycling of waste electrical and electronic equipment, as well as extract materials, such as copper, aluminum, silver, and gold from complex electronic scrap. The company also offers reverse logistics services; onsite and offsite data destruction services, including deleting, degaussing, and destroying data devices, which include hard drives, media tapes, flash drives, etc.; IT asset deposition; lamp recycling services; and battery recycling. It serves multi-national companies, corporates, retailers, bulk consumers, original equipment manufacturers, government departments, households, philanthropic organizations, educational institutions, and various other industries. The company was formerly known as Infotrek Syscom Limited and changed its name to Eco Recycling Limited in December 2010. Eco Recycling Limited was incorporated in 1994 and is based in Mumbai, India. Eco Recycling Limited is a subsidiary of Ecoreco Ventures Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 749.1,
+  "market_cap_cr": 742.92,
   "pe_ratio": 28.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:34:38.707447",
-  "provider_reported_pb_ratio": 5.91,
-  "statements_retrieved_at": "2026-12-11T07:34:38.707447",
-  "previous_retrieval_time": "2026-12-10T06:48:07.627490",
+  "retrieval_time": "2026-12-12T07:34:33.923312",
+  "provider_reported_pb_ratio": 5.86,
+  "statements_retrieved_at": "2026-12-12T07:34:33.923312",
+  "previous_retrieval_time": "2026-12-11T07:34:38.707447",
   "retained_fields": [
     "previous_retrieval_time"
   ]

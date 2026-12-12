@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Balrampur Chini Mills Limited manufactures and sells of sugar in India. It operates through Sugar, Distillery, Polylactic Acid, and Others segments. The company offers molasses, industrial alcohol, ethanol, extra neutral alcohol, CO2, dry ice, and bagasse products. It also provides agricultural fertilizers, such as granulated potash and bio-pesticides. In addition, the company is involved in the generation and sale of electricity with a saleable capacity of 175.7 megawatts. It also exports its sugar products. The company was incorporated in 1975 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14679.47,
-  "pe_ratio": 33.85,
+  "market_cap_cr": 14656.19,
+  "pe_ratio": 33.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 224.43,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:25:54.306876",
+  "retrieval_time": "2026-12-12T07:23:50.243259",
   "provider_reported_pb_ratio": 3.09,
-  "statements_retrieved_at": "2026-12-11T07:25:54.306876",
+  "statements_retrieved_at": "2026-12-12T07:23:50.243259",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Thermal Coal",
   "business_summary": "Anmol India Limited trades in coal and related products in India. The company offers sponge iron pellets and lumps, steel billets, and steam coal, as well as pet coke. It serves the brick kiln industry, coal traders and dealers, and other industries. The company was incorporated in 1998 and is headquartered in Ludhiana, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 60.16,
-  "pe_ratio": 4.05,
+  "market_cap_cr": 59.87,
+  "pe_ratio": 3.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.3,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:22:32.312621",
+  "retrieval_time": "2026-12-12T07:19:39.497795",
   "provider_reported_pb_ratio": 0.47,
-  "statements_retrieved_at": "2026-12-11T07:22:32.312621",
+  "statements_retrieved_at": "2026-12-12T07:19:39.497795",
   "retained_fields": []
 }

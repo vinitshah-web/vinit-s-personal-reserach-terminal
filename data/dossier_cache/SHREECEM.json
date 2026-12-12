@@ -5,8 +5,8 @@
   "industry": "Building Materials",
   "business_summary": "Shree Cement Limited engages in the manufacture and sale of cement and clinker in India and internationally. The company provides ordinary Portland, Portland pozzolana, Portland slag, and composite cements. It also produces ready mix concrete, as well as aerated autoclaved concrete blocks, a lightweight and precast building material. The company offers its products under the Bangur brand name. In addition, it engages in the generation of power with a total capacity of 1,137 megawatts through thermal renewable, waste heat recovery, solar, and wind power plants. Shree Cement Limited was incorporated in 1979 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 85998.46,
-  "pe_ratio": 54.31,
+  "market_cap_cr": 87062.85,
+  "pe_ratio": 55.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6613.16,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:10:40.014797",
-  "provider_reported_pb_ratio": 3.6,
-  "statements_retrieved_at": "2026-12-11T08:10:40.014797",
+  "retrieval_time": "2026-12-12T08:19:08.269039",
+  "provider_reported_pb_ratio": 3.65,
+  "statements_retrieved_at": "2026-12-12T08:19:08.269039",
   "retained_fields": []
 }

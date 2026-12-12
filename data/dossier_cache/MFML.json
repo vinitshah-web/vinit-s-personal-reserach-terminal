@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Mahalaxmi Fabric Mills Limited manufactures and trades in traditional textile and technical textile products in India. The company offers finished and processed, cotton, polyester, denim, bottom-weight, and other fabrics. It also engages in fabric print and fab dyeing activities. The company exports its products. Mahalaxmi Fabric Mills Limited was incorporated in 1991 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 19.53,
-  "pe_ratio": 7.57,
+  "market_cap_cr": 20.11,
+  "pe_ratio": 7.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 93.75,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:54:31.892578",
+  "retrieval_time": "2026-12-12T07:59:02.654934",
   "provider_reported_pb_ratio": 0.2,
-  "statements_retrieved_at": "2026-12-11T07:54:31.892578",
+  "statements_retrieved_at": "2026-12-12T07:59:02.654934",
   "retained_fields": []
 }

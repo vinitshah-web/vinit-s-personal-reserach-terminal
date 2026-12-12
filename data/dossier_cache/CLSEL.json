@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Chaman Lal Setia Exports Ltd. manufactures, trades, and markets rice in India. The company offers basmati rice, sella rice, bhatti sella rice for diabetic people, smoked rice, and pesticide residue free rice. It sells its products under the Maharani, Mithas, Begum, Green World Aromatic Rice, Maharani Diabetics Rice, Basmati Rice Plus, and Maharani - Brown Basmati Rice brands. The company also exports its products. Chaman Lal Setia Exports Ltd. was founded in 1974 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1297.84,
-  "pe_ratio": 7.94,
+  "market_cap_cr": 1312.76,
+  "pe_ratio": 8.13,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 186.27,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:30:26.041869",
-  "provider_reported_pb_ratio": 1.4,
-  "statements_retrieved_at": "2026-12-11T07:30:26.041869",
+  "retrieval_time": "2026-12-12T07:29:22.801462",
+  "provider_reported_pb_ratio": 1.42,
+  "statements_retrieved_at": "2026-12-12T07:29:22.801462",
   "retained_fields": []
 }

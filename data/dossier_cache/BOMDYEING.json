@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "The Bombay Dyeing and Manufacturing Company Limited manufactures and sells polyester staple fibre products in India and internationally. The company operates through three segments: Real Estate, Polyester, and Retail/Textile. It offers polyester staple fibre and specialty products, including micro, optical white, dope dyed black, trilobal, hollow, spun lace, and high tenacity fibers, as well as textile grade PET chips. The company also engages in the retail of textiles and home furnishings; and development of real estate properties, such as residences, offices, hotels, serviced apartments, hospitals, schools, and retail. It exports its products. The company was incorporated in 1879 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2052.13,
-  "pe_ratio": 66.24,
+  "market_cap_cr": 2042.84,
+  "pe_ratio": 65.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 112.24,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:28:11.477829",
-  "provider_reported_pb_ratio": 0.89,
-  "statements_retrieved_at": "2026-12-11T07:28:11.477829",
+  "retrieval_time": "2026-12-12T07:26:37.547857",
+  "provider_reported_pb_ratio": 0.88,
+  "statements_retrieved_at": "2026-12-12T07:26:37.547857",
   "retained_fields": []
 }

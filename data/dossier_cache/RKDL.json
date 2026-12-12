@@ -5,7 +5,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "business_summary": "Ravi Kumar Distilleries Limited manufactures, sells, and trades Indian made foreign liquors in India. The company manufactures and trades whisky, brandy, rum, gin, and vodka under the Capricorn, Jean Brothers, Black Berry, 2Barrels, Green Magic, Chevalier, and Once More brands. It also designs and erects liquor plants on turnkey basis; supplies liquor concentrates and provides consultation for sourcing and supplying of liquor, beer, wine, etc. Ravi Kumar Distilleries Limited was incorporated in 1993 and is based in Puducherry, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 39.94,
+  "market_cap_cr": 39.96,
   "pe_ratio": 205.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T08:06:10.967719",
+  "retrieval_time": "2026-12-12T08:13:35.487256",
   "provider_reported_pb_ratio": 0.97,
-  "statements_retrieved_at": "2026-12-11T08:06:10.967719",
-  "previous_retrieval_time": "2026-12-10T07:27:34.710765",
+  "statements_retrieved_at": "2026-12-12T08:13:35.487256",
+  "previous_retrieval_time": "2026-12-11T08:06:10.967719",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

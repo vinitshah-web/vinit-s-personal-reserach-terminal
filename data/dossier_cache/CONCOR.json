@@ -5,8 +5,8 @@
   "industry": "Railroads",
   "business_summary": "Container Corporation of India Limited engages in handling, transportation, and warehousing activities in India. The company provides inland transport by rail for containers; manages ports and air cargo complexes; develops multimodal logistics support for containerization and trade; and operates logistics facilities, including dry ports, container freight stations, and private freight terminals. It also engages in the cold-chain business for fruits and vegetables; handling of air cargos and containers; and rail and road transportation and handling of containers. In addition, the company provides air cargo; bonded warehousing; discount schemes; factory stuffing/destuffing; LCL consolidation; and cabotage of ISO containers, as well as door-to-door services. Container Corporation of India Limited was incorporated in 1988 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 30716.05,
-  "pe_ratio": 25.21,
+  "market_cap_cr": 30811.25,
+  "pe_ratio": 25.28,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 175.53,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:30:52.033800",
+  "retrieval_time": "2026-12-12T07:29:56.063583",
   "provider_reported_pb_ratio": 2.3,
-  "statements_retrieved_at": "2026-12-11T07:30:52.033800",
+  "statements_retrieved_at": "2026-12-12T07:29:56.063583",
   "retained_fields": []
 }

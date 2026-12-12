@@ -5,8 +5,8 @@
   "industry": "Farm Products",
   "business_summary": "Dhampur Bio Organics Limited, together with its subsidiaries, manufactures and sells sugar in India and internationally. The company operates through three segments: Sugar; Biofuels and Spirits; and Country Liquor. It offers sulphurless sugar and sugar byproducts under the Dhampure brand name; ethanol and biogenic carbon dioxide; spirit and liquor; extra neutral alcohol; bagasse; and organic fertilizer. The company also engages in the cogeneration and sale of power. It exports its products. The company was incorporated in 2020 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1027.9,
-  "pe_ratio": 12.75,
+  "market_cap_cr": 1027.5,
+  "pe_ratio": 12.74,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 163.94,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:32:12.306656",
+  "retrieval_time": "2026-12-12T07:31:35.942267",
   "provider_reported_pb_ratio": 0.96,
-  "statements_retrieved_at": "2026-12-11T07:32:12.306656",
+  "statements_retrieved_at": "2026-12-12T07:31:35.942267",
   "retained_fields": []
 }

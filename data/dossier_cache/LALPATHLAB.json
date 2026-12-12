@@ -5,8 +5,8 @@
   "industry": "Diagnostics & Research",
   "business_summary": "Dr. Lal PathLabs Limited operates laboratories for carrying out pathological investigations in India and internationally. The company provides pathological investigations of various branches of bio-chemistry, hematology, histopathology, microbiology, electrophoresis, immuno-chemistry, immunology, virology, cytology, and other pathological and radiological investigations. It also offers phlebotomist training programs. The company was founded in 1949 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 33400.34,
-  "pe_ratio": 56.38,
+  "market_cap_cr": 33442.14,
+  "pe_ratio": 56.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 164.36,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:50:39.138623",
-  "provider_reported_pb_ratio": 12.15,
-  "statements_retrieved_at": "2026-12-11T07:50:39.138623",
+  "retrieval_time": "2026-12-12T07:54:18.826019",
+  "provider_reported_pb_ratio": 12.17,
+  "statements_retrieved_at": "2026-12-12T07:54:18.826019",
   "retained_fields": []
 }

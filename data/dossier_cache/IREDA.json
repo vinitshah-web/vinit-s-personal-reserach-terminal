@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "Indian Renewable Energy Development Agency Limited, a non-banking financial company, provides financial products and services in the renewable energy and energy efficiency sectors in India. The company promotes, develops, and extends financial assistance for setting up projects relating to new and renewable sources of energy and energy efficiency/conservation; and environmental technologies for sustainable development. It also generates solar, wind, hydro, biomass, biofuels, and waste to energy power. The company was incorporated in 1987 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 33266.92,
-  "pe_ratio": 16.84,
+  "market_cap_cr": 33162.98,
+  "pe_ratio": 16.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 51.17,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-11T07:46:01.662666",
+  "retrieval_time": "2026-12-12T07:48:36.311082",
   "provider_reported_pb_ratio": 2.31,
-  "statements_retrieved_at": "2026-12-11T07:46:01.662666",
+  "statements_retrieved_at": "2026-12-12T07:48:36.311082",
   "retained_fields": []
 }
