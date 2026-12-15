@@ -6,7 +6,7 @@
   "business_summary": "Medicamen Biotech Limited, a pharmaceutical company, research, develops, manufactures, markets, and sells pharmaceutical formulations in India and internationally. The company provides tablets, capsules, dry syrups, oral liquids, ointments, and other pharmaceutical dosage forms. Its products are used in therapeutic areas comprising cancer care, cardiology, CNS, diabetology, anti-infective, anti-malarials, vitamins and supplements, antibiotics, pain management, and other generics. Medicamen Biotech Limited was incorporated in 1993 and is based in New Delhi, India.",
   "business_summary_reason": null,
   "market_cap_cr": 345.73,
-  "pe_ratio": 28.65,
+  "pe_ratio": 27.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 250.91,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T12:17:39.172156",
+  "retrieval_time": "2026-12-15T13:33:42.167489",
   "provider_reported_pb_ratio": 0.98,
-  "statements_retrieved_at": "2026-12-15T12:17:39.172156",
+  "statements_retrieved_at": "2026-12-15T13:33:42.167489",
   "retained_fields": []
 }

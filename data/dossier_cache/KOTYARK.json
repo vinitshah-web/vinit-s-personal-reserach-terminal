@@ -6,7 +6,7 @@
   "business_summary": "Kotyark Industries Limited engages in the manufacture and sale of biodiesel and other by products in India. The company also provides crude glycerin. It offers services to trucks, buses, and cars operators, as well as to gen, sets, boilers, shipping, farming industries. The company was incorporated in 2016 and is based in Vadodara, India.",
   "business_summary_reason": null,
   "market_cap_cr": 373.7,
-  "pe_ratio": 16.2,
+  "pe_ratio": 15.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 17.59,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T12:13:13.311871",
+  "retrieval_time": "2026-12-15T13:29:57.025529",
   "provider_reported_pb_ratio": 1.88,
-  "statements_retrieved_at": "2026-12-15T12:13:13.311871",
+  "statements_retrieved_at": "2026-12-15T13:29:57.025529",
   "retained_fields": []
 }

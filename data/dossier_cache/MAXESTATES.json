@@ -6,7 +6,7 @@
   "business_summary": "Max Estates Limited engages in Construction and development of residential and commercial properties. The company also offers investment, facility management, managed office, and shared services. In addition, it engages in the real estate development, letting, and sub-letting; leasing, and selling and distribution of residential or commercial complex, houses, buildings, etc. The company was incorporated in 2016 and is based in Noida, India.",
   "business_summary_reason": null,
   "market_cap_cr": 9783.37,
-  "pe_ratio": 1128.4,
+  "pe_ratio": 1107.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 151.37,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T12:17:13.075887",
+  "retrieval_time": "2026-12-15T13:33:20.888972",
   "provider_reported_pb_ratio": 3.95,
-  "statements_retrieved_at": "2026-12-15T12:17:13.075887",
+  "statements_retrieved_at": "2026-12-15T13:33:20.888972",
   "retained_fields": []
 }
