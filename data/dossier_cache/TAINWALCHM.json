@@ -5,15 +5,15 @@
   "industry": "Asset Management",
   "business_summary": "Tainwala Chemicals and Plastics (India) Limited engages in the manufacture and sale of extruded plastic sheets in India. The company operates in two segments, Plastic Sheets and Tradable Items. It also offers PVC rigid, flexible, and corrugated sheets, as well as PVC foils; and polypropylene, talc-filled polypropylene, glass-fabric laminated polypropylene, polyethylene, polystyrene, acrylontrile, and polypropylene copolymer sheets. The company is also involved in commodity and share trading business. In addition, its products are used in the fabrication of industrial equipment; the lining of chemical tanks; signboards; automobiles; and white goods industry as well as pollution control equipment. Further, the company serves engineering and construction, affluent treatment, automobiles, ancillary, railway, chemical plant manufacturing, humanitarian, and other industries. Tainwala Chemicals and Plastics (India) Limited was incorporated in 1985 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 188.21,
-  "pe_ratio": 24.1,
+  "market_cap_cr": 185.04,
+  "pe_ratio": 24.16,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 185.04,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 0.9364,
   "fifty_two_week_high": 257.0,
-  "fifty_two_week_low": 155.0,
+  "fifty_two_week_low": 162.05,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T08:24:59.514590",
-  "provider_reported_pb_ratio": 1.09,
-  "statements_retrieved_at": "2026-12-12T08:24:59.514590",
+  "retrieval_time": "2026-12-15T12:39:21.348687",
+  "provider_reported_pb_ratio": 1.07,
+  "statements_retrieved_at": "2026-12-15T12:39:21.348687",
   "retained_fields": []
 }

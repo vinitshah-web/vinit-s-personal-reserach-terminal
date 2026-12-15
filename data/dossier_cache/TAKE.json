@@ -5,8 +5,8 @@
   "industry": "Health Information Services",
   "business_summary": "TAKE LIMITED, together with its subsidiaries, provides domain-intensive services in life sciences and supply chain industries in India. The company offers intelligent platforms across life sciences, clinical research, biotechnology, and preventive healthcare. It also provides collaboration platform services, including subscription based software, implementation and configuration, maintenance and support, and other professional services. The company was formerly known as TAKE Solutions Limited and change its name to TAKE LIMITED in June 2026. TAKE LIMITED was incorporated in 2000 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 172.64,
-  "pe_ratio": 19.13,
+  "market_cap_cr": 162.14,
+  "pe_ratio": 18.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2.32,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T08:25:02.232604",
-  "provider_reported_pb_ratio": 5.02,
-  "statements_retrieved_at": "2026-12-12T08:25:02.232604",
+  "retrieval_time": "2026-12-15T12:39:23.619102",
+  "provider_reported_pb_ratio": 4.72,
+  "statements_retrieved_at": "2026-12-15T12:39:23.619102",
   "retained_fields": []
 }

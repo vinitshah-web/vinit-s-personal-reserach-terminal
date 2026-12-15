@@ -5,13 +5,13 @@
   "industry": "Rental & Leasing Services",
   "business_summary": "Rentomojo Limited provides online rental service for furniture and appliances. The company provides rental services for various products, including delivery, installation, and pick-up. The company was founded in 2012 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": null,
-  "pe_ratio": 65.64,
+  "market_cap_cr": 6373.79,
+  "pe_ratio": 60.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 99.64,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": null,
+  "shares_outstanding_cr": 10.436,
   "fifty_two_week_high": 652.0,
   "fifty_two_week_low": 482.45,
   "financial_statements": [
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T08:13:04.473233",
-  "provider_reported_pb_ratio": 6.2,
-  "statements_retrieved_at": "2026-12-12T08:13:04.473233",
+  "retrieval_time": "2026-12-15T12:29:31.402704",
+  "provider_reported_pb_ratio": 6.13,
+  "statements_retrieved_at": "2026-12-15T12:29:31.402704",
   "retained_fields": []
 }

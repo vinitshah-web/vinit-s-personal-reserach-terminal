@@ -5,7 +5,7 @@
   "industry": "Auto Manufacturers",
   "business_summary": "Wardwizard Innovations & Mobility Limited, together with its subsidiary, Wardwizard Global PTE Ltd, manufactures and sells electrical vehicles, spare parts, and other related services in India, Uganda, and Nepal. The company operates through Sales of Electric Vehicles, its Components & Related Services; Vyom Innovation; Sale of Services; and Other segments. It offers two-wheeler electric vehicles under the Joy E-Bikes brand; and 3-wheelers under the Joy E-Rik brand. The company was formerly known as Manvijay Development Company Limited and changed its name to Wardwizard Innovations & Mobility Limited in February 2020. Wardwizard Innovations & Mobility Limited was incorporated in 1982 and is headquartered in Vadodara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 94.16,
+  "market_cap_cr": 89.64,
   "pe_ratio": 83.75,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T08:32:36.461851",
-  "provider_reported_pb_ratio": 0.66,
-  "statements_retrieved_at": "2026-12-12T08:32:36.461851",
-  "previous_retrieval_time": "2026-12-11T08:21:36.108358",
+  "retrieval_time": "2026-12-15T12:45:38.720278",
+  "provider_reported_pb_ratio": 0.63,
+  "statements_retrieved_at": "2026-12-15T12:45:38.720278",
+  "previous_retrieval_time": "2026-12-12T08:32:36.461851",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

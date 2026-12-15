@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Sonaselection India Limited engages in the manufacturing and processing of textile fabrics in India. It offers cotton fabrics, cotton lycra fabrics, cotton blends, and polyester blends; and specialty finishes, including anti-microbial, Teflon, oil and water repellant, biomagical, enzyme, and bio-polishing. The company was founded in 1987 and is based in Bhilwara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 859.53,
-  "pe_ratio": 25.17,
+  "market_cap_cr": 823.5,
+  "pe_ratio": 24.11,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 59.58,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T08:21:36.626343",
-  "provider_reported_pb_ratio": 2.54,
-  "statements_retrieved_at": "2026-12-12T08:21:36.626343",
+  "retrieval_time": "2026-12-15T12:36:33.233537",
+  "provider_reported_pb_ratio": 2.43,
+  "statements_retrieved_at": "2026-12-15T12:36:33.233537",
   "retained_fields": []
 }

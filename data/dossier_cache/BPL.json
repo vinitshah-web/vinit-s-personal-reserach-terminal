@@ -5,7 +5,7 @@
   "industry": "Consumer Electronics",
   "business_summary": "BPL Limited, together with its subsidiaries, manufactures and sells consumer electronics durable products in India. It offers televisions, washing machines, TV speakers and soundbars, refrigerator, air-conditioner, wireless products, cables and cords, fan, computer networking cables, party speakers, bluetooth neckbands, and headphones and headsets; single, double, and multi-layer printed circuit boards; and medical technologies. The company sells its products under the BPL brand. The company was incorporated in 1963 and is based in Palakkad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 188.61,
+  "market_cap_cr": 185.03,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.8976,
   "fifty_two_week_high": 72.99,
-  "fifty_two_week_low": 37.3,
+  "fifty_two_week_low": 36.4,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T07:26:51.750865",
-  "provider_reported_pb_ratio": 0.8,
-  "statements_retrieved_at": "2026-12-12T07:26:51.750865",
+  "retrieval_time": "2026-12-15T11:51:29.015140",
+  "provider_reported_pb_ratio": 0.79,
+  "statements_retrieved_at": "2026-12-15T11:51:29.015140",
   "retained_fields": []
 }

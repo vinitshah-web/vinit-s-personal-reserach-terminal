@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.1438,
   "fifty_two_week_high": 24.8,
-  "fifty_two_week_low": 16.05,
+  "fifty_two_week_low": 16.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-12T07:57:20.730775",
+  "retrieval_time": "2026-12-15T12:16:35.407562",
   "provider_reported_pb_ratio": 1.63,
-  "statements_retrieved_at": "2026-12-12T07:57:20.730775",
+  "statements_retrieved_at": "2026-12-15T12:16:35.407562",
   "retained_fields": []
 }
