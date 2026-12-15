@@ -1,0 +1,5 @@
+{
+  "status": "FAILED",
+  "attempted_at": "2026-12-15T12:52:56.022193+00:00",
+  "error": "Market data refresh failed: Snapshot coverage is too small: 0 validated rows; minimum is 1000."
+}
