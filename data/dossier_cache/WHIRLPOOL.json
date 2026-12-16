@@ -5,8 +5,8 @@
   "industry": "Furnishings, Fixtures & Appliances",
   "business_summary": "Whirlpool of India Limited manufactures and markets home appliances in India and internationally. It offers refrigerators, washing machines, air conditioners, microwave ovens, air fryer, kitchen, built-in, and small appliances, as well as dishwasher. The company sells its products through Internet. The company was incorporated in 1960 and is headquartered in Gurugram, India. Whirlpool of India Limited operates as a subsidiary of Whirlpool Corporation.",
   "business_summary_reason": null,
-  "market_cap_cr": 10217.72,
-  "pe_ratio": 42.26,
+  "market_cap_cr": 10248.18,
+  "pe_ratio": 43.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 333.47,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T08:25:06.992038",
-  "provider_reported_pb_ratio": 2.41,
-  "statements_retrieved_at": "2026-12-16T08:25:06.992038",
+  "retrieval_time": "2026-12-16T23:29:33.426656",
+  "provider_reported_pb_ratio": 2.42,
+  "statements_retrieved_at": "2026-12-16T23:29:33.426656",
   "retained_fields": []
 }

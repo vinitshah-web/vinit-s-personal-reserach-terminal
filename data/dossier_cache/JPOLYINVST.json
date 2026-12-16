@@ -5,7 +5,7 @@
   "industry": "Asset Management",
   "business_summary": "Jindal Poly Investment and Finance Company Limited engages in investment activities in India. Jindal Poly Investment and Finance Company Limited was incorporated in 2012 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 960.79,
+  "market_cap_cr": 962.52,
   "pe_ratio": 1.23,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:44:38.380090",
+  "retrieval_time": "2026-12-16T22:52:54.533848",
   "provider_reported_pb_ratio": 0.59,
-  "statements_retrieved_at": "2026-12-16T07:44:38.380090",
+  "statements_retrieved_at": "2026-12-16T22:52:54.533848",
   "retained_fields": []
 }

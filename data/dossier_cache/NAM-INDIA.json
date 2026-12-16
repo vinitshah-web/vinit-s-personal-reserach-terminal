@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "Nippon Life Asset Management Limited is a publicly owned investment manager. The firm launches and manages equity and fixed income mutual funds for its clients. It also manages exchange traded funds for its clients. The firm invests in the public equity, fixed income and commodity markets. Nippon Life Asset Management Limited was previously known as Reliance Nippon Life Asset Management Limited. Nippon Life Asset Management Limited was founded on February 24, 1995 and is based in Mumbai, India. Nippon Life India Asset Management Limited operates as a subsidiary of Nippon Life Insurance Company.",
   "business_summary_reason": null,
-  "market_cap_cr": 65320.43,
-  "pe_ratio": 41.04,
+  "market_cap_cr": 65563.73,
+  "pe_ratio": 41.19,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 74.56,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:56:05.060291",
-  "provider_reported_pb_ratio": 13.68,
-  "statements_retrieved_at": "2026-12-16T07:56:05.060291",
+  "retrieval_time": "2026-12-16T23:03:09.501803",
+  "provider_reported_pb_ratio": 13.73,
+  "statements_retrieved_at": "2026-12-16T23:03:09.501803",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Home Improvement Retail",
   "business_summary": "Shankara Buildpro Limited engages in retail, supply, distribution, and promotion of home improvement and building products in India. Shankara Buildpro Limited was incorporated in 2023 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1833.98,
-  "pe_ratio": 21.33,
+  "market_cap_cr": 1804.88,
+  "pe_ratio": 21.83,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 50.89,
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:22:44.029775",
-  "provider_reported_pb_ratio": 2.97,
-  "statements_retrieved_at": "2026-12-16T07:22:44.029775",
+  "retrieval_time": "2026-12-16T22:33:11.763108",
+  "provider_reported_pb_ratio": 2.92,
+  "statements_retrieved_at": "2026-12-16T22:33:11.763108",
   "retained_fields": []
 }

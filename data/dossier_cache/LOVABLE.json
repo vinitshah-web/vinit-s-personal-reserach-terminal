@@ -5,8 +5,8 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Lovable Lingerie Limited manufactures and sells hosiery garment products in India. The company provides brassieres, panties, lingerie accessories, and garments. It offers its products under the Lovable and Daisy Dee brand names. The company was formerly known as Lovable Lingeries Limited and changed its name to Lovable Lingerie Limited in August 2010. Lovable Lingerie Limited was incorporated in 1987 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 93.91,
-  "pe_ratio": 9.79,
+  "market_cap_cr": 91.58,
+  "pe_ratio": 9.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 125.59,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:49:43.913617",
-  "provider_reported_pb_ratio": 0.51,
-  "statements_retrieved_at": "2026-12-16T07:49:43.913617",
+  "retrieval_time": "2026-12-16T22:57:28.172165",
+  "provider_reported_pb_ratio": 0.49,
+  "statements_retrieved_at": "2026-12-16T22:57:28.172165",
   "retained_fields": []
 }

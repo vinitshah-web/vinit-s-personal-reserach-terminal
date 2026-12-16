@@ -5,8 +5,8 @@
   "industry": "Auto Manufacturers",
   "business_summary": "Hero MotoCorp Limited primarily engages in the manufacture and sale of motorised two wheelers, spare parts and related services in India, Germany, Asia, Central and Latin America, Africa, and the Middle East. The company offers motorcycles and scooters, as well as electric scooters. It provides engines and accessories, as well as non-banking financial and other related services. The company is also involved in merchandise business. The company was formerly known as Hero Honda Motors Ltd. and changed its name to Hero MotoCorp Limited in July 2011. Hero MotoCorp Limited was incorporated in 1984 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 105515.31,
-  "pe_ratio": 17.59,
+  "market_cap_cr": 105555.34,
+  "pe_ratio": 17.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1169.49,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:38:51.913375",
+  "retrieval_time": "2026-12-16T22:47:45.490190",
   "provider_reported_pb_ratio": 4.51,
-  "statements_retrieved_at": "2026-12-16T07:38:51.913375",
+  "statements_retrieved_at": "2026-12-16T22:47:45.490190",
   "retained_fields": []
 }

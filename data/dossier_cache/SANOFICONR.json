@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - General",
   "business_summary": "Sanofi Consumer Healthcare India Limited operates as a fast-moving consumer healthcare company in India. The company offers products in the allergy, physical wellness, and pain care segments under Allegra, Combiflam, Avil, DePURA, Festal, and other brand names through distributors, wholesalers, government institutions and hospitals, pharmacy chains, and e-commerce platforms. The company was incorporated in 2023 and is based in Mumbai, India. Sanofi Consumer Healthcare India Limited operates as a subsidiary of Opella Healthcare Participations B.V.",
   "business_summary_reason": null,
-  "market_cap_cr": 8434.32,
-  "pe_ratio": 30.11,
+  "market_cap_cr": 8447.69,
+  "pe_ratio": 30.16,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 151.04,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T08:08:49.340144",
-  "provider_reported_pb_ratio": 24.21,
-  "statements_retrieved_at": "2026-12-16T08:08:49.340144",
+  "retrieval_time": "2026-12-16T23:14:56.435154",
+  "provider_reported_pb_ratio": 24.25,
+  "statements_retrieved_at": "2026-12-16T23:14:56.435154",
   "retained_fields": []
 }

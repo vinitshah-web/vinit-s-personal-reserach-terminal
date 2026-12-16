@@ -5,7 +5,7 @@
   "industry": "Real Estate - Development",
   "business_summary": "D S Kulkarni Developers Limited, together with its subsidiaries, engages in real estate development business in India. The company was incorporated in 1991 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 68.39,
+  "market_cap_cr": 66.2,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:28:53.962720",
-  "provider_reported_pb_ratio": -0.52,
-  "statements_retrieved_at": "2026-12-16T07:28:53.962720",
+  "retrieval_time": "2026-12-16T22:38:51.761597",
+  "provider_reported_pb_ratio": -0.5,
+  "statements_retrieved_at": "2026-12-16T22:38:51.761597",
   "retained_fields": []
 }

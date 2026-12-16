@@ -5,8 +5,8 @@
   "industry": "Metal Fabrication",
   "business_summary": "Kirloskar Industries Limited engages in the manufacturing and sale of iron castings in India. It operates through Investments (Securities & Properties); Real Estate; Iron Casting; Tube; and Steel segments. The company also manufactures seamless tubes, cylinder tubes, components, and engineering steels. In addition, it is involved in real estate development and leasing; owns real estate properties that include lands and buildings, apartments, and offices; and invests in properties and securities. The company was formerly known as Kirloskar Oil Engines Ltd and changed its name to Kirloskar Industries Limited in March 2010. Kirloskar Industries Limited was founded in 1888 and is headquartered in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3480.26,
-  "pe_ratio": 23.8,
+  "market_cap_cr": 3442.4,
+  "pe_ratio": 23.12,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 7496.32,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:46:39.416972",
+  "retrieval_time": "2026-12-16T22:54:42.392132",
   "provider_reported_pb_ratio": 0.44,
-  "statements_retrieved_at": "2026-12-16T07:46:39.416972",
+  "statements_retrieved_at": "2026-12-16T22:54:42.392132",
   "retained_fields": []
 }

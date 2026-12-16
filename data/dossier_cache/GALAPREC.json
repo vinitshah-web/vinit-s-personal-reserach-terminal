@@ -5,14 +5,14 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Gala Precision Engineering Limited manufactures and sells precision components in India and internationally. The company offers technical springs that include disc springs, spring packs, coil springs, spiral springs, and strip springs and high tensile fasteners, such as threaded rods, studs, foundation anchor bolts, hexagonal bolts, flange bolts, allen bolts, cup bolts, hexagonal nuts, flange nuts, gallock wedge lock washers, and grip lock washers. It serves renewable energy, agricultural equipment, construction and mining equipment, electrical and automation, fastener distributors, general, and infrastructure, railways, and automotive industries. Gala Precision Engineering Limited was founded in 1989 and is based in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1753.51,
-  "pe_ratio": 45.59,
+  "market_cap_cr": 1781.96,
+  "pe_ratio": 46.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 243.13,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.2816,
-  "fifty_two_week_high": 1399.0,
+  "fifty_two_week_high": 1436.4,
   "fifty_two_week_low": 671.2,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:33:16.099187",
-  "provider_reported_pb_ratio": 5.63,
-  "statements_retrieved_at": "2026-12-16T07:33:16.099187",
+  "retrieval_time": "2026-12-16T22:42:47.049993",
+  "provider_reported_pb_ratio": 5.72,
+  "statements_retrieved_at": "2026-12-16T22:42:47.049993",
   "retained_fields": []
 }

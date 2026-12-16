@@ -5,7 +5,7 @@
   "industry": "Tobacco",
   "business_summary": "VST Industries Limited engages in the manufacturing, trading, and marketing of cigarettes, tobacco, and tobacco products in India and internationally. It sells unmanufactured tobacco. The company was formerly known as Vazir Sultan Tobacco Company Limited and changed its name to VST Industries Limited in April 1983. VST Industries Limited was incorporated in 1930 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3141.14,
+  "market_cap_cr": 3141.64,
   "pe_ratio": 12.09,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 16.9544,
   "fifty_two_week_high": 286.78,
-  "fifty_two_week_low": 183.24,
+  "fifty_two_week_low": 183.2,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T08:24:26.857303",
+  "retrieval_time": "2026-12-16T23:28:58.164619",
   "provider_reported_pb_ratio": 2.38,
-  "statements_retrieved_at": "2026-12-16T08:24:26.857303",
+  "statements_retrieved_at": "2026-12-16T23:28:58.164619",
   "retained_fields": []
 }

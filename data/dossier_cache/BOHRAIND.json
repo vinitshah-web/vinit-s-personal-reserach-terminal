@@ -5,7 +5,7 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Bohra Industries Limited manufactures and trades in phosphate fertilizers in India. The company offers single super phosphate, granulated single super phosphate, and triple super phosphate. It engages in the trading of fertilizers, agro-chemicals, and industrial chemicals, as well as minerals, ores, metals, industrial materials, and related products. In addition, the company provides engineering, procurement, construction and consultancy services for industrial and infrastructure projects. Further, it is involved in power and renewable energy sector, including wind, and solar and captive power projects. It markets its products under the MAHALAXMI brand. The company also offers its products through a network of dealers. The company was incorporated in 1996 and is based in Udaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 24.48,
+  "market_cap_cr": 24.26,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.1172,
   "fifty_two_week_high": 21.94,
-  "fifty_two_week_low": 10.65,
+  "fifty_two_week_low": 10.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T07:22:02.268890",
-  "provider_reported_pb_ratio": 0.34,
-  "statements_retrieved_at": "2026-12-16T07:22:02.268890",
+  "retrieval_time": "2026-12-16T22:32:33.312484",
+  "provider_reported_pb_ratio": 0.33,
+  "statements_retrieved_at": "2026-12-16T22:32:33.312484",
   "retained_fields": []
 }
