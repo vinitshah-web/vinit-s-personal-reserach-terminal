@@ -5,7 +5,7 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Heranba Industries Limited manufactures and sells various agrochemicals in India and internationally. The company provides intermediates, herbicides, fungicides and plant growth regulators, as well as pest control products for public health applications. It also provides formulations, such as emulsifiable concentrate, capsule suspension, suspension concentrate, oil dispersion, concentrated aqueous emulsions, wettable powder, suspoemulsion, water dispersible granule, ZC formulation, soluble liquid, flowable concentration, and soluble powder. The company was formerly known as Heranba Industrial Chemicals Limited and changed its name to Heranba Industries Limited in July 1996. Heranba Industries Limited was incorporated in 1992 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 536.86,
+  "market_cap_cr": 531.78,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.0013,
   "fifty_two_week_high": 263.95,
-  "fifty_two_week_low": 133.93,
+  "fifty_two_week_low": 132.6,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:23:38.999741",
+  "retrieval_time": "2026-12-16T07:38:49.324011",
   "provider_reported_pb_ratio": 0.69,
-  "statements_retrieved_at": "2026-12-15T13:23:38.999741",
+  "statements_retrieved_at": "2026-12-16T07:38:49.324011",
   "retained_fields": []
 }

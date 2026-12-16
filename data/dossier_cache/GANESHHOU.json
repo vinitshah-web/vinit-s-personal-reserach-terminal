@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Ganesh Housing Limited operates as a real estate company in India. It is involved in the development of infrastructure, landmark residential, commercial, and mixed-use spaces. The company was founded in 1960 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 5001.14,
-  "pe_ratio": 22.34,
+  "market_cap_cr": 4995.3,
+  "pe_ratio": 22.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 291.1,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:19:35.815939",
+  "retrieval_time": "2026-12-16T07:33:26.814015",
   "provider_reported_pb_ratio": 2.06,
-  "statements_retrieved_at": "2026-12-15T13:19:35.815939",
+  "statements_retrieved_at": "2026-12-16T07:33:26.814015",
   "retained_fields": []
 }

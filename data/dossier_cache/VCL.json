@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Vaxtex Cotfab Limited manufactures and sells textile products in India. The company processes and trades in suiting, shirting, and denim fabrics made from cotton and polyester blends, as well as fabrics with specialized finishes, including pigment and reactive dyeing. It also provides denim fabrics, home textiles, jeans, men's casual shirts, printed fabrics, and yarns. The company serves international brands, export houses, corporate buyers, domestic traders, wholesalers, and distributors. Vaxtex Cotfab Limited was incorporated in 2005 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 53.47,
-  "pe_ratio": 10.39,
+  "market_cap_cr": 56.04,
+  "pe_ratio": 10.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.19,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 18.3752,
-  "fifty_two_week_high": 2.91,
+  "fifty_two_week_high": 3.05,
   "fifty_two_week_low": 0.97,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:56:05.781173",
-  "provider_reported_pb_ratio": 2.45,
-  "statements_retrieved_at": "2026-12-15T13:56:05.781173",
+  "retrieval_time": "2026-12-16T08:22:25.449826",
+  "provider_reported_pb_ratio": 2.56,
+  "statements_retrieved_at": "2026-12-16T08:22:25.449826",
   "retained_fields": []
 }

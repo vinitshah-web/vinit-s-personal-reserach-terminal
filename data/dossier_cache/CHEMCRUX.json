@@ -5,14 +5,14 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Chemcrux Enterprises Limited engages in the manufacture and sale of intermediates and chemicals in India. Its chemicals and intermediates products are used in the manufacture of bulk drugs active pharmaceutical ingredients, electro-plating, pharmaceuticals, dyes, and pigments. The company offers chloro benzoic, nitro benzoic acid, nitro salicylic, dichloro benzoic acid, chloro nitro benzoic acid, lasamide, arabonic acid sodium salt, chloro benzoic acid sulfonamide, BPEA sulfonamide, para and ortho chloro benzoyl chloride, and chloro benzoyl chloride. It serves multinationals and pharmaceutical organizations. The company also exports its products. Chemcrux Enterprises Limited was founded in 1983 and is based in Vadodara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 114.78,
-  "pe_ratio": 25.75,
+  "market_cap_cr": 128.1,
+  "pe_ratio": 28.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 52.13,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.4809,
-  "fifty_two_week_high": 92.91,
+  "fifty_two_week_high": 93.01,
   "fifty_two_week_low": 71.8,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:12:38.381898",
-  "provider_reported_pb_ratio": 1.49,
-  "statements_retrieved_at": "2026-12-15T13:12:38.381898",
+  "retrieval_time": "2026-12-16T07:24:10.414784",
+  "provider_reported_pb_ratio": 1.66,
+  "statements_retrieved_at": "2026-12-16T07:24:10.414784",
   "retained_fields": []
 }

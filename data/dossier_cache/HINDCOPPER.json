@@ -5,8 +5,8 @@
   "industry": "Copper",
   "business_summary": "Hindustan Copper Limited engages in the exploration, exploitation, mining, and processing of copper ore metal-in-concentrates in India. The company offers continuous cast copper rods, copper cathodes, copper concentrates, copper sulphates, sulphuric acid, reverts, anode slimes, and nickel cathodes. It is also involved in the beneficiation, smelting, and refining of copper ores, as well as conversion/tolling to convert cathode to copper wires. The company's flagship project is the Malanjkhand copper project located in Madhya Pradesh. It exports its products. Hindustan Copper Limited was incorporated in 1967 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 36949.99,
-  "pe_ratio": 25.12,
+  "market_cap_cr": 36780.76,
+  "pe_ratio": 25.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.63,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:24:02.923344",
-  "provider_reported_pb_ratio": 8.76,
-  "statements_retrieved_at": "2026-12-15T13:24:02.923344",
+  "retrieval_time": "2026-12-16T07:39:22.110233",
+  "provider_reported_pb_ratio": 8.72,
+  "statements_retrieved_at": "2026-12-16T07:39:22.110233",
   "retained_fields": []
 }

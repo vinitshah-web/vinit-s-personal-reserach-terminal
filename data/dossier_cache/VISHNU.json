@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Vishnu Chemicals Limited engages in the manufacture and sale of chromium chemicals in India and internationally. The company offers chromium chemicals, such as sodium dichromate, basic chromium sulphate, chromic acid, chrome oxide green, white sodium sulphate, and potassium dichromate; and barium carbonate, precipitated barium sulphate, strontium carbonate, and sodium sulphide. Its products are used in pharmaceuticals, pigments and dyes, infrastructure, ceramics and tiles, automobiles, furniture, paints and coatings, bathroom fittings, leather, construction, automotive and mechanical components, and refractories. Vishnu Chemicals Limited was incorporated in 1989 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3545.16,
-  "pe_ratio": 30.39,
+  "market_cap_cr": 3531.7,
+  "pe_ratio": 29.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 170.26,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:57:03.107567",
-  "provider_reported_pb_ratio": 3.09,
-  "statements_retrieved_at": "2026-12-15T13:57:03.107567",
+  "retrieval_time": "2026-12-16T08:23:43.780626",
+  "provider_reported_pb_ratio": 3.08,
+  "statements_retrieved_at": "2026-12-16T08:23:43.780626",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Waste Management",
   "business_summary": "Eco Recycling Limited operates as an e-waste management company in India. It is involved in the recycling of waste electrical and electronic equipment, as well as extract materials, such as copper, aluminum, silver, and gold from complex electronic scrap. The company also offers reverse logistics services; onsite and offsite data destruction services, including deleting, degaussing, and destroying data devices, which include hard drives, media tapes, flash drives, etc.; IT asset deposition; lamp recycling services; and battery recycling. It serves multi-national companies, corporates, retailers, bulk consumers, original equipment manufacturers, government departments, households, philanthropic organizations, educational institutions, and various other industries. The company was formerly known as Infotrek Syscom Limited and changed its name to Eco Recycling Limited in December 2010. Eco Recycling Limited was incorporated in 1994 and is based in Mumbai, India. Eco Recycling Limited is a subsidiary of Ecoreco Ventures Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 731.73,
-  "pe_ratio": 28.4,
+  "market_cap_cr": 734.63,
+  "pe_ratio": 28.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 65.72,
@@ -78,13 +78,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:16:39.754250",
-  "provider_reported_pb_ratio": 5.77,
-  "statements_retrieved_at": "2026-12-15T13:16:39.754250",
-  "previous_retrieval_time": "2026-12-15T11:57:43.497211",
+  "retrieval_time": "2026-12-16T07:29:31.479516",
+  "provider_reported_pb_ratio": 5.79,
+  "statements_retrieved_at": "2026-12-16T07:29:31.479516",
+  "previous_retrieval_time": "2026-12-15T13:16:39.754250",
   "retained_fields": [
-    "market_cap_cr",
-    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

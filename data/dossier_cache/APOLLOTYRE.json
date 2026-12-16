@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Apollo Tyres Limited manufactures and sells automotive tires, tubes, and flaps in India and internationally. It offers tires for commercial and passenger vehicles, two-wheelers, trucks and buses, off-highway vehicles, light trucks, earthmovers, and bicycles, as well as for agricultural, farm, and industrial applications. The company provides its products under the Apollo Tyres and Vredestein Tyres brands. Apollo Tyres Limited was incorporated in 1972 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 28804.59,
-  "pe_ratio": 16.53,
+  "market_cap_cr": 28371.27,
+  "pe_ratio": 16.29,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 277.45,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:06:31.520878",
-  "provider_reported_pb_ratio": 1.64,
-  "statements_retrieved_at": "2026-12-15T13:06:31.520878",
+  "retrieval_time": "2026-12-16T07:16:06.342908",
+  "provider_reported_pb_ratio": 1.62,
+  "statements_retrieved_at": "2026-12-16T07:16:06.342908",
   "retained_fields": []
 }

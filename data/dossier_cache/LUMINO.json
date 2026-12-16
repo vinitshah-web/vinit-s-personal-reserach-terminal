@@ -6,7 +6,7 @@
   "business_summary": "Lumino Industries Limited manufactures and sells conductors, power cables, electrical wires, and other products and components for power distribution and transmission industries in India and internationally. It offers aluminium conductors; LV XLPE/PVC insulated power, LV XLPE/PVC insulated control, LV aerial bunch, railway signalling, concentric, screened and instrumentation, solar, LV FR/FRLSH/FR-LSZH fire performance, underwriters laboratories, quad, medium voltage cross linked cables, as well as MV overhead covered conductors and electrical wires; and thermoset insulated, single-core service, and house wires. The company also develops power distribution and transmission infrastructure projects; constructs substations; and offers end-to-end solutions for transmission towers. In addition, it engages in the designing, engineering, procurement, testing, inspection, supply, installation, and commissioning of railway electrification projects and solar power plants. Further, the company offers water, sewage, and effluent treatment services; and raises and distributes water pipelines. The company was founded in 1989 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 2632.26,
-  "pe_ratio": 12.75,
+  "pe_ratio": 12.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 49.66,
@@ -78,11 +78,13 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:32:03.749797",
-  "provider_reported_pb_ratio": 1.74,
-  "statements_retrieved_at": "2026-12-15T13:32:03.749797",
-  "previous_retrieval_time": "2026-12-15T12:15:41.282215",
+  "retrieval_time": "2026-12-16T07:50:05.081573",
+  "provider_reported_pb_ratio": 1.73,
+  "statements_retrieved_at": "2026-12-16T07:50:05.081573",
+  "previous_retrieval_time": "2026-12-15T13:32:03.749797",
   "retained_fields": [
+    "market_cap_cr",
+    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

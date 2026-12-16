@@ -5,14 +5,14 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "Marsons Limited engages in manufacturing and selling of power and distribution transformers in India. The company offers distribution, power, dry type, pad mounted, WTG, furnace and inverter duty, liquid-filled power, substation power, generator step-up, and specialty transformers. It also provides after sales services. The company was incorporated in 1976 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3454.74,
-  "pe_ratio": 71.44,
+  "market_cap_cr": 3380.56,
+  "pe_ratio": 69.9,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 13.6,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 17.21,
-  "fifty_two_week_high": 203.86,
+  "fifty_two_week_high": 208.14,
   "fifty_two_week_low": 100.25,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-15T13:33:11.120289",
-  "provider_reported_pb_ratio": 14.77,
-  "statements_retrieved_at": "2026-12-15T13:33:11.120289",
+  "retrieval_time": "2026-12-16T07:51:37.329997",
+  "provider_reported_pb_ratio": 14.45,
+  "statements_retrieved_at": "2026-12-16T07:51:37.329997",
   "retained_fields": []
 }
