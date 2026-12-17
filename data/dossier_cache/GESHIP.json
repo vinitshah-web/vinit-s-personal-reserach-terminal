@@ -6,7 +6,7 @@
   "business_summary": "The Great Eastern Shipping Company Limited, through its subsidiaries, engages in the shipping and offshore businesses in India and internationally. The company is involved in the transportation of crude oil, petroleum products, gas, and dry bulk commodities. It also operates a fleet of 40 vessels comprising 26 tankers, including 5 crude carriers, 17 product carriers, and 4 LPG carriers; and 14 dry bulk carriers comprising 2 capesize, 9 kamsarmax, 2 supramax, and an ultramax with an aggregating 3.20 million dwt. In addition, the company offers offshore oilfield services, which include the ownership and/or operation of offshore supply vessels and mobile offshore drilling rigs. The Great Eastern Shipping Company Limited was incorporated in 1948 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 20400.5,
-  "pe_ratio": 5.15,
+  "pe_ratio": 4.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1329.2,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T19:41:07.649307",
+  "retrieval_time": "2026-12-17T21:07:47.164642",
   "provider_reported_pb_ratio": 1.16,
-  "statements_retrieved_at": "2026-12-17T19:41:07.649307",
+  "statements_retrieved_at": "2026-12-17T21:07:47.164642",
   "retained_fields": []
 }

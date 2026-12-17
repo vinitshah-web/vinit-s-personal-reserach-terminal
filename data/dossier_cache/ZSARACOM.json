@@ -6,7 +6,7 @@
   "business_summary": "Saraswati Commercial (India) Limited, a non-banking financial company, engages in the business of investment and trading in shares and securities, and lending activities in India. Saraswati Commercial (India) Limited was incorporated in 1983 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 986.34,
-  "pe_ratio": 7.79,
+  "pe_ratio": 8.11,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 11212.46,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T20:29:46.747632",
+  "retrieval_time": "2026-12-17T21:48:49.826493",
   "provider_reported_pb_ratio": 0.8,
-  "statements_retrieved_at": "2026-12-17T20:29:46.747632",
+  "statements_retrieved_at": "2026-12-17T21:48:49.826493",
   "retained_fields": []
 }
