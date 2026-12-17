@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "California Software Company Limited provides customized software, smart CRM and ERP tools, and robust enterprise solutions. It offers e-commerce website development services, food delivery app, pharmacy website development, billing software, WhatsApp automation, ERP solution, and restaurant POS. The company also provides marketing, ecommerce mobile app development, software product development, software architecture developments, mobile application developments, and SAAS application developments services. It serves healthcare, manufacturing, retail and ecommerce, real estate, education and edtech, and logistics industries. California Software Company Limited was incorporated in 1992 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 135.16,
-  "pe_ratio": 8.85,
+  "market_cap_cr": 130.58,
+  "pe_ratio": 8.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 8.29,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:33:20.006981",
-  "provider_reported_pb_ratio": 2.64,
-  "statements_retrieved_at": "2026-12-16T22:33:20.006981",
+  "retrieval_time": "2026-12-17T19:30:35.356458",
+  "provider_reported_pb_ratio": 2.55,
+  "statements_retrieved_at": "2026-12-17T19:30:35.356458",
   "retained_fields": []
 }

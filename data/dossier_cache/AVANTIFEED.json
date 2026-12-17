@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Avanti Feeds Limited, together with its subsidiaries, manufactures and sells shrimp feeds in India, the United States, and internationally. The company operates through three segments: Shrimp Feed, Shrimp Hatchery, and Power Generation. It manufactures and markets shrimp feeds for aqua culture to grow shrimps, as well as offers hatchery which produces shrimp seeds to aqua farmers. The company also engages in generation and distribution of electricity. In addition, it is involved in manufacturing and trading pet feeds; trading in sea food products; and exporting shrimp. The company was incorporated in 1993 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 10952.79,
-  "pe_ratio": 23.79,
+  "market_cap_cr": 10501.81,
+  "pe_ratio": 22.81,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 243.78,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:29:11.289424",
-  "provider_reported_pb_ratio": 3.3,
-  "statements_retrieved_at": "2026-12-16T22:29:11.289424",
+  "retrieval_time": "2026-12-17T19:26:22.176879",
+  "provider_reported_pb_ratio": 3.16,
+  "statements_retrieved_at": "2026-12-17T19:26:22.176879",
   "retained_fields": []
 }

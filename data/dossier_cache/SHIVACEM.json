@@ -5,7 +5,7 @@
   "industry": "Building Materials",
   "business_summary": "Shiva Cement Limited manufactures and sells cement and clinker products in India. It also engages in the trading of allied products. The company was incorporated in 1985 and is based in Mumbai, India. Shiva Cement Limited operates as a subsidiary of JSW Cement Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 379.96,
+  "market_cap_cr": 378.19,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:17:31.251831",
-  "provider_reported_pb_ratio": -5.86,
-  "statements_retrieved_at": "2026-12-16T23:17:31.251831",
+  "retrieval_time": "2026-12-17T20:16:23.528451",
+  "provider_reported_pb_ratio": -5.83,
+  "statements_retrieved_at": "2026-12-17T20:16:23.528451",
   "retained_fields": []
 }

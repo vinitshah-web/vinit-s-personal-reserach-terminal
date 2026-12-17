@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "German Green Steel and Power Limited manufactures and distributes iron and steel products. The company's products include TMT Bars, MS Billets, and Sponge Iron. German Green Steel And Power Limited was formerly known as Haq Steels and Metaliks Limited and changed its name to German Green Steel And Power Limited in May 2018. The company was founded in 1976 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 792.0,
-  "pe_ratio": 9.67,
+  "market_cap_cr": 796.52,
+  "pe_ratio": 9.72,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 98.14,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:43:25.852265",
-  "provider_reported_pb_ratio": 1.07,
-  "statements_retrieved_at": "2026-12-16T22:43:25.852265",
+  "retrieval_time": "2026-12-17T19:41:06.342281",
+  "provider_reported_pb_ratio": 1.08,
+  "statements_retrieved_at": "2026-12-17T19:41:06.342281",
   "retained_fields": []
 }

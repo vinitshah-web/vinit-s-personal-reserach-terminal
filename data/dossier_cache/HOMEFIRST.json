@@ -5,15 +5,15 @@
   "industry": "Mortgage Finance",
   "business_summary": "Home First Finance Company India Limited operates as a housing finance company in India. The company offers home, self-construction, renovation, mortgage, shop, and resale, as well as top-up loans. It also provides insurance loan products and loans through mobile applications. The company serves salaried professionals, self-employed individuals, informal earners, and small business owners, as well as corporates. Home First Finance Company India Limited was incorporated in 2010 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 9460.88,
-  "pe_ratio": 15.68,
+  "market_cap_cr": 9423.2,
+  "pe_ratio": 15.3,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 446.25,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.4685,
   "fifty_two_week_high": 1317.7,
-  "fifty_two_week_low": 893.7,
+  "fifty_two_week_low": 888.25,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:48:36.542438",
-  "provider_reported_pb_ratio": 2.03,
-  "statements_retrieved_at": "2026-12-16T22:48:36.542438",
+  "retrieval_time": "2026-12-17T19:46:31.902029",
+  "provider_reported_pb_ratio": 2.02,
+  "statements_retrieved_at": "2026-12-17T19:46:31.902029",
   "retained_fields": []
 }

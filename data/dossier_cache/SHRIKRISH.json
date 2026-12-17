@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Shri Krishna Devcon Limited engages in real estate business in India. The company is involved in the construction and development of townships, housing projects, commercial premises, and other related activities. Its properties development projects include colony, commercial, and residential projects. The company was incorporated in 1993 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 92.43,
-  "pe_ratio": 24.09,
+  "market_cap_cr": 90.97,
+  "pe_ratio": 23.72,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 33.67,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:17:58.648841",
-  "provider_reported_pb_ratio": 0.98,
-  "statements_retrieved_at": "2026-12-16T23:17:58.648841",
+  "retrieval_time": "2026-12-17T20:16:51.787638",
+  "provider_reported_pb_ratio": 0.96,
+  "statements_retrieved_at": "2026-12-17T20:16:51.787638",
   "retained_fields": []
 }

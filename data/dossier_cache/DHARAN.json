@@ -5,7 +5,7 @@
   "industry": "Real Estate - Development",
   "business_summary": "Dharan Infra-EPC Limited engages in the engineering, procurement, and construction business in India. Its projects include railways, roads, bridges, hydro dams, solar farming, waste to energy, housing, and various ports. The company was formerly known as KBC Global Limited and changed its name to Dharan Infra-EPC Limited in June 2025. The company was founded in 1994 and is based in Nashik, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 31.37,
+  "market_cap_cr": 36.6,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:37:48.155178",
-  "provider_reported_pb_ratio": 0.03,
-  "statements_retrieved_at": "2026-12-16T22:37:48.155178",
+  "retrieval_time": "2026-12-17T19:35:12.771399",
+  "provider_reported_pb_ratio": 0.04,
+  "statements_retrieved_at": "2026-12-17T19:35:12.771399",
   "retained_fields": []
 }

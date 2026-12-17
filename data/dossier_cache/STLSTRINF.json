@@ -5,8 +5,8 @@
   "industry": "Real Estate Services",
   "business_summary": "Steel Strips Infrastructures Limited engages in the infrastructure, real estate, trading, and commission businesses primarily in India. The company is also involved in the rental of commercial properties; hoarding and publicity activities; and parking area receipts. The company was formerly known as Steel Strips & Tubes Limited. The company was incorporated in 1973 and is headquartered in Chandigarh, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 17.93,
-  "pe_ratio": 0.28,
+  "market_cap_cr": 18.82,
+  "pe_ratio": 0.3,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 173.34,
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:20:57.153207",
-  "provider_reported_pb_ratio": 0.12,
-  "statements_retrieved_at": "2026-12-16T23:20:57.153207",
-  "previous_retrieval_time": "2026-12-16T08:15:29.312701",
+  "retrieval_time": "2026-12-17T20:19:58.491927",
+  "provider_reported_pb_ratio": 0.13,
+  "statements_retrieved_at": "2026-12-17T20:19:58.491927",
+  "previous_retrieval_time": "2026-12-16T23:20:57.153207",
   "retained_fields": [
     "previous_retrieval_time"
   ]

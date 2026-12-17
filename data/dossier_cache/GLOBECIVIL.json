@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Globe Civil Projects Limited primarily engages in the civil construction business in India. The company operates in Engineering, Procurement, and Construction (EPC); and Trading segments. It is involved in the transport and logistics projects, including roads, bridges, and terminals; social and commercial projects, such as education, healthcare, and sports; and non-infrastructure projects, including commercial offices and housing. The company undertakes construction contracts for government departments, local authorities, and other clients. The company was incorporated in 2002 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 206.81,
-  "pe_ratio": 8.9,
+  "market_cap_cr": 206.51,
+  "pe_ratio": 8.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 39.24,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.9719,
-  "fifty_two_week_high": 61.36,
-  "fifty_two_week_low": 33.5,
+  "fifty_two_week_high": 60.9,
+  "fifty_two_week_low": 33.4,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:44:01.330768",
+  "retrieval_time": "2026-12-17T19:41:44.165264",
   "provider_reported_pb_ratio": 0.88,
-  "statements_retrieved_at": "2026-12-16T22:44:01.330768",
+  "statements_retrieved_at": "2026-12-17T19:41:44.165264",
   "retained_fields": []
 }

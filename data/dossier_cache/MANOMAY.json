@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Manomay Tex India Limited manufactures and sells denims and denim fabrics in India and internationally. It also offers cotton yarn/textured yarn. It is also involved in the solar power activities. The company exports its products to Colombia, Mexico, Egypt, Chile, Venezuela, Paraguay, Guatemala, Peru, Ecuador, Lebanon, Bangladesh, Argentina, Bolivia, Morocco, the United States, and Zimbabwe. Manomay Tex India Limited was founded in 1978 and is based in Bhilwara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 515.65,
-  "pe_ratio": 24.46,
+  "market_cap_cr": 531.63,
+  "pe_ratio": 25.22,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 101.52,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.8049,
-  "fifty_two_week_high": 291.75,
+  "fifty_two_week_high": 297.7,
   "fifty_two_week_low": 160.25,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:58:50.585826",
-  "provider_reported_pb_ratio": 2.81,
-  "statements_retrieved_at": "2026-12-16T22:58:50.585826",
+  "retrieval_time": "2026-12-17T19:57:15.748912",
+  "provider_reported_pb_ratio": 2.9,
+  "statements_retrieved_at": "2026-12-17T19:57:15.748912",
   "retained_fields": []
 }

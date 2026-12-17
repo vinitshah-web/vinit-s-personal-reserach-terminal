@@ -5,14 +5,14 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "S.P. Apparels Limited, together with its subsidiaries, manufactures and exports knitted garments for infant wear, children's apparel, and intimate wear in India and internationally. The company offers yarns, fabrics, and cotton waste products under the Angel & Rocket brand. The company also provides dyeing, embroidery, and printing services. In addition, it engages in the manufacture, distribution, marketing, and retail sale of menswear garments under the Crocodile brand name. S.P. Apparels Limited was founded in 1988 and is headquartered in Tirupur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2682.32,
-  "pe_ratio": 24.99,
+  "market_cap_cr": 3048.72,
+  "pe_ratio": 28.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 80.43,
-  "dividend_yield_pct": 0.2768,
+  "dividend_yield_pct": 0.2812,
   "shares_outstanding_cr": 12.5694,
-  "fifty_two_week_high": 244.38,
+  "fifty_two_week_high": 256.05,
   "fifty_two_week_low": 120.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:19:59.778283",
-  "provider_reported_pb_ratio": 2.65,
-  "statements_retrieved_at": "2026-12-16T23:19:59.778283",
+  "retrieval_time": "2026-12-17T20:18:58.812036",
+  "provider_reported_pb_ratio": 3.02,
+  "statements_retrieved_at": "2026-12-17T20:18:58.812036",
   "retained_fields": []
 }

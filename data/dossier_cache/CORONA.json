@@ -6,7 +6,7 @@
   "business_summary": "CORONA Remedies Limited, a pharmaceutical formulation company, develops, manufactures, and markets pharmaceutical products. It provides products in women's healthcare, cardio-diabeto, pain management, urology, thyroid management, respiratory, nutraceuticals, gastroenterology, and other therapeutic areas. The company was incorporated in 2004 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 84.48,
+  "pe_ratio": 85.42,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 131.63,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:35:44.339681",
-  "provider_reported_pb_ratio": 20.62,
-  "statements_retrieved_at": "2026-12-16T22:35:44.339681",
+  "retrieval_time": "2026-12-17T19:33:05.270156",
+  "provider_reported_pb_ratio": 20.85,
+  "statements_retrieved_at": "2026-12-17T19:33:05.270156",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Drug Manufacturers - General",
   "business_summary": "Rubicon Research Limited operates as a specialty pharmaceutical company in India, the United States, and internationally. The company develops products in the areas of analgesics/pain management, cardiovascular system, central nervous system, hypokalemia, skeletal muscle relaxants, nicotine replacement therapy, gastrointestinal, metabolic, and immunosuppressant. Its primary proprietary technologies for drug delivery comprising RubiReten, a gastro-retentive system for drugs with poor solubility and a limited window of absorption, as well as RubiSRL for the formulation of sustained release liquids using a combination of ion exchange and membrane diffusion controlled-release technologies. The company was incorporated in 1999 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 35273.07,
-  "pe_ratio": 109.27,
+  "market_cap_cr": 35723.34,
+  "pe_ratio": 110.67,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 85.63,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 16.5539,
-  "fifty_two_week_high": 2163.0,
+  "fifty_two_week_high": 2169.8,
   "fifty_two_week_low": 625.0,
   "financial_statements": [
     {
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:13:40.845520",
-  "provider_reported_pb_ratio": 24.88,
-  "statements_retrieved_at": "2026-12-16T23:13:40.845520",
+  "retrieval_time": "2026-12-17T20:12:32.603920",
+  "provider_reported_pb_ratio": 25.2,
+  "statements_retrieved_at": "2026-12-17T20:12:32.603920",
   "retained_fields": []
 }

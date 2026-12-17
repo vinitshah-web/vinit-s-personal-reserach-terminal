@@ -5,7 +5,7 @@
   "industry": "Utilities - Independent Power Producers",
   "business_summary": "Reliance Power Limited, together with its subsidiaries, engages in the development, construction, and operation of power plants in India and internationally. Its portfolio of power projects is based on coal, gas, hydro, wind, and solar energy. The company owns and operates Sasan ultra mega power project, a coal-based power plant with a capacity of 3,960 megawatts; Rosa coal-based power project, with a capacity of 1,200; Samalkot power project, a gas-based power plant; a gas-based power plant; concentrated solar power project, a solar thermal installations with a capacity of 100 megawatts; Wind power project with a capacity of 100 megawatts; Renewable energy projects, a renewable energy portfolio through large-scale solar and battery energy storage projects; and Ultra Mega power project, a coal-based power plant with a capacity of 3,960 megawatts. Reliance Power Limited was incorporated in 1995 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6600.93,
+  "market_cap_cr": 6534.76,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 413.5922,
   "fifty_two_week_high": 39.39,
-  "fifty_two_week_low": 15.9,
+  "fifty_two_week_low": 15.71,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:13:20.401851",
-  "provider_reported_pb_ratio": 0.41,
-  "statements_retrieved_at": "2026-12-16T23:13:20.401851",
-  "previous_retrieval_time": "2026-12-16T08:07:07.053359",
+  "retrieval_time": "2026-12-17T20:12:09.993414",
+  "provider_reported_pb_ratio": 0.4,
+  "statements_retrieved_at": "2026-12-17T20:12:09.993414",
+  "previous_retrieval_time": "2026-12-16T23:13:20.401851",
   "retained_fields": [
     "previous_retrieval_time"
   ]

@@ -5,15 +5,15 @@
   "industry": "Semiconductors",
   "business_summary": "Rir Power Electronics Limited engages in the manufacture and sale of power semiconductor devices and high-power equipment in India. It offers semiconductor devices, including phase control and inverter grade thyristors, and standard and fast recovery diodes; power modules, such as high voltage modules, diode bridge rectifiers and modules, and IGBT and power modules; power equipment, such as power rectifiers, battery chargers, power stacks and assemblies, AC voltage regulators, and universal control cards; and green hydrogen solutions for green hydrogen production, electrochlorination, and refinery electrolysis projects, as well as Si thyristors and diodes, silicon carbide (SiC) MOSFETs and diodes, intelligent power modules, and equipment. The company's products are used in various industrial applications, such as railways, induction furnace, electricity and power generation, engineering, water treatment, metals, defense, automobiles, oil and gas plants, welding equipment, aviation sectors, etc. It also exports its products. The company was formerly known as Ruttonsha International Rectifier Ltd. and changed its name to Rir Power Electronics Limited in November 2022. Rir Power Electronics Limited was incorporated in 1969 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1004.28,
-  "pe_ratio": 106.96,
+  "market_cap_cr": 1018.05,
+  "pe_ratio": 108.42,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 18.8,
-  "dividend_yield_pct": 0.0786,
+  "dividend_yield_pct": 0.0792,
   "shares_outstanding_cr": 7.9572,
   "fifty_two_week_high": 213.94,
-  "fifty_two_week_low": 126.0,
+  "fifty_two_week_low": 125.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:12:45.460014",
-  "provider_reported_pb_ratio": 6.71,
-  "statements_retrieved_at": "2026-12-16T23:12:45.460014",
+  "retrieval_time": "2026-12-17T20:11:34.963098",
+  "provider_reported_pb_ratio": 6.8,
+  "statements_retrieved_at": "2026-12-17T20:11:34.963098",
   "retained_fields": []
 }

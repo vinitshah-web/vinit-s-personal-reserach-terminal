@@ -5,14 +5,14 @@
   "industry": "Utilities - Renewable",
   "business_summary": "Karma Energy Limited generates and sells power from renewable sources in India. The company develops and operates wind farms with a capacity of 33 MW in the states of Andhra Pradesh, Maharashtra, and Tamil Nadu. It also develops a 3.5 MW hydro power project in Balij-ka-Nala-II, Chamba District. The company was incorporated in 2007 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 40.75,
-  "pe_ratio": 16.38,
+  "market_cap_cr": 39.94,
+  "pe_ratio": 16.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 37.91,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.157,
-  "fifty_two_week_high": 56.39,
+  "fifty_two_week_high": 54.0,
   "fifty_two_week_low": 31.26,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:53:52.503829",
-  "provider_reported_pb_ratio": 0.93,
-  "statements_retrieved_at": "2026-12-16T22:53:52.503829",
+  "retrieval_time": "2026-12-17T19:52:02.373538",
+  "provider_reported_pb_ratio": 0.91,
+  "statements_retrieved_at": "2026-12-17T19:52:02.373538",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Utilities - Independent Power Producers",
   "business_summary": "PTC India Limited, together with its subsidiaries, engages in the trading and generating power in India, Nepal, Bhutan, and Bangladesh. The company operates through two segments, Power and Financing Business. It engages in long term, medium term, and short-term power trading activities; and cross border power trading business. The company provides financing solutions to the energy value chain, including investing in equity or extending debt to power projects in generation, transmission, distribution, fuel resources, and fuel related infrastructure, as well as consultancy and advisory services. the company also involved in the mineral exchange activities. It serves its products to state distribution and private distribution companies, corporates, and entities trading power on power exchanges. The company was formerly known as Power Trading Corporation of India Ltd and changed its name to PTC India Limited. PTC India Limited was incorporated in 1999 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3890.44,
-  "pe_ratio": 8.44,
+  "market_cap_cr": 3917.67,
+  "pe_ratio": 8.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 181.57,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 29.6008,
   "fifty_two_week_high": 229.51,
-  "fifty_two_week_low": 131.04,
+  "fifty_two_week_low": 130.3,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:10:10.711614",
-  "provider_reported_pb_ratio": 0.72,
-  "statements_retrieved_at": "2026-12-16T23:10:10.711614",
+  "retrieval_time": "2026-12-17T20:09:12.681087",
+  "provider_reported_pb_ratio": 0.73,
+  "statements_retrieved_at": "2026-12-17T20:09:12.681087",
   "retained_fields": []
 }

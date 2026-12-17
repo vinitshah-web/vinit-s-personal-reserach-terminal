@@ -5,15 +5,15 @@
   "industry": "Aluminum",
   "business_summary": "Arfin India Limited manufactures and trades in ferrous and non-ferrous metals in India. Its products include conductor and cables, aluminum wire rods, cored wire, ferro alloys, inoculant, aluminum deox, and aluminum alloys ingots. It serves electrical transmission and distribution, steel, foundry, construction, packaging, and infrastructure industries. The company also exports its products. Arfin India Limited was incorporated in 1992 and is based in Gandhinagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2031.59,
-  "pe_ratio": 92.62,
+  "market_cap_cr": 2055.88,
+  "pe_ratio": 93.73,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.46,
-  "dividend_yield_pct": 0.0983,
+  "dividend_yield_pct": 0.0997,
   "shares_outstanding_cr": 16.8722,
   "fifty_two_week_high": 123.0,
-  "fifty_two_week_low": 63.46,
+  "fifty_two_week_low": 63.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:27:23.563626",
-  "provider_reported_pb_ratio": 11.51,
-  "statements_retrieved_at": "2026-12-16T22:27:23.563626",
+  "retrieval_time": "2026-12-17T19:24:39.071743",
+  "provider_reported_pb_ratio": 11.65,
+  "statements_retrieved_at": "2026-12-17T19:24:39.071743",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "NDR Auto Components Limited manufactures, fabricates, assembles, sells, and trades in automotive components for passenger cars and utility vehicles in India. The company provides seat frames, and trims to be used in passenger cars, and utility vehicles; two-wheeler and four-wheeler vehicles, as well as other accessories relating to car seats; and spare parts and components for seats. NDR Auto Components Limited was founded in 1930 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1737.5,
-  "pe_ratio": 24.81,
+  "market_cap_cr": 1731.41,
+  "pe_ratio": 24.72,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 161.73,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:03:37.005515",
-  "provider_reported_pb_ratio": 4.5,
-  "statements_retrieved_at": "2026-12-16T23:03:37.005515",
+  "retrieval_time": "2026-12-17T20:02:14.087671",
+  "provider_reported_pb_ratio": 4.49,
+  "statements_retrieved_at": "2026-12-17T20:02:14.087671",
   "retained_fields": []
 }

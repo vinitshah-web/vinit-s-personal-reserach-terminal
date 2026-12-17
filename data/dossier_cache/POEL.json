@@ -5,15 +5,15 @@
   "industry": "Chemicals",
   "business_summary": "POCL Enterprises Limited, together with its subsidiaries, engages in the manufacturing and trading of various metals, chemicals, and its oxides in India and internationally. It operates through Metal, Metallic Oxides, Plastic Additives, and Others segments. The company offers pure lead, lead antimony alloys, lead calcium alloys, lead tin alloys, and other master alloys; high grade and remelted zinc metal; zinc oxides; lead oxides, including grey oxide, red lead, and lead monoxide; and PVC stabilizers and calcium zinc stabilizers. It also provides lead, zinc, and barium stearate. The company was incorporated in 1988 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 314.34,
-  "pe_ratio": 9.68,
+  "market_cap_cr": 327.29,
+  "pe_ratio": 10.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 72.69,
-  "dividend_yield_pct": 0.7629,
+  "dividend_yield_pct": 0.783,
   "shares_outstanding_cr": 3.0766,
   "fifty_two_week_high": 168.97,
-  "fifty_two_week_low": 101.0,
+  "fifty_two_week_low": 100.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T23:08:42.257911",
-  "provider_reported_pb_ratio": 1.41,
-  "statements_retrieved_at": "2026-12-16T23:08:42.257911",
+  "retrieval_time": "2026-12-17T20:07:40.716568",
+  "provider_reported_pb_ratio": 1.46,
+  "statements_retrieved_at": "2026-12-17T20:07:40.716568",
   "retained_fields": []
 }

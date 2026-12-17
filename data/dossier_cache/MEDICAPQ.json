@@ -5,7 +5,7 @@
   "industry": "Real Estate - Diversified",
   "business_summary": "Medi-Caps Limited operates in real estate sector in India. The company was incorporated in 1983 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 27.37,
+  "market_cap_cr": 27.12,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-16T22:59:45.454487",
+  "retrieval_time": "2026-12-17T19:58:14.375915",
   "provider_reported_pb_ratio": 0.25,
-  "statements_retrieved_at": "2026-12-16T22:59:45.454487",
+  "statements_retrieved_at": "2026-12-17T19:58:14.375915",
   "retained_fields": []
 }
