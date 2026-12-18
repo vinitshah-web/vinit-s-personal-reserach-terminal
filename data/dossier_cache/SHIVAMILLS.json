@@ -6,7 +6,7 @@
   "business_summary": "Shiva Mills Limited engages in the manufacturing and marketing of cotton yarns in India. It operates spinning unit and owns 22 windmills with a total installed capacity of 10.65 MW. The company also exports its products. The company was formerly known as STYL Textile Ventures Limited and changed its name to Shiva Mills Limited in March 2017. Shiva Mills Limited was incorporated in 2015 and is based in Coimbatore, India.",
   "business_summary_reason": null,
   "market_cap_cr": 58.93,
-  "pe_ratio": 6.94,
+  "pe_ratio": 6.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 116.2,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T20:12:53.805072",
+  "retrieval_time": "2026-12-18T21:48:57.350957",
   "provider_reported_pb_ratio": 0.59,
-  "statements_retrieved_at": "2026-12-18T20:12:53.805072",
+  "statements_retrieved_at": "2026-12-18T21:48:57.350957",
   "retained_fields": []
 }

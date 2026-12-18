@@ -6,7 +6,7 @@
   "business_summary": "Oneclick Logistics India Limited engages in providing clearing and forwarding services in India. It offers air and ocean freight services, warehouse services, custom house brokerage services, and project cargo services. The company was founded in 2017 and is based in Mumbai, India.",
   "business_summary_reason": "The secondary provider returned no company overview.",
   "market_cap_cr": 428.65,
-  "pe_ratio": 50.79,
+  "pe_ratio": 49.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 148.05,
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T20:01:07.161619",
+  "retrieval_time": "2026-12-18T21:36:53.477771",
   "provider_reported_pb_ratio": 2.82,
-  "statements_retrieved_at": "2026-12-18T20:01:07.161619",
-  "previous_retrieval_time": "2026-12-17T21:27:38.667316",
+  "statements_retrieved_at": "2026-12-18T21:36:53.477771",
+  "previous_retrieval_time": "2026-12-18T20:01:07.161619",
   "retained_fields": [
     "business_summary_reason",
     "previous_retrieval_time"

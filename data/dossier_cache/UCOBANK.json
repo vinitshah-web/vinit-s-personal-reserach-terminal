@@ -19,7 +19,7 @@
       "period": "FY26 (2026)",
       "period_end": "2026-03-31",
       "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
+      "revenue_cr": 12328.87,
       "ebitda_cr": null,
       "net_income_cr": 2767.86,
       "operating_cash_flow_cr": -10584.18,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T20:21:31.840110",
+  "retrieval_time": "2026-12-18T21:57:51.267804",
   "provider_reported_pb_ratio": 0.84,
-  "statements_retrieved_at": "2026-12-18T20:21:31.840110",
+  "statements_retrieved_at": "2026-12-18T21:57:51.267804",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "Cheviot Company Limited manufactures and sells jute goods in India and internationally. It offers jute yarn, fabric, and sack products; customized products, such as geotextiles, food-grade bags, and technical textiles; sacking bags, hessian fabrics, industrial yarns, and shopping bags; specialty fabrics; and packed and bulk tea products. The company was formerly known as Budge Budge Amalgamated Mills Limited. The company was incorporated in 1897 and is headquartered in Kolkata, India. Cheviot Company Limited is a subsidiary of Harsh Investments Private Limited.",
   "business_summary_reason": null,
   "market_cap_cr": 616.2,
-  "pe_ratio": 9.66,
+  "pe_ratio": 9.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1277.16,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T19:28:28.040023",
+  "retrieval_time": "2026-12-18T21:02:56.847287",
   "provider_reported_pb_ratio": 0.83,
-  "statements_retrieved_at": "2026-12-18T19:28:28.040023",
+  "statements_retrieved_at": "2026-12-18T21:02:56.847287",
   "retained_fields": []
 }
