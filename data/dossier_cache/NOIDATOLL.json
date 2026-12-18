@@ -5,8 +5,8 @@
   "industry": "Infrastructure Operations",
   "business_summary": "Noida Toll Bridge Company Limited engages in the development, establishment, construction, operation, and maintenance of Delhi Noida toll bridge on a build-own-operate-transfer basis in India. It also provides space rentals for advertisements and offices. Noida Toll Bridge Company Limited was founded in 1976 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 60.51,
-  "pe_ratio": 2.08,
+  "market_cap_cr": 61.07,
+  "pe_ratio": 2.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -0.16,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:26:56.833497",
-  "provider_reported_pb_ratio": -20.57,
-  "statements_retrieved_at": "2026-12-17T21:26:56.833497",
+  "retrieval_time": "2026-12-18T20:00:17.010701",
+  "provider_reported_pb_ratio": -20.76,
+  "statements_retrieved_at": "2026-12-18T20:00:17.010701",
   "retained_fields": []
 }

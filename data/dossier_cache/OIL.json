@@ -5,15 +5,15 @@
   "industry": "Oil & Gas Integrated",
   "business_summary": "Oil India Limited engages in the exploration, development, and production of crude oil and natural gas in India. It operates through Crude Oil, Natural Gas, LPG, Pipeline Transportation, Renewable Energy, and Others segments. The company owns and operates crude oil trunk pipeline comprising an area of 1,157 kilometers; and drilling rigs and workover rigs. It is also involved in the transportation of crude oil and natural gas; and production of Liquefied Petroleum Gas (LPG) and condensate, as well as in the pipeline transportation services. In addition, it generates energy through wind and solar power projects. Oil India Limited was founded in 1889 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 68903.1,
-  "pe_ratio": 7.52,
+  "market_cap_cr": 70188.13,
+  "pe_ratio": 7.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 393.22,
-  "dividend_yield_pct": 3.577,
+  "dividend_yield_pct": 3.5411,
   "shares_outstanding_cr": 162.6608,
   "fifty_two_week_high": 531.0,
-  "fifty_two_week_low": 396.75,
+  "fifty_two_week_low": 400.45,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:27:32.486001",
-  "provider_reported_pb_ratio": 1.08,
-  "statements_retrieved_at": "2026-12-17T21:27:32.486001",
+  "retrieval_time": "2026-12-18T20:00:59.748422",
+  "provider_reported_pb_ratio": 1.1,
+  "statements_retrieved_at": "2026-12-18T20:00:59.748422",
   "retained_fields": []
 }

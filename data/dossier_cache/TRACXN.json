@@ -5,7 +5,7 @@
   "industry": "Software - Application",
   "business_summary": "Tracxn Technologies Limited operates a private market intelligence platform worldwide. The company operates Tracxn, a platform that provides data and software solutions, such as company profiles, funding and M&A transactions, financial and shareholding structures, valuations and benchmarking, competitive landscapes and sector mapping, emerging technology sectors, and industry reports. It serves venture capital and private equity funds, incubators, investment banks, corporate development and M&A teams, as well as corporate innovation, startup founders, sales teams, journalists and publications, and universities. The company was incorporated in 2012 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 241.49,
+  "market_cap_cr": 239.46,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.7092,
   "fifty_two_week_high": 41.85,
-  "fifty_two_week_low": 22.2,
+  "fifty_two_week_low": 22.15,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:44:04.729036",
-  "provider_reported_pb_ratio": 5.13,
-  "statements_retrieved_at": "2026-12-17T21:44:04.729036",
+  "retrieval_time": "2026-12-18T20:20:41.860318",
+  "provider_reported_pb_ratio": 5.09,
+  "statements_retrieved_at": "2026-12-18T20:20:41.860318",
   "retained_fields": []
 }

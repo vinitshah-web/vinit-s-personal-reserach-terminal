@@ -5,14 +5,14 @@
   "industry": "Lodging",
   "business_summary": "HLV Limited engages in owning, operating, and managing hotels, palaces, and resorts in India. It owns and operates The Leela Mumbai hotel. The company was formerly known as Hotel Leelaventure Limited and changed its name to HLV Limited in December 2019. HLV Limited was incorporated in 1981 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 344.79,
-  "pe_ratio": 47.55,
+  "market_cap_cr": 351.39,
+  "pe_ratio": 48.45,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 7.3,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 65.926,
-  "fifty_two_week_high": 10.2,
+  "fifty_two_week_high": 10.15,
   "fifty_two_week_low": 5.1,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:12:14.149783",
-  "provider_reported_pb_ratio": 0.72,
-  "statements_retrieved_at": "2026-12-17T21:12:14.149783",
+  "retrieval_time": "2026-12-18T19:42:58.491231",
+  "provider_reported_pb_ratio": 0.73,
+  "statements_retrieved_at": "2026-12-18T19:42:58.491231",
   "retained_fields": []
 }

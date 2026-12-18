@@ -5,14 +5,14 @@
   "industry": "Real Estate - Development",
   "business_summary": "Hubtown Limited engages in the development and construction of real estate projects in India. The company develops residential and commercial, IT, industrial, and infrastructure projects. It is also involved in security plates, education research, and infrastructure facilities businesses. The company was formerly known as Ackruti City Limited and changed its name to Hubtown Limited in November 2011. Hubtown Limited was incorporated in 1989 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4662.38,
-  "pe_ratio": 46.48,
+  "market_cap_cr": 4719.66,
+  "pe_ratio": 47.05,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 187.29,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 16.9443,
-  "fifty_two_week_high": 277.25,
+  "fifty_two_week_high": 284.9,
   "fifty_two_week_low": 139.34,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:12:37.801001",
-  "provider_reported_pb_ratio": 1.47,
-  "statements_retrieved_at": "2026-12-17T21:12:37.801001",
+  "retrieval_time": "2026-12-18T19:43:26.225810",
+  "provider_reported_pb_ratio": 1.49,
+  "statements_retrieved_at": "2026-12-18T19:43:26.225810",
   "retained_fields": []
 }

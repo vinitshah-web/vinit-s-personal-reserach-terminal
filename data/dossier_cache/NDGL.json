@@ -5,7 +5,7 @@
   "industry": "Capital Markets",
   "business_summary": "Naga Dhunseri Group Limited, together with its subsidiary, operates as a non-banking financial company. It operates in investment activities in India. The company invests in shares, debentures, bonds, and other securities and holds investments in real estate properties. The company was formerly known as Naga Dhunseri Holding Group Ltd. and changed its name to Naga Dhunseri Group Limited in March 1995. Naga Dhunseri Group Limited was incorporated in 1918 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 255.6,
+  "market_cap_cr": 255.77,
   "pe_ratio": 2.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:25:35.226099",
+  "retrieval_time": "2026-12-18T19:58:42.652783",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-17T21:25:35.226099",
+  "statements_retrieved_at": "2026-12-18T19:58:42.652783",
   "retained_fields": []
 }

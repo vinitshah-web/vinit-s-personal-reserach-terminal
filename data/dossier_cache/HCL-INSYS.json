@@ -5,7 +5,7 @@
   "industry": "Electronics & Computer Distribution",
   "business_summary": "HCL Infosystems Limited provides information technology support services in India. The company's primary activities include annual maintenance contracts related to enterprise distribution customers; and system integration services. HCL Infosystems Limited was founded in 1976 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 338.76,
+  "market_cap_cr": 336.12,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:10:55.473280",
-  "provider_reported_pb_ratio": -1.04,
-  "statements_retrieved_at": "2026-12-17T21:10:55.473280",
+  "retrieval_time": "2026-12-18T19:41:26.053448",
+  "provider_reported_pb_ratio": -1.03,
+  "statements_retrieved_at": "2026-12-18T19:41:26.053448",
   "retained_fields": []
 }

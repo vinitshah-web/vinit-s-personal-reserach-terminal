@@ -10,7 +10,7 @@
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 419.07,
-  "dividend_yield_pct": 0.0717,
+  "dividend_yield_pct": 0.0712,
   "shares_outstanding_cr": 19.3572,
   "fifty_two_week_high": 3335.2,
   "fifty_two_week_low": 2005.2,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:43:28.347640",
+  "retrieval_time": "2026-12-18T20:19:58.581129",
   "provider_reported_pb_ratio": 5.03,
-  "statements_retrieved_at": "2026-12-17T21:43:28.347640",
+  "statements_retrieved_at": "2026-12-18T20:19:58.581129",
   "retained_fields": []
 }

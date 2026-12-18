@@ -5,13 +5,13 @@
   "industry": "Apparel Retail",
   "business_summary": "Metro Brands Limited operates as a footwear specialty retailer in India. The company offers footwear for men, women, unisex, and kids under its own brands, including the Metro, Mochi, Walkway, and daVinchi, as well as third-party brands, such as Crocs, Foot Locker, MetroActiv, Clarks, New Era, FILA, FitFlop, Cheemo, Proline, Vans, and Biofoot. It also offers accessories, such as belts, bags, wallets, and clutches; and footcare and shoe-care products. In addition, the company provides its products through stores and distributors, as well as through online channels. The company was formerly known as Metro Shoes Limited and changed its name to Metro Brands Limited in September 2018. Metro Brands Limited was founded in 1955 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 22216.31,
-  "pe_ratio": 53.72,
+  "market_cap_cr": 22554.69,
+  "pe_ratio": 54.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 76.73,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 27.2593,
+  "shares_outstanding_cr": 27.2812,
   "fifty_two_week_high": 1222.0,
   "fifty_two_week_low": 793.65,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:22:34.244092",
-  "provider_reported_pb_ratio": 10.62,
-  "statements_retrieved_at": "2026-12-17T21:22:34.244092",
+  "retrieval_time": "2026-12-18T19:55:06.255010",
+  "provider_reported_pb_ratio": 10.77,
+  "statements_retrieved_at": "2026-12-18T19:55:06.255010",
   "retained_fields": []
 }

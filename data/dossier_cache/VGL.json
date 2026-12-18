@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Varvee Global Limited engages in the manufacture and sale of fabrics in India and internationally. The company offers poplin, oxford, twill, dobby, chambray, and satin weaves, as well as other denims. It also offers non denim, suiting, canvas, and shirting fabrics, as well as cotton yarns and fibers. The company was formerly known as Aarvee Denims and Exports Ltd. and changed its name to Varvee Global Limited in August 2025. Varvee Global Limited was incorporated in 1988 and is headquartered in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 245.79,
+  "market_cap_cr": 246.95,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
-  "book_value": 6.13,
+  "book_value": 15.33,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 12.8822,
-  "fifty_two_week_high": 33.9,
+  "fifty_two_week_high": 32.4,
   "fifty_two_week_low": 17.48,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:46:18.970796",
-  "provider_reported_pb_ratio": 3.11,
-  "statements_retrieved_at": "2026-12-17T21:46:18.970796",
+  "retrieval_time": "2026-12-18T20:23:22.065281",
+  "provider_reported_pb_ratio": 1.25,
+  "statements_retrieved_at": "2026-12-18T20:23:22.065281",
   "retained_fields": []
 }

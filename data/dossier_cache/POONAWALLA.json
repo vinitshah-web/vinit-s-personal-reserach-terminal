@@ -5,14 +5,14 @@
   "industry": "Credit Services",
   "business_summary": "Poonawalla Fincorp Limited, a non-banking finance company, provides consumer and MSME financing services in India. The company offers prime personal, gold, education, consumer durable, commercial vehicle, shopkeeper, instant consumer, pre-owned car, business, mid-market, machinery and medical equipment, and professional loans, and loan against property, as well as NBFC lending. It also provides supply chain financing and credit leasing services. In addition, the company offers insurance services. It serves individuals, salaried and self-employed professionals, students, proprietorship, MSMEs, OPCs, partnership firms, LLPs, private and public companies, private and public trusts, and society. The company was formerly known as Magma Fincorp Limited and changed its name to Poonawalla Fincorp Limited in July 2021. The company was incorporated in 1978 and is based in Mumbai, India. Poonawalla Fincorp Limited operates as a subsidiary of Rising Sun Holdings Pvt Ltd.",
   "business_summary_reason": null,
-  "market_cap_cr": 50569.12,
-  "pe_ratio": 41.92,
+  "market_cap_cr": 51139.75,
+  "pe_ratio": 42.39,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 156.68,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 94.319,
-  "fifty_two_week_high": 539.35,
+  "fifty_two_week_high": 544.5,
   "fifty_two_week_low": 361.2,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:30:16.060851",
-  "provider_reported_pb_ratio": 3.42,
-  "statements_retrieved_at": "2026-12-17T21:30:16.060851",
+  "retrieval_time": "2026-12-18T20:04:17.406143",
+  "provider_reported_pb_ratio": 3.46,
+  "statements_retrieved_at": "2026-12-18T20:04:17.406143",
   "retained_fields": []
 }

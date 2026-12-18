@@ -5,14 +5,14 @@
   "industry": "Engineering & Construction",
   "business_summary": "SRM Contractors Limited engages in the provision of engineering and construction services in India. The company is involved in the development of roads, bridges, tunnels, slope stabilization, and miscellaneous civil infrastructure projects. It is also involved in undertaking subcontracting assignments from third party major infrastructure and construction entities. SRM Contractors Limited was incorporated in 2008 and is based in Jammu, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 906.01,
-  "pe_ratio": 7.08,
+  "market_cap_cr": 907.16,
+  "pe_ratio": 7.09,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 183.36,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.2944,
-  "fifty_two_week_high": 569.8,
+  "fifty_two_week_high": 568.45,
   "fifty_two_week_low": 339.5,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:40:08.219042",
-  "provider_reported_pb_ratio": 2.15,
-  "statements_retrieved_at": "2026-12-17T21:40:08.219042",
+  "retrieval_time": "2026-12-18T20:15:59.739341",
+  "provider_reported_pb_ratio": 2.16,
+  "statements_retrieved_at": "2026-12-18T20:15:59.739341",
   "retained_fields": []
 }

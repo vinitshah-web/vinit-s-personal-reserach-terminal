@@ -5,8 +5,8 @@
   "industry": "Farm Products",
   "business_summary": "Gillanders Arbuthnot and Company Limited engages in the textile, engineering, tea, and property businesses in India and internationally. The Textile segment manufactures and sells yarns in cotton, acrylic, polyster, viscose, man-made fibres, staple, and blends. The Engineering segment manufactures and sells steel structural, pipes, and equipment. This segment also engages in designing, supplying, erectioning, and commissioning of projects on a turnkey basis. The company's Tea segment manufactures and sells tea. The Property segment involves letting out properties on rent. Gillanders Arbuthnot and Company Limited was incorporated in 1935 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 189.97,
-  "pe_ratio": 11.4,
+  "market_cap_cr": 186.6,
+  "pe_ratio": 11.18,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 128.45,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:07:55.942770",
-  "provider_reported_pb_ratio": 0.69,
-  "statements_retrieved_at": "2026-12-17T21:07:55.942770",
+  "retrieval_time": "2026-12-18T19:37:54.623298",
+  "provider_reported_pb_ratio": 0.68,
+  "statements_retrieved_at": "2026-12-18T19:37:54.623298",
   "retained_fields": []
 }

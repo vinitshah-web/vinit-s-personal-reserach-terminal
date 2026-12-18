@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "D. P. Abhushan Limited manufactures, sells, and trades gold, diamond, platinum, silver jewelry, and other precious metals in India. It also offers bars; gold and silver coins. It retails its products through company owned and franchise owned outlets. The company was founded in 1940 and is based in Ratlam, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4483.76,
-  "pe_ratio": 19.66,
+  "market_cap_cr": 4448.81,
+  "pe_ratio": 19.51,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 323.78,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:03:29.379652",
-  "provider_reported_pb_ratio": 6.06,
-  "statements_retrieved_at": "2026-12-17T21:03:29.379652",
+  "retrieval_time": "2026-12-18T19:32:37.402728",
+  "provider_reported_pb_ratio": 6.01,
+  "statements_retrieved_at": "2026-12-18T19:32:37.402728",
   "retained_fields": []
 }

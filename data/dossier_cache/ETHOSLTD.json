@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Ethos Limited operates a chain of luxury watch boutiques in India. The company offers luxury and premium watches; pre-owned watches; jewellery and jewellery boxes; watch straps, stands, and winders; clocks and their spare parts; collector boxes; handbags and luggage products. It also provides product repair and services, including movement overhauling, battery replacement, ultrasonic cleaning, polishing, performance tests, and replacement of watch parts and straps. The company sells its products through online channels, physical stores, websites and social media channels. Ethos Limited was founded in 2003 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 7242.5,
-  "pe_ratio": 66.11,
+  "market_cap_cr": 7174.0,
+  "pe_ratio": 65.49,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 619.91,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:05:46.052695",
-  "provider_reported_pb_ratio": 4.37,
-  "statements_retrieved_at": "2026-12-17T21:05:46.052695",
+  "retrieval_time": "2026-12-18T19:35:20.462203",
+  "provider_reported_pb_ratio": 4.32,
+  "statements_retrieved_at": "2026-12-18T19:35:20.462203",
   "retained_fields": []
 }

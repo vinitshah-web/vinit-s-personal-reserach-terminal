@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Megastar Foods Limited engages in the bulk food processing and producing a range of wholesome wheat flour products in India. The company offers wheat and allied flour products, such as refined flour, semolina, bran, etc. Its products are used in biscuits/cookies, pizzas, breads and buns, and other products. It also exports its products to the United Nations Organization, Europe, the United States, and the Middle East. The company was founded in 1964 and is based in Chandigarh, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 360.61,
-  "pe_ratio": 35.84,
+  "market_cap_cr": 358.74,
+  "pe_ratio": 35.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 95.33,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:22:22.992539",
-  "provider_reported_pb_ratio": 3.35,
-  "statements_retrieved_at": "2026-12-17T21:22:22.992539",
+  "retrieval_time": "2026-12-18T19:54:53.208801",
+  "provider_reported_pb_ratio": 3.33,
+  "statements_retrieved_at": "2026-12-18T19:54:53.208801",
   "retained_fields": []
 }

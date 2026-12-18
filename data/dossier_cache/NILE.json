@@ -5,15 +5,15 @@
   "industry": "Other Industrial Metals & Mining",
   "business_summary": "Nile Limited engages in the manufacture and sale of pure lead for battery consumption in India and internationally. The company offers lead antimony, lead selenium, lead calcium, lead tin, and pure lead. It serves its products to manufacturers of lead acid batteries, PVC stabilizers, and lead-oxide. Nile Limited is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 336.99,
-  "pe_ratio": 8.61,
+  "market_cap_cr": 340.36,
+  "pe_ratio": 8.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1074.86,
-  "dividend_yield_pct": 0.2612,
+  "dividend_yield_pct": 0.2672,
   "shares_outstanding_cr": 0.3002,
   "fifty_two_week_high": 1560.1,
-  "fifty_two_week_low": 1115.0,
+  "fifty_two_week_low": 1112.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:26:36.837958",
-  "provider_reported_pb_ratio": 1.04,
-  "statements_retrieved_at": "2026-12-17T21:26:36.837958",
+  "retrieval_time": "2026-12-18T19:59:53.162715",
+  "provider_reported_pb_ratio": 1.05,
+  "statements_retrieved_at": "2026-12-18T19:59:53.162715",
   "retained_fields": []
 }

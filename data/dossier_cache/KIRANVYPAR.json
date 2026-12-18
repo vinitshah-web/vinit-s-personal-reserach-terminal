@@ -5,13 +5,13 @@
   "industry": "Capital Markets",
   "business_summary": "Kiran Vyapar Limited, together with its subsidiaries, operates as a non-banking financial and non-deposit taking company in India. The company engages in investment, trading, and dealing in shares and securities, mutual funds, loans, and financing. It is also involved in the generation of renewable power. Kiran Vyapar Limited was incorporated in 1995 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": null,
-  "pe_ratio": 276.86,
+  "market_cap_cr": 564.73,
+  "pe_ratio": 308.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 836.54,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": null,
+  "shares_outstanding_cr": 2.7284,
   "fifty_two_week_high": 228.0,
   "fifty_two_week_low": 149.6,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:17:41.109855",
-  "provider_reported_pb_ratio": 0.23,
-  "statements_retrieved_at": "2026-12-17T21:17:41.109855",
+  "retrieval_time": "2026-12-18T19:49:23.968590",
+  "provider_reported_pb_ratio": 0.25,
+  "statements_retrieved_at": "2026-12-18T19:49:23.968590",
   "retained_fields": []
 }

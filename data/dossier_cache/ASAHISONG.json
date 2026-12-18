@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Asahi Songwon Colors Limited manufactures and sells color pigments and derivatives in India. The company offers copper phthalocyanine (CPC) blue crude, pigment alpha, pigment blue, and pigment beta blue. Its products are used in coatings, paints, printing inks, plastics, pharmaceuticals, textiles, rubber, and paper industries. The company also exports its products. Asahi Songwon Colors Limited was incorporated in 1990 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 420.51,
-  "pe_ratio": 8.82,
+  "market_cap_cr": 400.59,
+  "pe_ratio": 8.41,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 258.6,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T20:54:13.759567",
-  "provider_reported_pb_ratio": 1.38,
-  "statements_retrieved_at": "2026-12-17T20:54:13.759567",
+  "retrieval_time": "2026-12-18T19:21:41.084575",
+  "provider_reported_pb_ratio": 1.31,
+  "statements_retrieved_at": "2026-12-18T19:21:41.084575",
   "retained_fields": []
 }

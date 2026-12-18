@@ -5,8 +5,8 @@
   "industry": "Chemicals",
   "business_summary": "Archean Chemical Industries Limited manufactures and sells specialty marine chemicals in India and internationally. It offers bromine for use in pharmaceuticals, agrochemicals, flame retardants, and water treatment products, as well as oil and gas, and energy storage industries; industrial salt for chloralkali chemical, food and beverage, water treatment, and oil and gas industries; and sulphate of potash, an inorganic salt for use as a water-soluble fertiliser in agricultural applications. Archean Chemical Industries Limited was founded in 2003 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6849.81,
-  "pe_ratio": 68.33,
+  "market_cap_cr": 7143.66,
+  "pe_ratio": 71.26,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 159.21,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T20:50:38.598857",
-  "provider_reported_pb_ratio": 3.48,
-  "statements_retrieved_at": "2026-12-17T20:50:38.598857",
+  "retrieval_time": "2026-12-18T19:17:26.585226",
+  "provider_reported_pb_ratio": 3.63,
+  "statements_retrieved_at": "2026-12-18T19:17:26.585226",
   "retained_fields": []
 }

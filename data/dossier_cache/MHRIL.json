@@ -5,13 +5,13 @@
   "industry": "Resorts & Casinos",
   "business_summary": "Mahindra Holidays & Resorts India Limited operates in the leisure hospitality sector in India, Finland, Sweden, Spain, Dubai, Thailand, and Malaysia. It provides vacation ownership and other accommodation-related services. The company was incorporated in 1996 and is based in Mumbai, India. Mahindra Holidays & Resorts India Limited operates as a subsidiary of Mahindra & Mahindra Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 3694.11,
-  "pe_ratio": 67.1,
+  "market_cap_cr": 3692.13,
+  "pe_ratio": 67.05,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 39.26,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 20.1677,
+  "shares_outstanding_cr": 20.169,
   "fifty_two_week_high": 319.95,
   "fifty_two_week_low": 177.85,
   "financial_statements": [
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-17T21:22:44.547557",
-  "provider_reported_pb_ratio": 4.67,
-  "statements_retrieved_at": "2026-12-17T21:22:44.547557",
+  "retrieval_time": "2026-12-18T19:55:18.821442",
+  "provider_reported_pb_ratio": 4.66,
+  "statements_retrieved_at": "2026-12-18T19:55:18.821442",
   "retained_fields": []
 }
