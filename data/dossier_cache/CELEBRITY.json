@@ -5,7 +5,7 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Celebrity Fashions Limited manufactures and exports garments in India and internationally. The company offers shirts, t-shirts, sweaters, shackets, trousers, shorts, and denims for men and boys under the Indian Terrain brand. It sells its products through exclusive stores, multi-brand outlets, and e-commerce stores. Celebrity Fashions Limited was incorporated in 1988 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 40.47,
+  "market_cap_cr": 42.02,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:02:13.628797",
-  "provider_reported_pb_ratio": 6.48,
-  "statements_retrieved_at": "2026-12-18T21:02:13.628797",
+  "retrieval_time": "2026-12-21T22:26:17.064367",
+  "provider_reported_pb_ratio": 6.73,
+  "statements_retrieved_at": "2026-12-21T22:26:17.064367",
   "retained_fields": []
 }

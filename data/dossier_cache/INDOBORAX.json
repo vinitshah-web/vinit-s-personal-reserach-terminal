@@ -5,8 +5,8 @@
   "industry": "Chemicals",
   "business_summary": "Indo Borax & Chemicals Limited manufactures and sells boron-based products in India. It offers borax products, such as decahydrate crystals and granular; boric acid products that include boric acid Indian pharmacopoeia grade, and technical grade granular, and powders; boron oxide; and disodium octaborate tetrahydrate. It also manufactures and sells fine chemicals, inorganic chemicals, phosphates, and metallic chemicals. The company was incorporated in 1980 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1294.19,
-  "pe_ratio": 28.89,
+  "market_cap_cr": 1328.21,
+  "pe_ratio": 30.48,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 88.73,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:19:49.585709",
-  "provider_reported_pb_ratio": 4.55,
-  "statements_retrieved_at": "2026-12-18T21:19:49.585709",
+  "retrieval_time": "2026-12-21T22:42:59.659275",
+  "provider_reported_pb_ratio": 4.66,
+  "statements_retrieved_at": "2026-12-21T22:42:59.659275",
   "retained_fields": []
 }

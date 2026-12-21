@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Paushak Limited manufactures and sells specialty chemicals and intermediates in India and internationally. It offers chloroformates, isocyanates, chlorides, carbonate/carbamate, and custom synthesis and CDMO solutions. The company servers its products to pharmaceuticals, agrochemicals, and performance chemicals, and custom synthesis industries. Paushak Limited was founded in 1968 and is based in Vadodara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1369.07,
-  "pe_ratio": 28.95,
+  "market_cap_cr": 1351.94,
+  "pe_ratio": 28.62,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 209.55,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:38:41.241008",
-  "provider_reported_pb_ratio": 2.65,
-  "statements_retrieved_at": "2026-12-18T21:38:41.241008",
+  "retrieval_time": "2026-12-21T23:00:48.880769",
+  "provider_reported_pb_ratio": 2.62,
+  "statements_retrieved_at": "2026-12-21T23:00:48.880769",
   "retained_fields": []
 }

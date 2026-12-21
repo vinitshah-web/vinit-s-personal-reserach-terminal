@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Unichem Laboratories Limited, a pharmaceutical company, manufactures and sells pharmaceutical products in Asia, Europe, Africa, CIS, the United States, and internationally. The company offers formulation products that address various therapeutic areas, such as gastroenterology, cardiology, diabetology, psychiatry, neurology, anti-bacterial, anti-infective, and pain management. It also offers active pharmaceutical ingredients, as well as contract manufacturing services. In addition, the company manufactures allopathic medicines, formulations, bulk drugs, and chemicals. It serves distributors, health care professionals, and government institutions. The company was founded in 1944 and is based in Mumbai, India. Unichem Laboratories Limited is a subsidiary of Ipca Laboratories Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 4057.48,
-  "pe_ratio": 11.99,
+  "market_cap_cr": 3786.07,
+  "pe_ratio": 11.19,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 395.56,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:58:10.664844",
-  "provider_reported_pb_ratio": 1.46,
-  "statements_retrieved_at": "2026-12-18T21:58:10.664844",
+  "retrieval_time": "2026-12-21T23:19:27.134611",
+  "provider_reported_pb_ratio": 1.36,
+  "statements_retrieved_at": "2026-12-21T23:19:27.134611",
   "retained_fields": []
 }

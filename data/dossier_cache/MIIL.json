@@ -5,14 +5,14 @@
   "industry": "Real Estate - Development",
   "business_summary": "Meghna Infracon Infrastructure Limited engages in the real estate development business in India. It develops residential, commercial, and mixed-use development projects. The company was formerly known as Naysaa Securities Limited and changed its name to Meghna Infracon Infrastructure Limited in May 2024. The company was incorporated in 2007 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1723.45,
-  "pe_ratio": 445.7,
+  "market_cap_cr": 1801.33,
+  "pe_ratio": 471.14,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 12.61,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.1724,
-  "fifty_two_week_high": 822.45,
+  "fifty_two_week_high": 830.0,
   "fifty_two_week_low": 611.5,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:31:15.247830",
-  "provider_reported_pb_ratio": 62.93,
-  "statements_retrieved_at": "2026-12-18T21:31:15.247830",
+  "retrieval_time": "2026-12-21T22:53:46.471420",
+  "provider_reported_pb_ratio": 65.77,
+  "statements_retrieved_at": "2026-12-21T22:53:46.471420",
   "retained_fields": []
 }

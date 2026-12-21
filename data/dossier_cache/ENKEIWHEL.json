@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Enkei Wheels (India) Limited manufactures and sells aluminium alloy casting wheels for two-wheelers and four-wheelers in India. Its products are used in the automobile industry. The company also exports its products. Enkei Wheels (India) Limited was incorporated in 2009 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 705.33,
-  "pe_ratio": 33.4,
+  "market_cap_cr": 702.55,
+  "pe_ratio": 33.26,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 138.95,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:09:29.066171",
-  "provider_reported_pb_ratio": 2.82,
-  "statements_retrieved_at": "2026-12-18T21:09:29.066171",
+  "retrieval_time": "2026-12-21T22:33:08.302144",
+  "provider_reported_pb_ratio": 2.81,
+  "statements_retrieved_at": "2026-12-21T22:33:08.302144",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Anant Raj Limited is primarily engaged in the real estate and infrastructure development business in India and Singapore. It develops and constructs residential townships, group housings, commercial developments, information and technology parks, malls, office complexes, affordable housings, data centres, hospitality, and serviced apartments. The company was formerly known as Anant Raj Industries Limited and changed its name to Anant Raj Limited in October 2012. The company was founded in 1969 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14796.34,
-  "pe_ratio": 24.42,
+  "market_cap_cr": 14569.62,
+  "pe_ratio": 23.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 168.32,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T20:54:04.571487",
-  "provider_reported_pb_ratio": 2.44,
-  "statements_retrieved_at": "2026-12-18T20:54:04.571487",
+  "retrieval_time": "2026-12-21T22:18:35.182137",
+  "provider_reported_pb_ratio": 2.41,
+  "statements_retrieved_at": "2026-12-21T22:18:35.182137",
   "retained_fields": []
 }

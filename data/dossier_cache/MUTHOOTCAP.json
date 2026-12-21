@@ -5,15 +5,15 @@
   "industry": "Credit Services",
   "business_summary": "Muthoot Capital Services Limited, a non-banking finance company, provides fund and non-fund-based financial services in India. The company offers two-wheelers, new and used cars, secure business, used commercial vehicle loans, construction equipment loans, and loyalty loans; fixed deposits; and subordinated debentures. The Company also provides personal loans and business/corporate loans. It serves retail, corporate, and institutional clients through a network of branches. Muthoot Capital Services Limited was founded in 1994 and is based in Kochi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 310.32,
-  "pe_ratio": 12.16,
+  "market_cap_cr": 291.4,
+  "pe_ratio": 11.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 415.62,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.6448,
   "fifty_two_week_high": 291.2,
-  "fifty_two_week_low": 175.25,
+  "fifty_two_week_low": 175.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:33:38.189781",
-  "provider_reported_pb_ratio": 0.45,
-  "statements_retrieved_at": "2026-12-18T21:33:38.189781",
+  "retrieval_time": "2026-12-21T22:55:59.649323",
+  "provider_reported_pb_ratio": 0.43,
+  "statements_retrieved_at": "2026-12-21T22:55:59.649323",
   "retained_fields": []
 }

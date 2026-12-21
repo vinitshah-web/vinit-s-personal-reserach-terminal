@@ -5,8 +5,8 @@
   "industry": "Auto Parts",
   "business_summary": "Lumax Industries Limited manufactures and sells automotive components for in India. The company offers automotive lighting systems, including LED light, headlamps, tail lamps, fog lamps, turn indicators, and auxiliary lamps, LED modules, HVAC control panels, as well as electronic components. It serves passenger cars, commercial vehicles, four-wheelers, two-wheelers, and tractors in farm equipment segment catering to original equipment manufacturers. Lumax Industries Limited was founded in 1945 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4916.91,
-  "pe_ratio": 24.14,
+  "market_cap_cr": 4930.46,
+  "pe_ratio": 24.19,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1037.34,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:28:03.944694",
-  "provider_reported_pb_ratio": 5.07,
-  "statements_retrieved_at": "2026-12-18T21:28:03.944694",
+  "retrieval_time": "2026-12-21T22:50:48.048382",
+  "provider_reported_pb_ratio": 5.08,
+  "statements_retrieved_at": "2026-12-21T22:50:48.048382",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Business Equipment & Supplies",
   "business_summary": "DOMS Industries Limited designs, develops, manufactures, and sells stationery and art material products under the DOMS brand name in India and internationally. It offers pens and writing instruments; pencils and accessories; paper stationary; mathematical drawing instruments; markers and highlighters; gifting products; fine art; drawing and coloring; and crafts and hobbyist products. The company also provides baby diapers and wet wipes. In addition, it provides packaging services. The company was founded in 1973 and is based in Valsad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 15283.75,
-  "pe_ratio": 78.14,
+  "market_cap_cr": 15076.8,
+  "pe_ratio": 77.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 211.34,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:07:16.128976",
-  "provider_reported_pb_ratio": 11.92,
-  "statements_retrieved_at": "2026-12-18T21:07:16.128976",
+  "retrieval_time": "2026-12-21T22:31:00.872063",
+  "provider_reported_pb_ratio": 11.75,
+  "statements_retrieved_at": "2026-12-21T22:31:00.872063",
   "retained_fields": []
 }

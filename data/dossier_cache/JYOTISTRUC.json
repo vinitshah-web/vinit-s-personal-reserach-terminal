@@ -5,8 +5,8 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Jyoti Structures Limited manufactures and sells transmission line towers, substation structures, tall antenna towers, and masts in India and internationally. It is involved in turnkey/ engineering procurement construction projects that include the survey, design, foundation, fabrication, erection, and stringing activities of high voltage transmission lines; procurement of bought out items; supply of lattice and pipe type structures; civil works; and erection, testing, and commissioning of switchyard/substations and distribution networks. The company was incorporated in 1974 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1191.27,
-  "pe_ratio": 16.92,
+  "market_cap_cr": 1148.3,
+  "pe_ratio": 16.59,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 3.63,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:23:23.524523",
-  "provider_reported_pb_ratio": 2.75,
-  "statements_retrieved_at": "2026-12-18T21:23:23.524523",
+  "retrieval_time": "2026-12-21T22:46:23.459789",
+  "provider_reported_pb_ratio": 2.65,
+  "statements_retrieved_at": "2026-12-21T22:46:23.459789",
   "retained_fields": []
 }

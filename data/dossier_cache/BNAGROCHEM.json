@@ -5,15 +5,15 @@
   "industry": "Packaged Foods",
   "business_summary": "BN Agrochem Limited manufactures and trades agricultural commodities, oilseeds, edible oils, and related products. The company offers refined soyabean oils, sunflower oils, mustard oils, rapeseed oils, crude palm oils, and crude soyabean oils, as well as provides solvent extraction, extracted oil cakes, refined oils and oleochemicals, fats, and glycerine-based pharma products. It serves wholesale and business customers in India and internationally. BN Agrochem Limited was formerly known as BN Holdings Limited and changed its name to BN Agrochem Limited in August 2025. The company was incorporated in 1991 and is based in Gautam Buddha Nagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 975.77,
-  "pe_ratio": 124.75,
+  "market_cap_cr": 964.04,
+  "pe_ratio": 123.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.97,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 97.7729,
   "fifty_two_week_high": 24.9,
-  "fifty_two_week_low": 9.82,
+  "fifty_two_week_low": 9.67,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:00:39.371789",
-  "provider_reported_pb_ratio": 2.01,
-  "statements_retrieved_at": "2026-12-18T21:00:39.371789",
+  "retrieval_time": "2026-12-21T22:24:48.658011",
+  "provider_reported_pb_ratio": 1.98,
+  "statements_retrieved_at": "2026-12-21T22:24:48.658011",
   "retained_fields": []
 }

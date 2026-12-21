@@ -5,15 +5,15 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Kingfa Science & Technology (India) Limited manufacturing and supply of high-quality reinforced polypropylene compounds, thermoplastics elastomers, and fiber re-enforced composites in India. It also offers engineering plastics including ABS, HIPS, PA, PBT, PC and their alloys; biodegradable nitrile gloves and protective coverall; thermoplastic elastomers under the HYPRENE brand name; POM and LFT products; fiberglass honeycomb composite panels; polypropylene products; PA6/PA66 products; engineering plastics compounds; and high temperature resistant nylon/LCP, as well as personal protective equipment (PPE) like mask and gloves. The company was formerly known as Hydro S&S Industries Limited and changed its name to Kingfa Science & Technology (India) Limited in March 2016. The company was incorporated in 1983 and is based in Pune, India. Kingfa Science & Technology (India) Limited is a subsidiary of M/s Kingfa Science & Technology Co. Ltd China.",
   "business_summary_reason": null,
-  "market_cap_cr": 8279.89,
-  "pe_ratio": 36.17,
+  "market_cap_cr": 8382.88,
+  "pe_ratio": 36.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1106.49,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.3551,
   "fifty_two_week_high": 6997.0,
-  "fifty_two_week_low": 3758.0,
+  "fifty_two_week_low": 3790.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:24:38.089234",
-  "provider_reported_pb_ratio": 5.52,
-  "statements_retrieved_at": "2026-12-18T21:24:38.089234",
+  "retrieval_time": "2026-12-21T22:47:34.385131",
+  "provider_reported_pb_ratio": 5.59,
+  "statements_retrieved_at": "2026-12-21T22:47:34.385131",
   "retained_fields": []
 }

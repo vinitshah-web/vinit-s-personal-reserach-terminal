@@ -5,8 +5,8 @@
   "industry": "Trucking",
   "business_summary": "North Eastern Carrying Corporation Limited provides logistics and transportation services in India, Nepal, Bhutan, Tibet, and Bangladesh. It offers goods/small parcels, full truck load, bulk movements, over dimensional consignments, and warehousing services. North Eastern Carrying Corporation Limited was founded in 1968 and is headquartered in Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 267.52,
-  "pe_ratio": 31.22,
+  "market_cap_cr": 268.25,
+  "pe_ratio": 32.49,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 24.31,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:34:31.216686",
-  "provider_reported_pb_ratio": 1.05,
-  "statements_retrieved_at": "2026-12-18T21:34:31.216686",
+  "retrieval_time": "2026-12-21T22:56:48.528967",
+  "provider_reported_pb_ratio": 1.06,
+  "statements_retrieved_at": "2026-12-21T22:56:48.528967",
   "retained_fields": []
 }

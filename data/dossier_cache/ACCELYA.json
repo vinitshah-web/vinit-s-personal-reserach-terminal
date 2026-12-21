@@ -5,8 +5,8 @@
   "industry": "Information Technology Services",
   "business_summary": "Accelya Solutions India Limited engages in the provision of software solutions to the airline, cargo, and travel industries in the Asia Pacific, the Middle East, Africa, the Americas, and Europe. The company provides retailing solutions, including FLX ONE, FLX One Offer Management, and FLX One delivery; Accelya financial solutions, as well as FLX one cargo. The company was founded in 1976 and is based in Mumbai, India. Accelya Solutions India Limited operates as a subsidiary of Accelya Holding World S.L.U.",
   "business_summary_reason": null,
-  "market_cap_cr": 1441.06,
-  "pe_ratio": 15.27,
+  "market_cap_cr": 1424.71,
+  "pe_ratio": 15.06,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 167.59,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T20:51:15.024956",
-  "provider_reported_pb_ratio": 5.76,
-  "statements_retrieved_at": "2026-12-18T20:51:15.024956",
+  "retrieval_time": "2026-12-21T22:15:53.627757",
+  "provider_reported_pb_ratio": 5.7,
+  "statements_retrieved_at": "2026-12-21T22:15:53.627757",
   "retained_fields": []
 }

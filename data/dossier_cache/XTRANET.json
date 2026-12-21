@@ -5,8 +5,8 @@
   "industry": "Information Technology Services",
   "business_summary": "Xtranet Technologies Limited provides integrated information technology solutions. It offers enterprise applications, digital services, managed services, proprietary platforms, and technology partnerships for clients across industries and geographies. The company's IT system integration services include network and security solutions, virtualization and cloud integration, infrastructure management services, testing, commissioning, and training, data centre, and application development and maintenance; managed services include infrastructure management; and digital services include digital transformation, AI, IoT, cloud, and blockchain; and proprietary platform comprise synergy low-code digital transformation. Xtranet Technologies Limited was incorporated in 2002 and is headquartered in Bhopal, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1124.67,
-  "pe_ratio": 22.15,
+  "market_cap_cr": 1109.24,
+  "pe_ratio": 22.28,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 34.74,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T22:02:22.605405",
-  "provider_reported_pb_ratio": 6.19,
-  "statements_retrieved_at": "2026-12-18T22:02:22.605405",
+  "retrieval_time": "2026-12-21T23:23:25.056537",
+  "provider_reported_pb_ratio": 6.11,
+  "statements_retrieved_at": "2026-12-21T23:23:25.056537",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Jai Balaji Industries Limited manufactures and markets iron and steel products in India. The company provides TMT bars, cement, sponge iron, pig iron, ductile iron pipe, ferro chrome, billet, coke, sinter, ductile iron pipes, and alloy carbon and mild steel billets and rounds. It also offers steel bars/rods, ferro alloys, MS ingots, and coke/coke fines/nut coke, as well as generates power. The company offers its TMT bars under the Balaji Shakti brand name. It also exports its products. Jai Balaji Industries Limited was incorporated in 1999 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6011.74,
-  "pe_ratio": 30.79,
+  "market_cap_cr": 5670.56,
+  "pe_ratio": 31.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 26.64,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:21:49.958467",
-  "provider_reported_pb_ratio": 2.47,
-  "statements_retrieved_at": "2026-12-18T21:21:49.958467",
+  "retrieval_time": "2026-12-21T22:44:54.144017",
+  "provider_reported_pb_ratio": 2.33,
+  "statements_retrieved_at": "2026-12-21T22:44:54.144017",
   "retained_fields": []
 }

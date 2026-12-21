@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Supreme Engineering Limited engages in the manufacturing and sale of steel products in India. The company is also involved in heavy engineering activities. It also exports its products. The company was formerly known as Supreme Engineering Private Limited. Supreme Engineering Limited was incorporated in 1987 and is based in Navi Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 193.21,
-  "pe_ratio": 85.89,
+  "market_cap_cr": 189.46,
+  "pe_ratio": 84.22,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -36.37,
@@ -63,10 +63,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:53:31.566588",
+  "retrieval_time": "2026-12-21T23:15:00.643042",
   "provider_reported_pb_ratio": -0.21,
-  "statements_retrieved_at": "2026-12-18T21:53:31.566588",
-  "previous_retrieval_time": "2026-12-18T20:17:18.928673",
+  "statements_retrieved_at": "2026-12-21T23:15:00.643042",
+  "previous_retrieval_time": "2026-12-18T21:53:31.566588",
   "retained_fields": [
     "previous_retrieval_time"
   ]

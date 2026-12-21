@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Jindal Supreme (India) Limited engages in the manufacturing and supply of steel pipes and tubes for infrastructure and industrial applications in India. The company's products include mild steel (MS) black pipes and tubes, MS galvanized pipes and tubes, metal beam crash barriers, hollow sections, and galvanized iron tubular poles. The company serves various industries, such as water supply and plumbing, infrastructure and construction, road and highways, bridges, oil and gas, chemicals, agriculture, rural electrification, and others. Jindal Supreme (India) Limited was incorporated in 1974 and is headquartered in Hisar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 795.26,
-  "pe_ratio": 22.92,
+  "market_cap_cr": 790.87,
+  "pe_ratio": 22.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 52.03,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:22:54.244208",
-  "provider_reported_pb_ratio": 3.0,
-  "statements_retrieved_at": "2026-12-18T21:22:54.244208",
+  "retrieval_time": "2026-12-21T22:45:55.056265",
+  "provider_reported_pb_ratio": 2.98,
+  "statements_retrieved_at": "2026-12-21T22:45:55.056265",
   "retained_fields": []
 }

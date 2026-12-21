@@ -5,14 +5,14 @@
   "industry": "Building Materials",
   "business_summary": "Global Surfaces Limited engages in the mining, production, and export of natural stones and engineered quartz in the United States, the United Arab Emirates, and India. It offers granite, marbles, as well as soft quartzites in slab and countertop forms; and engineered quartz products, including stratum, prismatic, quartzites, kalmasa, and aurora. The company also trades in quartz slabs. Global Surfaces Limited was incorporated in 1991 and is headquartered in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 87.77,
+  "market_cap_cr": 88.45,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 62.88,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.2382,
-  "fifty_two_week_high": 110.5,
+  "fifty_two_week_high": 109.9,
   "fifty_two_week_low": 19.85,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:15:20.265019",
+  "retrieval_time": "2026-12-21T22:38:43.769489",
   "provider_reported_pb_ratio": 0.33,
-  "statements_retrieved_at": "2026-12-18T21:15:20.265019",
+  "statements_retrieved_at": "2026-12-21T22:38:43.769489",
   "retained_fields": []
 }

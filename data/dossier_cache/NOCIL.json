@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "NOCIL Limited engages in the manufacture and sale of rubber chemicals for tire, automotive, rubber goods, and industrial sectors in India and internationally. It provides rubber chemicals, including pilflex, pilnox, pilcure, and pilgard, as well as anti-degradants/anti-oxidants accelerators. The company also offers technical services. NOCIL Limited was incorporated in 1961 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2217.16,
-  "pe_ratio": 28.48,
+  "market_cap_cr": 2126.63,
+  "pe_ratio": 27.32,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 108.15,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-18T21:36:02.635042",
-  "provider_reported_pb_ratio": 1.23,
-  "statements_retrieved_at": "2026-12-18T21:36:02.635042",
+  "retrieval_time": "2026-12-21T22:58:14.599002",
+  "provider_reported_pb_ratio": 1.18,
+  "statements_retrieved_at": "2026-12-21T22:58:14.599002",
   "retained_fields": []
 }
