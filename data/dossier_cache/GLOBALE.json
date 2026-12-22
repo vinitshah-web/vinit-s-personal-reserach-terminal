@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Globale Tessile Limited manufactures and trades in traditional textiles in India and internationally. It offers shirting, suiting, and fabrics for apparel and home textiles. The company was founded in 1970 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 9.98,
+  "market_cap_cr": 10.38,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:36:38.145903",
-  "provider_reported_pb_ratio": 1.02,
-  "statements_retrieved_at": "2026-12-21T22:36:38.145903",
+  "retrieval_time": "2026-12-22T20:55:18.675264",
+  "provider_reported_pb_ratio": 1.06,
+  "statements_retrieved_at": "2026-12-22T20:55:18.675264",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Farm Products",
   "business_summary": "The United Nilgiri Tea Estates Company Limited engages in growing, manufacturing, and selling teas in India and internationally. The company offers black, special, green, herbal, and gift teas. It is also involved in letting-out of properties. The company exports its products to Australia, Congo, Canada, Germany, the Netherlands, Denmark, Japan, Finland, the United States, and the United Kingdom. The United Nilgiri Tea Estates Company Limited was incorporated in 1922 and is based in Coimbatore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 195.92,
-  "pe_ratio": 10.43,
+  "market_cap_cr": 200.21,
+  "pe_ratio": 10.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 500.59,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 0.4997,
   "fifty_two_week_high": 590.0,
-  "fifty_two_week_low": 382.2,
+  "fifty_two_week_low": 380.7,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:19:44.145926",
-  "provider_reported_pb_ratio": 0.78,
-  "statements_retrieved_at": "2026-12-21T23:19:44.145926",
+  "retrieval_time": "2026-12-22T21:38:05.116255",
+  "provider_reported_pb_ratio": 0.8,
+  "statements_retrieved_at": "2026-12-22T21:38:05.116255",
   "retained_fields": []
 }

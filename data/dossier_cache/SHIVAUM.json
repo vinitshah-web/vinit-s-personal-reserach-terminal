@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "Shiv Aum Steels Limited trades in iron and steel products in India. It provides structural steel, coils, and plates. The company was founded in 1982 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 743.6,
-  "pe_ratio": 62.7,
+  "market_cap_cr": 598.21,
+  "pe_ratio": 50.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 95.75,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:10:44.233312",
-  "provider_reported_pb_ratio": 5.71,
-  "statements_retrieved_at": "2026-12-21T23:10:44.233312",
+  "retrieval_time": "2026-12-22T21:29:11.104871",
+  "provider_reported_pb_ratio": 4.59,
+  "statements_retrieved_at": "2026-12-22T21:29:11.104871",
   "retained_fields": []
 }

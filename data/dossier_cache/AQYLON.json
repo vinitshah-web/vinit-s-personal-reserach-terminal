@@ -5,14 +5,14 @@
   "industry": "Broadcasting",
   "business_summary": "Aqylon Nexus Limited provides AI data centers, semiconductors, and AI technology services in India and internationally. The company development and operation of ai-ready data centre infrastructure; computing and accelerated computing infrastructure; data storage, networking and related infrastructure; semiconductor design and related technology solutions; machine learning and data engineering services; AI-enabled enterprise automation; cybersecurity and AI infrastructure security; Managed technology and cloud services; and Strategic partnerships with technology, infrastructure and semiconductor ecosystem participants. It serves aerospace, agriculture, telecommunications, and industrial automation sectors. The company was formerly known as Sri Adhikari Brothers Television Network Limited and changed its name to Aqylon Nexus Limited in January 2026. Aqylon Nexus Limited was founded in 1985 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 252.21,
-  "pe_ratio": 198.8,
+  "market_cap_cr": 264.64,
+  "pe_ratio": 208.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 0.09,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 25.3731,
-  "fifty_two_week_high": 1676.9,
+  "fifty_two_week_high": 1653.9,
   "fifty_two_week_low": 9.2,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:19:32.163137",
-  "provider_reported_pb_ratio": 116.94,
-  "statements_retrieved_at": "2026-12-21T22:19:32.163137",
+  "retrieval_time": "2026-12-22T20:38:12.562783",
+  "provider_reported_pb_ratio": 122.71,
+  "statements_retrieved_at": "2026-12-22T20:38:12.562783",
   "retained_fields": []
 }

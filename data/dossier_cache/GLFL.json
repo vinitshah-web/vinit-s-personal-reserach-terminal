@@ -5,8 +5,8 @@
   "industry": "Shell Companies",
   "business_summary": "Gujarat Lease Financing Limited does not have significant operations. Previously, it was engaged in the provision of non-banking finance services. The company was incorporated in 1983 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 16.74,
-  "pe_ratio": 617.0,
+  "market_cap_cr": 15.54,
+  "pe_ratio": 573.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -1.46,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:36:35.673383",
-  "provider_reported_pb_ratio": -4.22,
-  "statements_retrieved_at": "2026-12-21T22:36:35.673383",
+  "retrieval_time": "2026-12-22T20:55:16.096855",
+  "provider_reported_pb_ratio": -3.92,
+  "statements_retrieved_at": "2026-12-22T20:55:16.096855",
   "retained_fields": []
 }

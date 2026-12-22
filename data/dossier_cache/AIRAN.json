@@ -5,15 +5,15 @@
   "industry": "Information Technology Services",
   "business_summary": "Airan Limited, together with its subsidiaries, provides information technology (IT) and IT-enabled services in India and internationally. The company offers cash management, door step banking and pickup, fee collection/counter management, customer onboarding eKYC, cheque truncation/processing, e-stamping/registration fee collection, document management, contact center, records management, address verification and credit verification, back office management, bookkeeping, software development, self-managed superannuation fund, financials and taxation, data migration, payroll processing, labour law compliance, digital document verification, and automobile inspection services. It also offers CTS clearing processing, account opening forms processing, and managing collection counters services. Further, it provides consulting, technology, outsourcing, and digital services and software. Airan Limited was founded in 1989 and is headquartered in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 160.28,
-  "pe_ratio": 11.35,
+  "market_cap_cr": 159.15,
+  "pe_ratio": 11.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 11.78,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 12.502,
   "fifty_two_week_high": 21.68,
-  "fifty_two_week_low": 12.63,
+  "fifty_two_week_low": 12.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:17:21.188339",
-  "provider_reported_pb_ratio": 1.09,
-  "statements_retrieved_at": "2026-12-21T22:17:21.188339",
+  "retrieval_time": "2026-12-22T20:36:02.281432",
+  "provider_reported_pb_ratio": 1.08,
+  "statements_retrieved_at": "2026-12-22T20:36:02.281432",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Super Spinning Mills Limited engages in the infrastructure services in India. It offers rental services. The company was incorporated in 1962 and is based in Coimbatore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 33.67,
-  "pe_ratio": 66.78,
+  "market_cap_cr": 32.16,
+  "pe_ratio": 63.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 8.93,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.5,
-  "fifty_two_week_high": 8.99,
+  "fifty_two_week_high": 8.98,
   "fifty_two_week_low": 3.79,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:14:57.255532",
-  "provider_reported_pb_ratio": 0.67,
-  "statements_retrieved_at": "2026-12-21T23:14:57.255532",
+  "retrieval_time": "2026-12-22T21:33:25.180042",
+  "provider_reported_pb_ratio": 0.64,
+  "statements_retrieved_at": "2026-12-22T21:33:25.180042",
   "retained_fields": []
 }

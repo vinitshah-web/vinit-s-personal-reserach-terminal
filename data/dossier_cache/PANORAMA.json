@@ -5,8 +5,8 @@
   "industry": "Entertainment",
   "business_summary": "Panorama Studios International Limited, together with its subsidiaries, engages in the production and distribution of media entertainment and content in India. It offers film production, project development, post production, film distribution, music, talent management, equipment rental, publicity and design, syndication, and line production services. The company was formerly known as Apunka Invest Commercial Limited. Panorama Studios International Limited was incorporated in 1980 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1783.37,
-  "pe_ratio": 57.04,
+  "market_cap_cr": 1670.55,
+  "pe_ratio": 54.8,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 9.26,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:00:18.923901",
-  "provider_reported_pb_ratio": 7.39,
-  "statements_retrieved_at": "2026-12-21T23:00:18.923901",
+  "retrieval_time": "2026-12-22T21:18:58.650653",
+  "provider_reported_pb_ratio": 6.93,
+  "statements_retrieved_at": "2026-12-22T21:18:58.650653",
   "retained_fields": []
 }

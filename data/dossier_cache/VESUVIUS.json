@@ -5,8 +5,8 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Vesuvius India Limited manufactures and sells refractory products and services in India. The company offers engineered consumable ceramic products, systems, and robotics; molten metal handling solution; and foundry, aimed at improving casting quality and operation. It serves steel, cement, refineries, hydrocarbon processing, and aluminum industries. It also exports its products. Vesuvius India Limited was incorporated in 1991 and is headquartered in Kolkata, India. Vesuvius India Limited operates as a subsidiary of Vesuvius Group Limited, United Kingdom.",
   "business_summary_reason": null,
-  "market_cap_cr": 7273.1,
-  "pe_ratio": 28.9,
+  "market_cap_cr": 7196.99,
+  "pe_ratio": 28.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.08,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:20:50.795686",
-  "provider_reported_pb_ratio": 4.16,
-  "statements_retrieved_at": "2026-12-21T23:20:50.795686",
+  "retrieval_time": "2026-12-22T21:39:11.809087",
+  "provider_reported_pb_ratio": 4.12,
+  "statements_retrieved_at": "2026-12-22T21:39:11.809087",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Bhagiradha Chemicals & Industries Limited manufactures and sells crop protection chemicals in India, rest of Asia, and Europe. The company offers insecticides, such as chlorpyrifos, chlorpyrifos-methyl, diafenthiuron, fipronil, dinotefuran, thiamethoxam, imidacloprid, pymetrozine, and chlorantraniliprole; fungicides, including azoxystrobin and trifloxystrobin; herbicides comprising triclopyr, cloquintocet-mexyl, clodinafop-propargyl, sulfosulfuron, and pinoxaden; and specialty intermediates consisting of 2,6-dichloroaniline and 2-ethylsulfonylimidazo pyridine-3-sulfonamide. It serves agrochemical manufacturers and pesticide formulators and traders. The company was incorporated in 1993 and is headquartered in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2160.55,
-  "pe_ratio": 78.59,
+  "market_cap_cr": 2084.3,
+  "pe_ratio": 75.82,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 55.55,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 12.9669,
   "fifty_two_week_high": 316.9,
-  "fifty_two_week_low": 165.2,
+  "fifty_two_week_low": 157.88,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:23:43.720395",
-  "provider_reported_pb_ratio": 3.0,
-  "statements_retrieved_at": "2026-12-21T22:23:43.720395",
+  "retrieval_time": "2026-12-22T20:42:34.193804",
+  "provider_reported_pb_ratio": 2.89,
+  "statements_retrieved_at": "2026-12-22T20:42:34.193804",
   "retained_fields": []
 }

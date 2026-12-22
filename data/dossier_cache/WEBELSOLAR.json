@@ -5,8 +5,8 @@
   "industry": "Solar",
   "business_summary": "Websol Energy System Limited manufactures and sells solar photovoltaic (PV) cells and modules in India and internationally. It serves solar module manufacturers. The company was formerly known as Websol Energy Systems Ltd. and changed its name to Websol Energy System Limited in October 2011. The company was incorporated in 1990 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2773.0,
-  "pe_ratio": 8.47,
+  "market_cap_cr": 2757.37,
+  "pe_ratio": 8.03,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 17.92,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:22:42.867299",
-  "provider_reported_pb_ratio": 3.56,
-  "statements_retrieved_at": "2026-12-21T23:22:42.867299",
+  "retrieval_time": "2026-12-22T21:41:02.437749",
+  "provider_reported_pb_ratio": 3.54,
+  "statements_retrieved_at": "2026-12-22T21:41:02.437749",
   "retained_fields": []
 }

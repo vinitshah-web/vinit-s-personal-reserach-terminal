@@ -5,8 +5,8 @@
   "industry": "Aerospace & Defense",
   "business_summary": "Taneja Aerospace and Aviation Limited provides aerospace and aviation services in India. The company manufactures and sells various aerospace parts and components; and offers airfield and aircraft maintenance, repair, and overhaul, as well as allied services. It also provides manufacturing engineering lifecycle services, including CAD design and 3D modelling, CAM programming and CNC machining support, tooling design and development, methods and process engineering, CMM programming and metrology services, first article inspection services, and production support and improvement. The company was incorporated in 1988 and is based in Krishnagiri, India. Taneja Aerospace and Aviation Limited operates as a subsidiary of Indian Seamless Enterprises Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 704.07,
-  "pe_ratio": 31.99,
+  "market_cap_cr": 678.82,
+  "pe_ratio": 30.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 65.59,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:16:04.862506",
-  "provider_reported_pb_ratio": 4.21,
-  "statements_retrieved_at": "2026-12-21T23:16:04.862506",
+  "retrieval_time": "2026-12-22T21:34:32.408195",
+  "provider_reported_pb_ratio": 4.06,
+  "statements_retrieved_at": "2026-12-22T21:34:32.408195",
   "retained_fields": []
 }

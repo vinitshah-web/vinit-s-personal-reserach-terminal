@@ -5,7 +5,7 @@
   "industry": "Conglomerates",
   "business_summary": "The State Trading Corporation of India Limited does not have significant operations. Previously, it was engaged in the import and export of bulk commodities of rice, wheat, sugar, pulses, edible oils, fertilizers, coal, and bullion. The company was incorporated in 1956 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 608.76,
+  "market_cap_cr": 611.76,
   "pe_ratio": 0.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:13:59.059320",
+  "retrieval_time": "2026-12-22T21:32:28.724290",
   "provider_reported_pb_ratio": -0.15,
-  "statements_retrieved_at": "2026-12-21T23:13:59.059320",
+  "statements_retrieved_at": "2026-12-22T21:32:28.724290",
   "retained_fields": []
 }

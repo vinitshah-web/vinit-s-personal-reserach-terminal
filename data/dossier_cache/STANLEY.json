@@ -5,15 +5,15 @@
   "industry": "Furnishings, Fixtures & Appliances",
   "business_summary": "Stanley Lifestyles Limited, together with its subsidiaries, designs, manufactures, sells, trades in, and exports furniture and leather products in India. The company offers sofas and seating, beds and mattresses, case goods, kitchens, wardrobes and cabinetry. It also provides accessories, such as shoes for men and women, wallets, handbags and bags, and perfumes, etc. The company sells its products through its stores under the Stanley Level Next, Stanley Boutique, and Sofas & More brands. The company was formerly known as Stanley Seating and changed its name to Stanley Lifestyles Limited in October 2007. Stanley Lifestyles Limited was founded in 1999 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 640.55,
-  "pe_ratio": 350.41,
+  "market_cap_cr": 652.49,
+  "pe_ratio": 356.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 82.19,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.7126,
   "fifty_two_week_high": 221.48,
-  "fifty_two_week_low": 111.0,
+  "fifty_two_week_low": 110.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:13:51.554629",
-  "provider_reported_pb_ratio": 1.36,
-  "statements_retrieved_at": "2026-12-21T23:13:51.554629",
+  "retrieval_time": "2026-12-22T21:32:18.047747",
+  "provider_reported_pb_ratio": 1.39,
+  "statements_retrieved_at": "2026-12-22T21:32:18.047747",
   "retained_fields": []
 }

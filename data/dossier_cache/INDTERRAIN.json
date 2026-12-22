@@ -5,8 +5,8 @@
   "industry": "Apparel Retail",
   "business_summary": "Indian Terrain Fashions Limited engages in the retail of branded apparel through retail stores in India. It offers shirts, T-shirts, trousers, jeans, and shorts. The company also provides its products for men under the Indian Terrain brand name. It sells its products through various channels, including multi-branded outlets, exclusive brand outlets, large format stores, and e-commerce platforms. Indian Terrain Fashions Limited was founded in 2000 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 132.75,
-  "pe_ratio": 22.98,
+  "market_cap_cr": 129.46,
+  "pe_ratio": 21.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 36.92,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:43:16.982452",
-  "provider_reported_pb_ratio": 0.71,
-  "statements_retrieved_at": "2026-12-21T22:43:16.982452",
+  "retrieval_time": "2026-12-22T21:01:56.484508",
+  "provider_reported_pb_ratio": 0.69,
+  "statements_retrieved_at": "2026-12-22T21:01:56.484508",
   "retained_fields": []
 }

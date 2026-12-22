@@ -5,15 +5,15 @@
   "industry": "Other Industrial Metals & Mining",
   "business_summary": "Vedanta Oil and Gas Limited engages in the exploration and production of oil and gas. It holds interests in 44 blocks covering an area of approximately 47,000 square kilometers in India. The company was formerly known as MALCO Energy Limited and changed its name to Vedanta Oil and Gas Limited in June 2026. The company was incorporated in 2001 and is based in Gurugram, India. Vedanta Oil and Gas Limited operates as a subsidiary of Vedanta Resources Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 9615.94,
-  "pe_ratio": 14.4,
+  "market_cap_cr": 9256.75,
+  "pe_ratio": 13.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 47.09,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 390.4156,
   "fifty_two_week_high": 47.6,
-  "fifty_two_week_low": 24.45,
+  "fifty_two_week_low": 23.24,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:22:11.169368",
-  "provider_reported_pb_ratio": 0.52,
-  "statements_retrieved_at": "2026-12-21T23:22:11.169368",
+  "retrieval_time": "2026-12-22T21:40:30.858558",
+  "provider_reported_pb_ratio": 0.5,
+  "statements_retrieved_at": "2026-12-22T21:40:30.858558",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Aether Industries Limited produces and sells advanced intermediates and specialty chemicals in India and internationally. It provides large-scale manufacturing, contract research and manufacturing services, as well as contract/exclusive manufacturing services. The company serves its products to the chemical industry, including multinational, regional, and local companies in the pharmaceuticals, agrochemicals, materials science, coatings, photography, additives, and oil and gas industries. It also exports its products. The company collaborate with Dow Chemical International Private Limited to manufactures silicone technology development in India. Aether Industries Limited was incorporated in 2013 and is headquartered in Surat, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 26955.84,
-  "pe_ratio": 108.23,
+  "market_cap_cr": 26379.65,
+  "pe_ratio": 105.92,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 195.42,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:16:48.467997",
-  "provider_reported_pb_ratio": 10.39,
-  "statements_retrieved_at": "2026-12-21T22:16:48.467997",
+  "retrieval_time": "2026-12-22T20:35:30.116632",
+  "provider_reported_pb_ratio": 10.17,
+  "statements_retrieved_at": "2026-12-22T20:35:30.116632",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Footwear & Accessories",
   "business_summary": "Bhartiya International Ltd., together with its subsidiaries, manufactures and trades in leather and textile products in India. The company offers leather outerwear, bags, accessories, belts, wallets, fur products, and other small leather goods, as well as textile apparel, knitted and woven garments, sleepwear, puffers, jackets, non-leather bags, leather finishing; and design studio services. It also engages in the development of cities, homes, IT and industrial parks, retail spaces, interior solutions, and hotels and convention centers. The company exports its products. Bhartiya International Ltd. was incorporated in 1987 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1546.76,
-  "pe_ratio": 39.99,
+  "market_cap_cr": 1502.1,
+  "pe_ratio": 38.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 393.31,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:24:05.227736",
-  "provider_reported_pb_ratio": 2.93,
-  "statements_retrieved_at": "2026-12-21T22:24:05.227736",
+  "retrieval_time": "2026-12-22T20:42:54.846103",
+  "provider_reported_pb_ratio": 2.85,
+  "statements_retrieved_at": "2026-12-22T20:42:54.846103",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Farm Products",
   "business_summary": "Harrisons Malayalam Limited engages in the plantations for tea and rubber in India and internationally. The company operates in three segments: Tea, Rubber, and Others. It offers custom blended tea, latex, pale latex crepe, crumb rubber, and special grades rubber products; CTC and Orthodox Tea, as well as pineapple. The company also produces exotic horticultural crops, including areca nut, banana, cardamom, cocoa, coffee, coconut, pepper, and vanilla, as well as organic tea and spices. Harrisons Malayalam Limited was incorporated in 1978 and is based in Kochi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 264.34,
-  "pe_ratio": 11.25,
+  "market_cap_cr": 261.57,
+  "pe_ratio": 11.13,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 98.96,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.8455,
   "fifty_two_week_high": 237.9,
-  "fifty_two_week_low": 141.0,
+  "fifty_two_week_low": 140.8,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:39:25.723689",
-  "provider_reported_pb_ratio": 1.45,
-  "statements_retrieved_at": "2026-12-21T22:39:25.723689",
+  "retrieval_time": "2026-12-22T20:58:04.566549",
+  "provider_reported_pb_ratio": 1.43,
+  "statements_retrieved_at": "2026-12-22T20:58:04.566549",
   "retained_fields": []
 }

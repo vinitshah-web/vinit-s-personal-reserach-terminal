@@ -5,15 +5,15 @@
   "industry": "Capital Markets",
   "business_summary": "Shah Investor's Home Limited, a retail brokering company, provides equity and derivatives brokerage services in India. It facilitates the buying and selling of financial products, such as equities, initial public offering investing, mutual funds distribution, and other securities. The company also offers secondary market brokering services. Shah Investor's Home Limited was incorporated in 1994 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 275.01,
-  "pe_ratio": 23.05,
+  "market_cap_cr": 273.98,
+  "pe_ratio": 22.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 141.08,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.1153,
   "fifty_two_week_high": 179.55,
-  "fifty_two_week_low": 129.0,
+  "fifty_two_week_low": 126.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:10:01.486956",
+  "retrieval_time": "2026-12-22T21:28:28.886770",
   "provider_reported_pb_ratio": 0.92,
-  "statements_retrieved_at": "2026-12-21T23:10:01.486956",
+  "statements_retrieved_at": "2026-12-22T21:28:28.886770",
   "retained_fields": []
 }

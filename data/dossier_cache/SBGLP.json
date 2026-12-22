@@ -5,14 +5,14 @@
   "industry": "Real Estate - Development",
   "business_summary": "Suratwwala Business Group Limited engages in the construction of residential, commercial, and IT parks properties in India. The company provides maintenance and management of services for its developed properties. It also engages in renting of immovable properties; and provision of auxiliary services related to real estate development, as well as leasing spaces for mobile towers, hoardings, and advertising displays. In addition, the company engages in solar power generating activities. Suratwwala Business Group Limited was incorporated in 2008 and is headquartered in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 363.83,
-  "pe_ratio": 8.36,
+  "market_cap_cr": 341.98,
+  "pe_ratio": 7.86,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.93,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 17.3416,
-  "fifty_two_week_high": 40.27,
+  "fifty_two_week_high": 40.0,
   "fifty_two_week_low": 18.35,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:08:36.031003",
-  "provider_reported_pb_ratio": 3.03,
-  "statements_retrieved_at": "2026-12-21T23:08:36.031003",
+  "retrieval_time": "2026-12-22T21:27:06.482031",
+  "provider_reported_pb_ratio": 2.84,
+  "statements_retrieved_at": "2026-12-22T21:27:06.482031",
   "retained_fields": []
 }

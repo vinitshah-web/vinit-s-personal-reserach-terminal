@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Shraddha Prime Projects Limited engages in the real estate development business in India. It is also involved in developing, leasing, constructing, and redeveloping various residential and commercial projects. The company was formerly known as Towa Sokki Limited and changed its name to Shraddha Prime Projects Limited in July 2021. Shraddha Prime Projects Limited was incorporated in 1993 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 687.07,
-  "pe_ratio": 8.72,
+  "market_cap_cr": 677.4,
+  "pe_ratio": 8.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.6,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:10:47.799909",
-  "provider_reported_pb_ratio": 3.39,
-  "statements_retrieved_at": "2026-12-21T23:10:47.799909",
+  "retrieval_time": "2026-12-22T21:29:14.644359",
+  "provider_reported_pb_ratio": 3.34,
+  "statements_retrieved_at": "2026-12-22T21:29:14.644359",
   "retained_fields": []
 }

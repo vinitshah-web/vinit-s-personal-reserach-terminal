@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Runwal Enterprises Limited engages in residential and commercial real estate development in India. Its portfolio includes residential projects, apartments, retail spaces, offices, schools, hospitals, and town halls. The company also engages in the lease of commercial and shopping complexes. The company was incorporated in 2016 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4137.05,
-  "pe_ratio": 44.36,
+  "market_cap_cr": 4109.27,
+  "pe_ratio": 43.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 123.75,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:06:57.475080",
-  "provider_reported_pb_ratio": 2.26,
-  "statements_retrieved_at": "2026-12-21T23:06:57.475080",
+  "retrieval_time": "2026-12-22T21:25:29.452725",
+  "provider_reported_pb_ratio": 2.25,
+  "statements_retrieved_at": "2026-12-22T21:25:29.452725",
   "retained_fields": []
 }

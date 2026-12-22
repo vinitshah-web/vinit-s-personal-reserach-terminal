@@ -6,14 +6,14 @@
   "business_summary": "Bharat Coking Coal Limited produces and sells coal in India. The company offers coking coal, non-coking coal, and washed coking and power coal products, as well as rejects and slurries. Its products are used in power, steel, cement, fertilizer, and glass manufacturing applications. The company serves the power and non-power sectors. The company was incorporated in 1972 and is based in Dhanbad, India. Bharat Coking Coal Limited operates as a subsidiary of Coal India Limited.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 217.23,
+  "pe_ratio": 226.38,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 12.71,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": null,
   "fifty_two_week_high": 45.09,
-  "fifty_two_week_low": 28.16,
+  "fifty_two_week_low": 27.02,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T22:23:48.783457",
-  "provider_reported_pb_ratio": 2.22,
-  "statements_retrieved_at": "2026-12-21T22:23:48.783457",
+  "retrieval_time": "2026-12-22T20:42:39.099156",
+  "provider_reported_pb_ratio": 2.32,
+  "statements_retrieved_at": "2026-12-22T20:42:39.099156",
   "retained_fields": []
 }

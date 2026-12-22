@@ -5,15 +5,15 @@
   "industry": "Building Materials",
   "business_summary": "Star Cement Limited manufactures and supplies cement and clinker products in India and internationally. The company offers ordinary Portland, Portland pozzolana, and weather shield cement under the Star Cement brand. It also generates power; provides fleet services; manufactures Autoclaved Aerated Concrete block, construction chemicals, and ready mix concrete; and exports clinker. The company was formerly known as Cement Manufacturing Company Limited and changed its name to Star Cement Limited in June 2016. Star Cement Limited was incorporated in 2001 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6237.72,
-  "pe_ratio": 18.46,
+  "market_cap_cr": 6059.88,
+  "pe_ratio": 17.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 81.84,
-  "dividend_yield_pct": 1.2597,
+  "dividend_yield_pct": 1.2959,
   "shares_outstanding_cr": 40.418,
   "fifty_two_week_high": 243.44,
-  "fifty_two_week_low": 151.76,
+  "fifty_two_week_low": 148.12,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-21T23:13:53.939444",
-  "provider_reported_pb_ratio": 1.89,
-  "statements_retrieved_at": "2026-12-21T23:13:53.939444",
+  "retrieval_time": "2026-12-22T21:32:20.539595",
+  "provider_reported_pb_ratio": 1.83,
+  "statements_retrieved_at": "2026-12-22T21:32:20.539595",
   "retained_fields": []
 }
