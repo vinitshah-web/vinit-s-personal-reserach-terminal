@@ -6,7 +6,7 @@
   "business_summary": "Orient Cement Limited manufactures and sells cement in India. The company offers pozzolana and ordinary Portland cement under the Birla A1 Premium Cement, Birla A1 StrongCrete, Birla A1 OrientGreen, and Birla A1 Dolphin brand names. Its products are used in residential, commercial, infrastructure, industrial, and community projects. The company was founded in 1979 and is based in Ahmedabad, India. Orient Cement Limited operates as a subsidiary of Ambuja Cements Limited.",
   "business_summary_reason": null,
   "market_cap_cr": 2195.75,
-  "pe_ratio": 11.35,
+  "pe_ratio": 11.42,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 109.54,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T20:54:12.536346",
+  "retrieval_time": "2026-12-23T22:20:55.093053",
   "provider_reported_pb_ratio": 0.98,
-  "statements_retrieved_at": "2026-12-23T20:54:12.536346",
+  "statements_retrieved_at": "2026-12-23T22:20:55.093053",
   "retained_fields": []
 }

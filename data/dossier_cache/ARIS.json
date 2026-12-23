@@ -6,7 +6,7 @@
   "business_summary": "Arisinfra Solutions Limited, together with its subsidiaries, engages in the trading, procuring, supplying, and distributing of raw materials for the creation of infrastructure, buildings, and construction in India. Its product portfolio includes aggregates, ready-mix concrete, walling, construction, chemicals, steel, cement, tiles, electricals, plumbing and other allied construction materials solutions. The company's solutions enable developers, EPC contractors, infrastructure players, manufacturers and other institutional customers to procure construction materials. The company was incorporated in 2021 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1696.65,
-  "pe_ratio": 23.0,
+  "pe_ratio": 22.82,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 87.57,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T20:16:59.186444",
+  "retrieval_time": "2026-12-23T21:42:19.348580",
   "provider_reported_pb_ratio": 2.37,
-  "statements_retrieved_at": "2026-12-23T20:16:59.186444",
+  "statements_retrieved_at": "2026-12-23T21:42:19.348580",
   "retained_fields": []
 }
