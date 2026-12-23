@@ -5,7 +5,7 @@
   "industry": "Gold",
   "business_summary": "Deccan Gold Mines Limited engages in the exploration, development, extraction, processing, and sale of gold in India. The company explores copper, platinum group elements, and nickel. Its flagship project is the Jonnagiri Gold Project located in Andra Pradesh, India. The company also provides mineral exploration consultancy services. The company was incorporated in 1984 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2738.09,
+  "market_cap_cr": 2785.32,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:48:24.575996",
-  "provider_reported_pb_ratio": 4.73,
-  "statements_retrieved_at": "2026-12-22T20:48:24.575996",
+  "retrieval_time": "2026-12-23T20:26:02.909870",
+  "provider_reported_pb_ratio": 4.81,
+  "statements_retrieved_at": "2026-12-23T20:26:02.909870",
   "retained_fields": []
 }

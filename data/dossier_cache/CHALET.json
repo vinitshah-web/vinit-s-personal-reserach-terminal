@@ -6,13 +6,13 @@
   "business_summary": "Chalet Hotels Limited owns, develops, manages, and operates hotels and resorts in India. It also operates in rental and annuity, and real estate development business. The company's portfolio comprises hotels and commercial spaces. In addition, it engages in construction and development of residential properties. Chalet Hotels Limited was incorporated in 1986 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 33.86,
+  "pe_ratio": 34.51,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 181.83,
-  "dividend_yield_pct": 0.1088,
+  "dividend_yield_pct": 0.2173,
   "shares_outstanding_cr": null,
-  "fifty_two_week_high": 939.95,
+  "fifty_two_week_high": 945.0,
   "fifty_two_week_low": 691.35,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:45:29.287969",
-  "provider_reported_pb_ratio": 5.06,
-  "statements_retrieved_at": "2026-12-22T20:45:29.287969",
+  "retrieval_time": "2026-12-23T20:23:20.353088",
+  "provider_reported_pb_ratio": 5.16,
+  "statements_retrieved_at": "2026-12-23T20:23:20.353088",
   "retained_fields": []
 }

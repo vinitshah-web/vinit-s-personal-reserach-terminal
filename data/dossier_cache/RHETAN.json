@@ -5,15 +5,15 @@
   "industry": "Steel",
   "business_summary": "Rhetan TMT Limited engages in the manufacture and sale of thermo-mechanically treated (TMT) bars in India. The company offers TMT bars are used in building homes, multi-storeyed, bridges, flyovers, and other civil engineering structures, as well as construction industry; and round bars for use in engineering component, forging industry, foundation bolts, and shafting products. Rhetan TMT Limited was incorporated in 1984 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 846.28,
-  "pe_ratio": 62.47,
+  "market_cap_cr": 840.7,
+  "pe_ratio": 65.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.57,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 79.6875,
   "fifty_two_week_high": 34.87,
-  "fifty_two_week_low": 10.6,
+  "fifty_two_week_low": 10.09,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:24:18.137835",
-  "provider_reported_pb_ratio": 6.76,
-  "statements_retrieved_at": "2026-12-22T21:24:18.137835",
+  "retrieval_time": "2026-12-23T20:59:50.997636",
+  "provider_reported_pb_ratio": 6.71,
+  "statements_retrieved_at": "2026-12-23T20:59:50.997636",
   "retained_fields": []
 }

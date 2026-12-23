@@ -5,15 +5,15 @@
   "industry": "Integrated Freight & Logistics",
   "business_summary": "TCI Express Limited provides express delivery solutions in India and internationally. It provides surface express; domestic and international air express; e-commerce express; C2C express; rail express; and cold chain express services. The company serves pharmaceuticals and cold chain, defense and aerospace, engineering, automobile and component, consumer durables, SME, textile and lifestyle, solar and electric vehicles, and Home improvement and lifestyle product industries. The company was formerly known as TCI Properties (Pune) Limited. TCI Express Limited was founded in 1996 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1328.44,
-  "pe_ratio": 16.05,
+  "market_cap_cr": 1297.22,
+  "pe_ratio": 15.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 211.31,
-  "dividend_yield_pct": 2.0417,
-  "shares_outstanding_cr": 3.8444,
+  "dividend_yield_pct": 2.0258,
+  "shares_outstanding_cr": 3.8419,
   "fifty_two_week_high": 625.0,
-  "fifty_two_week_low": 337.45,
+  "fifty_two_week_low": 332.9,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:35:05.831185",
-  "provider_reported_pb_ratio": 1.64,
-  "statements_retrieved_at": "2026-12-22T21:35:05.831185",
+  "retrieval_time": "2026-12-23T21:10:11.097630",
+  "provider_reported_pb_ratio": 1.6,
+  "statements_retrieved_at": "2026-12-23T21:10:11.097630",
   "retained_fields": []
 }

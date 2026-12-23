@@ -5,15 +5,15 @@
   "industry": "Capital Markets",
   "business_summary": "Avonmore Capital & Management Services Limited provides non-banking financial and sub-broker advisory services in India. It operates through Debt and equity market operations; Consultancy and advisory fees; Wealth / Broking activities; Finance activities; Healthcare Activities; Investment activities; and Others segments. The company's Debt and Equity Market Operations segment deals/trades in securities and bonds. Its Consultancy and Advisory Fees segment offers merchant banking, underwriting commission, corporate and infrastructure advisory, loan syndication fees and arranger of debts/bonds, etc.; and advisory services related to infrastructure projects. The company's Wealth/Broking Activities segment is involved in stock and share broking, and other related ancillary services and comprises broking and commission of mutual funds, equity initial public offerings, capital gain bonds, fixed deposits of government undertakings, and RBI taxable bonds, as well as real estate broking services. Its Finance Activities segment grants loans. The company's Healthcare Services segment establishes, administers, owns, and operates eye care hospitals. Its Investment Activities segment engages in sales of investment activities. The company was formerly known as Almondz Capital & Management Services Limited. Avonmore Capital & Management Services Limited was incorporated in 1991 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 266.1,
-  "pe_ratio": 14.51,
+  "market_cap_cr": 249.17,
+  "pe_ratio": 13.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.63,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 28.2185,
   "fifty_two_week_high": 20.39,
-  "fifty_two_week_low": 9.05,
+  "fifty_two_week_low": 8.4,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:40:22.516256",
-  "provider_reported_pb_ratio": 0.64,
-  "statements_retrieved_at": "2026-12-22T20:40:22.516256",
+  "retrieval_time": "2026-12-23T20:18:33.309906",
+  "provider_reported_pb_ratio": 0.6,
+  "statements_retrieved_at": "2026-12-23T20:18:33.309906",
   "retained_fields": []
 }

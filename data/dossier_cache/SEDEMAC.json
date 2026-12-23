@@ -5,14 +5,14 @@
   "industry": "Auto Parts",
   "business_summary": "SEDEMAC Mechatronics Limited provides electronic control units to original equipment manufacturers in the mobility and industrial markets in India, the United States, and Europe. It operates in two segments, Mobility and Industrial. The Mobility segment offers motor control technology and transmission controls, which consist of integrated starter generators, electronic fuel injections, automated manual transmissions, motor control units, and electrification control units used in various electric bicycles and vehicles. The Industrial segment provides small powertrain engine controls, which consist of genset control units, engine control units, electronics governors, control panels, and actuators. The company was incorporated in 2007 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 16762.6,
-  "pe_ratio": 130.82,
+  "market_cap_cr": 16522.44,
+  "pe_ratio": 128.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 118.19,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.4229,
-  "fifty_two_week_high": 3803.0,
+  "fifty_two_week_high": 3806.8,
   "fifty_two_week_low": 1413.1,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:27:43.997392",
-  "provider_reported_pb_ratio": 32.07,
-  "statements_retrieved_at": "2026-12-22T21:27:43.997392",
+  "retrieval_time": "2026-12-23T21:03:13.237065",
+  "provider_reported_pb_ratio": 31.61,
+  "statements_retrieved_at": "2026-12-23T21:03:13.237065",
   "retained_fields": []
 }

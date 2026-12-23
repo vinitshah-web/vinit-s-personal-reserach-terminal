@@ -5,14 +5,14 @@
   "industry": "Engineering & Construction",
   "business_summary": "W.S. Industries (India) Limited operates as infrastructure development and electrical project handling company in India and internationally. The company undertakes various civil infrastructure, such as drainage systems and integrated bus terminal and multi utility facility centers; and turnkey projects comprising design, supply, installation, testing, and commissioning of HV and EHV substations and transmission lines, network quality regulation, eBOP, rural electrifications, R APDRP, renewables, RDSS, and electrical packages. W.S. Industries (India) Limited was incorporated in 1961 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 479.73,
-  "pe_ratio": 2107.0,
+  "market_cap_cr": 496.36,
+  "pe_ratio": 2180.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.46,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 7.5895,
-  "fifty_two_week_high": 95.0,
+  "fifty_two_week_high": 93.8,
   "fifty_two_week_low": 50.1,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:41:34.590773",
-  "provider_reported_pb_ratio": 1.12,
-  "statements_retrieved_at": "2026-12-22T21:41:34.590773",
+  "retrieval_time": "2026-12-23T21:16:26.418740",
+  "provider_reported_pb_ratio": 1.16,
+  "statements_retrieved_at": "2026-12-23T21:16:26.418740",
   "retained_fields": []
 }

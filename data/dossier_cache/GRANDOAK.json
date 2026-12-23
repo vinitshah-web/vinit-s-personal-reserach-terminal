@@ -5,14 +5,14 @@
   "industry": "Mortgage Finance",
   "business_summary": "Grand Oak Canyons Distillery Limited provides consultancy services in India. The company offers consultancy services to hotels, lodging houses, and the real estate sector. trades in shares and securities. In addition, the company engages in financing and investment activities. Further, it provides loans. The company was formerly known as Pacheli Industrial Finance Limited and changed its name to Grand Oak Canyons Distillery Limited in April 2025. Grand Oak Canyons Distillery Limited was incorporated in 1985 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3385.72,
+  "market_cap_cr": 3554.87,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.43,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 51.8884,
-  "fifty_two_week_high": 65.25,
+  "fifty_two_week_high": 68.51,
   "fifty_two_week_low": 27.3,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:56:23.298431",
-  "provider_reported_pb_ratio": 1.16,
-  "statements_retrieved_at": "2026-12-22T20:56:23.298431",
+  "retrieval_time": "2026-12-23T20:33:32.131246",
+  "provider_reported_pb_ratio": 1.21,
+  "statements_retrieved_at": "2026-12-23T20:33:32.131246",
   "retained_fields": []
 }

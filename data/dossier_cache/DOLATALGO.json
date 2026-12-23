@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Dolat Algotech Limited engages in the proprietary trading of shares, securities, commodities, derivatives, and other financial products in India. The company was formerly known as Dolat Investments Limited and changed its name to Dolat Algotech Limited in November 2021. Dolat Algotech Limited was incorporated in 1983 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1074.13,
-  "pe_ratio": 6.34,
+  "market_cap_cr": 1095.78,
+  "pe_ratio": 6.47,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 68.84,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:49:41.622848",
-  "provider_reported_pb_ratio": 0.89,
-  "statements_retrieved_at": "2026-12-22T20:49:41.622848",
+  "retrieval_time": "2026-12-23T20:27:15.757223",
+  "provider_reported_pb_ratio": 0.9,
+  "statements_retrieved_at": "2026-12-23T20:27:15.757223",
   "retained_fields": []
 }

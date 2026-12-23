@@ -5,8 +5,8 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Advance Agrolife Limited, an agrochemical company, engages in the business of manufacturing and distribution of agrochemicals in India and internationally. It offers a range of agrochemical products, which includes insecticides, herbicides, fungicides, and plant growth regulators for use in cultivation of cereals, vegetables, and horticultural crops across both agri-seasons. The company also manufactures micro-nutrient fertilizers and bio fertilizers; and technical grade and formulation grade agrochemicals products. Advance Agrolife Limited was incorporated in 2002 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 668.25,
-  "pe_ratio": 15.15,
+  "market_cap_cr": 647.87,
+  "pe_ratio": 14.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 53.7,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:35:10.580668",
-  "provider_reported_pb_ratio": 1.94,
-  "statements_retrieved_at": "2026-12-22T20:35:10.580668",
+  "retrieval_time": "2026-12-23T20:13:52.893677",
+  "provider_reported_pb_ratio": 1.88,
+  "statements_retrieved_at": "2026-12-23T20:13:52.893677",
   "retained_fields": []
 }

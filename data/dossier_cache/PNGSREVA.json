@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "PNGS Reva Diamond Jewellery Limited designs, sources, and retails jewellery with diamond and precious and semi-precious stones. It offers rings, earrings, bracelets, sets, necklaces, mangalsutras, bangles, chains, and semi-precious jewellery. The company also engages in the trading of diamond jewellery and other precious stones. It offers its products under the Reva brand name. In addition, the company operates through retail stores. PNGS Reva Diamond Jewellery Limited was founded in 2004 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1620.26,
-  "pe_ratio": 16.17,
+  "market_cap_cr": 1610.75,
+  "pe_ratio": 16.03,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 162.53,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:20:32.990615",
-  "provider_reported_pb_ratio": 3.14,
-  "statements_retrieved_at": "2026-12-22T21:20:32.990615",
+  "retrieval_time": "2026-12-23T20:56:16.045185",
+  "provider_reported_pb_ratio": 3.13,
+  "statements_retrieved_at": "2026-12-23T20:56:16.045185",
   "retained_fields": []
 }

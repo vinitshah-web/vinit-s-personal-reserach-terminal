@@ -6,7 +6,7 @@
   "business_summary": "Nova Agritech Limited manufactures, distributes, and markets agricultural inputs in India. It offers soil health management, crop nutrition, bio stimulant products, bio pesticides, integrated pest management, agricultural technologies, insecticides, fungicides, herbicides, plant growth regulators, and crop protection products. The company is also involved in the production of crop seeds. Nova Agritech Limited was incorporated in 2007 and is based in Siddipet, India.",
   "business_summary_reason": null,
   "market_cap_cr": 186.61,
-  "pe_ratio": 25.28,
+  "pe_ratio": 24.39,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 25.61,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:17:02.493967",
+  "retrieval_time": "2026-12-23T20:52:55.757103",
   "provider_reported_pb_ratio": 0.81,
-  "statements_retrieved_at": "2026-12-22T21:17:02.493967",
+  "statements_retrieved_at": "2026-12-23T20:52:55.757103",
   "retained_fields": []
 }

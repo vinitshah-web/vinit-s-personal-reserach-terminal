@@ -5,14 +5,14 @@
   "industry": "Household & Personal Products",
   "business_summary": "Honasa Consumer Limited operates as a digital beauty and personal care company in India and internationally. The company provides baby care, skin and hair care, color cosmetics, other related personal care products, as well as beauty salon and hair styling services. It sells in products under the Mamaearth, The Derma Co., BBlunt, Aqualogica, Lumineve, Reginald Men, Molecular, Staze, and Dr. Sheth's brands through online and offline stores. The company was formerly known as Honasa Consumer Private Limited and changed its name to Honasa Consumer Limited in November 2022. Honasa Consumer Limited was incorporated in 2016 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18580.03,
-  "pe_ratio": 66.84,
+  "market_cap_cr": 18805.16,
+  "pe_ratio": 67.65,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 45.54,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 32.628,
-  "fifty_two_week_high": 581.3,
+  "fifty_two_week_high": 584.2,
   "fifty_two_week_low": 260.8,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:00:03.367139",
-  "provider_reported_pb_ratio": 12.51,
-  "statements_retrieved_at": "2026-12-22T21:00:03.367139",
+  "retrieval_time": "2026-12-23T20:37:00.566354",
+  "provider_reported_pb_ratio": 12.66,
+  "statements_retrieved_at": "2026-12-23T20:37:00.566354",
   "retained_fields": []
 }

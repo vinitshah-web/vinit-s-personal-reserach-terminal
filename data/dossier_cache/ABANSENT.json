@@ -5,15 +5,15 @@
   "industry": "Capital Markets",
   "business_summary": "ABans Enterprises Limited, together with its subsidiaries, engages in the trading of precious metal, agricultural and non-agricultural commodities in India, the United Arab Emirates, and Mauritius. The company trades in agricultural commodities, such as castor seeds, guar-gum, guar seeds, turmeric, chana, cotton oil seeds, coriander, and jeera; and non-agricultural commodities, including gold and silver bars, as well as base metals, including aluminum, lead, copper, and zinc. It is also involved in trading of commodities and derivatives; and trading and manufacturing of precious/semi-precious stone studded gold and diamond jewelry products, as well as trading and import/export of gold, jewellery, pearls, and precious stones. The company was formerly known as Matru-Smriti Traders Limited and changed its name to ABans Enterprises Limited in March 2016. The company was incorporated in 1985 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 181.77,
-  "pe_ratio": 6.39,
+  "market_cap_cr": 179.95,
+  "pe_ratio": 6.48,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 34.95,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 6.9749,
   "fifty_two_week_high": 38.3,
-  "fifty_two_week_low": 25.11,
+  "fifty_two_week_low": 25.05,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:34:06.202995",
-  "provider_reported_pb_ratio": 0.75,
-  "statements_retrieved_at": "2026-12-22T20:34:06.202995",
+  "retrieval_time": "2026-12-23T20:12:52.808475",
+  "provider_reported_pb_ratio": 0.74,
+  "statements_retrieved_at": "2026-12-23T20:12:52.808475",
   "retained_fields": []
 }

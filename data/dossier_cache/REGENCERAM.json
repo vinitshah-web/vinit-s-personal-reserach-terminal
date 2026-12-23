@@ -5,7 +5,7 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Regency Ceramics Limited engages in the manufacturing and sale of ceramic floor and wall tiles in India and internationally. It offers glazed vitrified, parking, and heavy-duty tiles for high traffic areas; and polished vitrified tiles, wall tiles, and special tiles. The company was incorporated in 1983 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 74.01,
+  "market_cap_cr": 72.9,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.6442,
   "fifty_two_week_high": 53.3,
-  "fifty_two_week_low": 27.01,
+  "fifty_two_week_low": 26.55,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:23:53.655324",
-  "provider_reported_pb_ratio": -0.83,
-  "statements_retrieved_at": "2026-12-22T21:23:53.655324",
+  "retrieval_time": "2026-12-23T20:59:28.110091",
+  "provider_reported_pb_ratio": -0.81,
+  "statements_retrieved_at": "2026-12-23T20:59:28.110091",
   "retained_fields": []
 }

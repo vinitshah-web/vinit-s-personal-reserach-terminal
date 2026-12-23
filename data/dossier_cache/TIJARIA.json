@@ -5,7 +5,7 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Tijaria Polypipes Limited engages in the manufacture and sale of various types of plastic pipes in India. The company offers high density polyethylene (HDPE) pipes and coils, permanently lubricated (PLB) HDPE ducts, HDPE double wall corrugated structured-wall pipes, HDPE sprinkler systems, medium density polyethylene pipes, unplasticised poly vinyl chloride (uPVC) rigid pipes, uPVC elastomeric seal ring fit pipes, SWR pipes and fittings, PVC-U underground drainage and sewerage pipes. It also provides sprinkler irrigation systems, drip-irrigation systems, mini sprinkler systems, green house, micro irrigation, electrical uPVC conduit pipes and fittings, and DWC and uPVC casing pipes. The company was founded in 1982 and is based in Jaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 13.11,
+  "market_cap_cr": 12.51,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:36:05.744989",
-  "provider_reported_pb_ratio": -0.37,
-  "statements_retrieved_at": "2026-12-22T21:36:05.744989",
+  "retrieval_time": "2026-12-23T21:11:08.519975",
+  "provider_reported_pb_ratio": -0.35,
+  "statements_retrieved_at": "2026-12-23T21:11:08.519975",
   "retained_fields": []
 }

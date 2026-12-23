@@ -5,8 +5,8 @@
   "industry": "Real Estate Services",
   "business_summary": "Rollatainers Limited, a packaging company, provides packaging solutions in India. It also provides lined cartons; and manufactures and installs packaging machines. The company was incorporated in 1968 and is headquartered in Rewari, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 72.27,
-  "pe_ratio": 10.5,
+  "market_cap_cr": 73.54,
+  "pe_ratio": 10.89,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 0.47,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:24:49.268097",
-  "provider_reported_pb_ratio": 12.12,
-  "statements_retrieved_at": "2026-12-22T21:24:49.268097",
+  "retrieval_time": "2026-12-23T21:00:21.302760",
+  "provider_reported_pb_ratio": 12.33,
+  "statements_retrieved_at": "2026-12-23T21:00:21.302760",
   "retained_fields": []
 }

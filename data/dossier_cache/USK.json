@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Udayshivakumar Infra Limited engages in the execution of infrastructure projects primarily in India. The company is involved in the construction of roads; toll collection on highways; and other related government contracts, as well as specializes in road projects, canals, bridges, and buildings. It also provides ready mix concrete. Udayshivakumar Infra Limited was incorporated in 1995 and is based in Davanagere, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 95.16,
-  "pe_ratio": 9.34,
+  "market_cap_cr": 91.51,
+  "pe_ratio": 8.98,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 32.02,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.5357,
   "fifty_two_week_high": 30.9,
-  "fifty_two_week_low": 16.5,
+  "fifty_two_week_low": 16.41,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:38:19.681185",
-  "provider_reported_pb_ratio": 0.54,
-  "statements_retrieved_at": "2026-12-22T21:38:19.681185",
+  "retrieval_time": "2026-12-23T21:13:19.021203",
+  "provider_reported_pb_ratio": 0.52,
+  "statements_retrieved_at": "2026-12-23T21:13:19.021203",
   "retained_fields": []
 }

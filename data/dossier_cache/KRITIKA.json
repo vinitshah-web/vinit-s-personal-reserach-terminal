@@ -5,15 +5,15 @@
   "industry": "Steel",
   "business_summary": "Kritika Wires Limited engages in the manufacturing, exporting and supplying various industrial steel, galvanized, and aluminum wires in India. The company offers mild steel, GI stay, A.C.S.R core, cotton bailing, indented PC, spring steel, barbed, umbrella rib, and rolling shutter wires, as well as galvanized strands for earthing, ACSR core wire strands, and PC strands for railway sleepers. It exports its products. The company was incorporated in 2004 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 117.7,
-  "pe_ratio": 18.42,
+  "market_cap_cr": 115.57,
+  "pe_ratio": 18.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 3.86,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 26.628,
   "fifty_two_week_high": 8.44,
-  "fifty_two_week_low": 4.35,
+  "fifty_two_week_low": 4.13,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:07:17.777735",
-  "provider_reported_pb_ratio": 1.15,
-  "statements_retrieved_at": "2026-12-22T21:07:17.777735",
+  "retrieval_time": "2026-12-23T20:43:40.335942",
+  "provider_reported_pb_ratio": 1.12,
+  "statements_retrieved_at": "2026-12-23T20:43:40.335942",
   "retained_fields": []
 }

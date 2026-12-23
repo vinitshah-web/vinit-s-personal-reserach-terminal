@@ -5,7 +5,7 @@
   "industry": "Specialty Chemicals",
   "business_summary": "HP Adhesives Limited manufactures and distributes adhesives and sealants in India and internationally. Its products include solvent cement, contact adhesives, white glue/PVA, epoxy putty and adhesives, spray paints, and plumbing accessories, as well as cyanoacrylates, synthetic rubber adhesives, black and white sealants, pipe lubricant, and gasket shellacs. The company also offers ancillary products, such as ball valves, teflon tapes, and masking tapes. In addition, it provides solvent cement and plumbing accessories, as well as drainage solutions, such as manhole cover, water gully cover, water gully cover, gratings, water tank cover. It serves plumbing, glass glazing, building facades, water supply and drainage, footwear, home improvement, foam and furnishing, automotive, woodworking, carpenter, infrastructure, and agriculture through a network of distributors and retailers. HP Adhesives Limited was founded in 1987 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 260.92,
+  "market_cap_cr": 261.84,
   "pe_ratio": 159.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:00:08.526177",
+  "retrieval_time": "2026-12-23T20:37:05.215239",
   "provider_reported_pb_ratio": 1.47,
-  "statements_retrieved_at": "2026-12-22T21:00:08.526177",
-  "previous_retrieval_time": "2026-12-21T22:41:30.565695",
+  "statements_retrieved_at": "2026-12-23T20:37:05.215239",
+  "previous_retrieval_time": "2026-12-22T21:00:08.526177",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

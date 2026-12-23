@@ -5,7 +5,7 @@
   "industry": "Steel",
   "business_summary": "Dhatre Udyog Limited manufactures and sells iron and steel products in India. The company offers TMT bars, rounds, squares, angles; and trading of billets, blooms, ingots, iron ores, etc. The company was formerly known as Narayani Steels Limited and changed its name to Dhatre Udyog Limited in May 2023. Dhatre Udyog Limited was incorporated in 1996 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 37.15,
+  "market_cap_cr": 37.04,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.8955,
   "fifty_two_week_high": 5.17,
-  "fifty_two_week_low": 3.4,
+  "fifty_two_week_low": 3.35,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:49:03.381066",
+  "retrieval_time": "2026-12-23T20:26:40.588058",
   "provider_reported_pb_ratio": 0.74,
-  "statements_retrieved_at": "2026-12-22T20:49:03.381066",
+  "statements_retrieved_at": "2026-12-23T20:26:40.588058",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Farm & Heavy Construction Machinery",
   "business_summary": "Eimco Elecon (India) Limited engages in the manufacture and sale of equipment for the mining and construction sectors in India. Its products include air motors, chair lift man-riding, coal haulers, drill machines, load haul dumpers, dump trucks, piling rigs, rocker shovel loaders, side dump loaders, and wheel loaders, as well as continuous miner package. The company was incorporated in 1974 and is headquartered in Vallabh Vidya Nagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1583.25,
-  "pe_ratio": 37.61,
+  "market_cap_cr": 1652.41,
+  "pe_ratio": 39.26,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 846.82,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:50:57.688459",
-  "provider_reported_pb_ratio": 3.24,
-  "statements_retrieved_at": "2026-12-22T20:50:57.688459",
+  "retrieval_time": "2026-12-23T20:28:24.887339",
+  "provider_reported_pb_ratio": 3.38,
+  "statements_retrieved_at": "2026-12-23T20:28:24.887339",
   "retained_fields": []
 }

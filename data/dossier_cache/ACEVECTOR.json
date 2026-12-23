@@ -5,7 +5,7 @@
   "industry": "Internet Retail",
   "business_summary": "AceVector Limited establishes, develops, designs, and conceptualizes direct marketing and sales promotion solutions through web and non-web based platforms. It offers warehousing solutions, trading via e-commerce, and providing e-commerce platform for consumer goods. In addition, it is also involved in snapdeal, unicommerce, and stellaro brands businesses. AceVector Limited was formerly known as Snapdeal Limited and changed its name to AceVector Limited in January 2023. The company was incorporated in 2007 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 841.86,
+  "market_cap_cr": 861.99,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 54.4187,
   "fifty_two_week_high": 33.27,
-  "fifty_two_week_low": 15.38,
+  "fifty_two_week_low": 15.26,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:34:44.266947",
-  "provider_reported_pb_ratio": 2.63,
-  "statements_retrieved_at": "2026-12-22T20:34:44.266947",
+  "retrieval_time": "2026-12-23T20:13:27.918283",
+  "provider_reported_pb_ratio": 2.7,
+  "statements_retrieved_at": "2026-12-23T20:13:27.918283",
   "retained_fields": []
 }

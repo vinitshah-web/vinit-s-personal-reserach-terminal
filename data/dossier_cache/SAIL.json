@@ -5,15 +5,15 @@
   "industry": "Steel",
   "business_summary": "Steel Authority of India Limited, a steel-making company, manufactures and sells iron and steel products in India and internationally. The company offers a range of railway products, which include rail, high YS/UTS rail, corrosion-resistant micro-alloyed rail, vanadium alloyed rail, end forged thick web asymmetric rail, conductivity rail, crane rails, and crossing sleeper bars. It also provides pig iron, cold rolled products, pipes, semis, structurals, sail tmt bars, galvanized products, wirerods, pm plates, railway products, wheels and axles, hot rolled products, stainless steel products, electrical steels, and sail SeQR TMT bars. It serves government organizations, PSUS, private companies, distributors, and resellers. Steel Authority of India Limited was founded in 1954 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 63362.26,
-  "pe_ratio": 11.3,
+  "market_cap_cr": 63403.56,
+  "pe_ratio": 11.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 151.44,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 413.0525,
   "fifty_two_week_high": 209.7,
-  "fifty_two_week_low": 129.91,
+  "fifty_two_week_low": 130.6,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:26:02.808302",
+  "retrieval_time": "2026-12-23T21:01:33.236618",
   "provider_reported_pb_ratio": 1.01,
-  "statements_retrieved_at": "2026-12-22T21:26:02.808302",
+  "statements_retrieved_at": "2026-12-23T21:01:33.236618",
   "retained_fields": []
 }

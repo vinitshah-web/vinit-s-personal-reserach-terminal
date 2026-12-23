@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Power & Instrumental (Gujarat) Limited engages in electrical contract work business and deals in electrical equipment in India. The company provides contracting based, industrial electrical, airport electrical, commercial electrical contractors, lighting and entertainment, and power backup and standby services. It also offers design, installation, maintenance, and repair services for energy efficient power and distribution transformers, generators, switchgear, and others. Power & Instrumental (Gujarat) Limited was founded in 1975 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 178.01,
-  "pe_ratio": 10.56,
+  "market_cap_cr": 180.04,
+  "pe_ratio": 10.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 76.1,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.1169,
   "fifty_two_week_high": 137.35,
-  "fifty_two_week_low": 82.88,
+  "fifty_two_week_low": 82.25,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:20:05.988044",
-  "provider_reported_pb_ratio": 1.1,
-  "statements_retrieved_at": "2026-12-22T21:20:05.988044",
+  "retrieval_time": "2026-12-23T20:55:50.651165",
+  "provider_reported_pb_ratio": 1.12,
+  "statements_retrieved_at": "2026-12-23T20:55:50.651165",
   "retained_fields": []
 }

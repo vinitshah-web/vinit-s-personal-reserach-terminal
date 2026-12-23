@@ -5,8 +5,8 @@
   "industry": "Oil & Gas E&P",
   "business_summary": "Hindustan Oil Exploration Company Limited, together with its subsidiaries, engages in the exploration, development, and production of onshore and offshore crude oil and natural gas in India. The company also provides oil field equipment and services. Hindustan Oil Exploration Company Limited was incorporated in 1983 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2688.9,
-  "pe_ratio": 65.17,
+  "market_cap_cr": 2646.98,
+  "pe_ratio": 64.15,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 106.9,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:59:39.185693",
-  "provider_reported_pb_ratio": 1.9,
-  "statements_retrieved_at": "2026-12-22T20:59:39.185693",
+  "retrieval_time": "2026-12-23T20:36:36.903541",
+  "provider_reported_pb_ratio": 1.87,
+  "statements_retrieved_at": "2026-12-23T20:36:36.903541",
   "retained_fields": []
 }

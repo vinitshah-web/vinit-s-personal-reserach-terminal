@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Deepak Builders & Engineers India Limited operates as an integrated engineering and construction company in India. It engages in the construction of luxury homes, flats, institutional buildings, education institutions, judicial complex, railways, commercial buildings, residential buildings/apartments, highways, hospitals, flyovers/ROB/RUB, museums/memorials, stadiums/sports complex, and undertakes development work. In addition, it executes turnkey projects comprising of architectural, structural, civil, mechanical, electrical, and plumbing works, HVAC, firefighting and fire alarm systems, public health services, information technology systems, modular operation theatres, medical gas pipeline systems, and external development works. The company was formerly known as Deepak Builders & Engineers India Private Limited and changed its name to Deepak Builders & Engineers India Limited in October 2022. Deepak Builders & Engineers India Limited was founded in 1990 and is based in Ludhiana, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 237.1,
-  "pe_ratio": 7.95,
+  "market_cap_cr": 229.18,
+  "pe_ratio": 7.81,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 10.19,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 46.5809,
-  "fifty_two_week_high": 12.299,
-  "fifty_two_week_low": 4.99,
+  "fifty_two_week_high": 12.295,
+  "fifty_two_week_low": 4.68,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T20:47:59.257319",
-  "provider_reported_pb_ratio": 0.5,
-  "statements_retrieved_at": "2026-12-22T20:47:59.257319",
+  "retrieval_time": "2026-12-23T20:25:39.252500",
+  "provider_reported_pb_ratio": 0.48,
+  "statements_retrieved_at": "2026-12-23T20:25:39.252500",
   "retained_fields": []
 }

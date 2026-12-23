@@ -5,15 +5,15 @@
   "industry": "Apparel Manufacturing",
   "business_summary": "Swiss Military Consumer Goods Limited manufactures, trades, and markets lifestyle products in India. The company offers luggage, travel gear and accessories, backpacks, apparels, electronics, eyewear, baggage, leather accessories, and other related products. It offers its products on brand outlets, modern trade, e-commerce marketplaces, and its direct-to-consumer platform. The company was formerly known as Network Limited. Swiss Military Consumer Goods Limited was founded in 1989 and is headquartered in New Delhi, India. Swiss Military Consumer Goods Limited operates as a subsidiary of Anushi Retail LLP.",
   "business_summary_reason": null,
-  "market_cap_cr": 273.92,
-  "pe_ratio": 40.0,
+  "market_cap_cr": 276.52,
+  "pe_ratio": 40.38,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.07,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 23.6138,
   "fifty_two_week_high": 18.5,
-  "fifty_two_week_low": 11.57,
+  "fifty_two_week_low": 11.52,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-22T21:34:09.607627",
-  "provider_reported_pb_ratio": 1.91,
-  "statements_retrieved_at": "2026-12-22T21:34:09.607627",
+  "retrieval_time": "2026-12-23T21:09:17.212946",
+  "provider_reported_pb_ratio": 1.93,
+  "statements_retrieved_at": "2026-12-23T21:09:17.212946",
   "retained_fields": []
 }
