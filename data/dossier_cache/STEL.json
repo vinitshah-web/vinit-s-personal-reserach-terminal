@@ -6,7 +6,7 @@
   "business_summary": "STEL Holdings Limited, a core investment company, engages in the investment in securities of group companies in India. The company was formerly known as Sentinel Tea and Exports Limited and changed its name to STEL Holdings Limited in July 2011. STEL Holdings Limited was incorporated in 1990 and is based in Cochin, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1093.48,
-  "pe_ratio": 32.41,
+  "pe_ratio": 35.39,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 888.37,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-24T21:22:09.466280",
+  "retrieval_time": "2026-12-24T22:30:56.300716",
   "provider_reported_pb_ratio": 0.67,
-  "statements_retrieved_at": "2026-12-24T21:22:09.466280",
+  "statements_retrieved_at": "2026-12-24T22:30:56.300716",
   "retained_fields": []
 }

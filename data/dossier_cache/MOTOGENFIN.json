@@ -6,7 +6,7 @@
   "business_summary": "The Motor & General Finance Limited engages in the rental, leasing, and sale of immovable properties in India. It also engages in the development of real estate properties. The Motor & General Finance Limited was incorporated in 1930 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
   "market_cap_cr": 89.51,
-  "pe_ratio": 0.6,
+  "pe_ratio": 0.61,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.86,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-24T21:01:06.435329",
+  "retrieval_time": "2026-12-24T22:13:44.411682",
   "provider_reported_pb_ratio": 0.4,
-  "statements_retrieved_at": "2026-12-24T21:01:06.435329",
+  "statements_retrieved_at": "2026-12-24T22:13:44.411682",
   "retained_fields": []
 }

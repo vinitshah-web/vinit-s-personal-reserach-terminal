@@ -6,7 +6,7 @@
   "business_summary": "Sinclairs Hotels Limited operates in the hospitality sector in India. The company operates a chain of hotels and resorts under Sinclairs brand name, including Sinclairs Burdwan, Sindlairs Siliguri, Sinclairs Darjeeling, Sinclairs Retreat Kalimpong, and Sinclairs Retreat Dooars in West Bengal; Sinclairs Gangtok in Sikkim. It also operates Sinclairs Palace Retreat Udaipur in Rajasthan; Sinclairs Retreat Ooty in Tamil Nadu; and Sinclairs Bayview Port Blair in Andamans. Sinclairs Hotels Limited was incorporated in 1971 and is based in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 378.91,
-  "pe_ratio": 33.0,
+  "pe_ratio": 32.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 24.32,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-24T21:19:50.591103",
+  "retrieval_time": "2026-12-24T22:29:02.203100",
   "provider_reported_pb_ratio": 3.04,
-  "statements_retrieved_at": "2026-12-24T21:19:50.591103",
+  "statements_retrieved_at": "2026-12-24T22:29:02.203100",
   "retained_fields": []
 }

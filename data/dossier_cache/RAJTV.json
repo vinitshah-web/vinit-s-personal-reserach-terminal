@@ -6,7 +6,7 @@
   "business_summary": "Raj Television Network Limited operates as a television satellite broadcaster in India. The company operates 14 TV channels that offer movies, serials, debates, cultural, educational, cookery, handicrafts, and religious programs available in a range of languages, including Tamil, Telugu, Kannada, Malayalam, and Hindi covering the United States, Europe, MENAP, Africa, and APAC regions. It also engages in the advertisement and subscription activities; movie production and distribution; export of films in foreign markets; and webcasting movie content over the internet. It provides its products through satellite, cable TV, IPTV, and OTT distribution platforms. The company was incorporated in 1994 and is based in Chennai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 42.05,
-  "pe_ratio": 47.65,
+  "pe_ratio": 42.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 23.8,
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-24T21:11:28.172284",
+  "retrieval_time": "2026-12-24T22:22:11.764434",
   "provider_reported_pb_ratio": 0.34,
-  "statements_retrieved_at": "2026-12-24T21:11:28.172284",
-  "previous_retrieval_time": "2026-12-23T22:25:32.686252",
+  "statements_retrieved_at": "2026-12-24T22:22:11.764434",
+  "previous_retrieval_time": "2026-12-24T21:11:28.172284",
   "retained_fields": [
     "previous_retrieval_time"
   ]

@@ -6,7 +6,7 @@
   "business_summary": "IZMO Limited engages in interactive marketing business in India and internationally. The company offers hi-tech automotive e-retailing solutions. It also provides software solutions and services. The company was formerly known as Logix Microsystems Limited and changed its name to IZMO Limited in 2014. The company was incorporated in 1995 and is based in Bengaluru, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1097.12,
-  "pe_ratio": 20.34,
+  "pe_ratio": 20.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 290.53,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-24T20:49:11.427393",
+  "retrieval_time": "2026-12-24T22:03:53.161781",
   "provider_reported_pb_ratio": 2.51,
-  "statements_retrieved_at": "2026-12-24T20:49:11.427393",
+  "statements_retrieved_at": "2026-12-24T22:03:53.161781",
   "retained_fields": []
 }
