@@ -5,15 +5,15 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Kanchi Karpooram Limited engages in the manufacture and sale of camphor and allied products in India. The company operates through two segments: Manufacture and Sale of Camphor and allied products and Real Estate. It provides camphor, camphene, dipentene, double distilled turpentine, ester gum, fortified rosin, gum rosin, isoborneol, isobornyl, pine oil, pine pitch, pine tar, and sodium acetate trihydrate. The company is also involved in the trading of raw cashew nuts and other agro products. It serves tyres, paint, paper, rubber, fragrance, and camphor industries. The company was incorporated in 1992 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 141.81,
-  "pe_ratio": 21.18,
+  "market_cap_cr": 144.15,
+  "pe_ratio": 21.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 504.71,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 0.4344,
   "fifty_two_week_high": 435.0,
-  "fifty_two_week_low": 325.0,
+  "fifty_two_week_low": 319.6,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:08:20.146926",
-  "provider_reported_pb_ratio": 0.65,
-  "statements_retrieved_at": "2026-12-23T22:08:20.146926",
+  "retrieval_time": "2026-12-24T20:51:17.196856",
+  "provider_reported_pb_ratio": 0.66,
+  "statements_retrieved_at": "2026-12-24T20:51:17.196856",
   "retained_fields": []
 }

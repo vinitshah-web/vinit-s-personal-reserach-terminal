@@ -5,8 +5,8 @@
   "industry": "Real Estate Services",
   "business_summary": "Coral India Finance and Housing Limited provides investment services in India. The company operates in two segments: Construction, Development and Maintenance of Properties and Related Services; and Investment. It also provides lending services; and invests in capital market. Coral India Finance and Housing Limited was incorporated in 1995 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 98.1,
-  "pe_ratio": 6.93,
+  "market_cap_cr": 100.76,
+  "pe_ratio": 6.72,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 57.69,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:50:18.092634",
-  "provider_reported_pb_ratio": 0.42,
-  "statements_retrieved_at": "2026-12-23T21:50:18.092634",
+  "retrieval_time": "2026-12-24T20:30:15.386984",
+  "provider_reported_pb_ratio": 0.43,
+  "statements_retrieved_at": "2026-12-24T20:30:15.386984",
   "retained_fields": []
 }

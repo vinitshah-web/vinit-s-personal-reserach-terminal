@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "BLB Limited engages in trading and investments business in shares, and securities and commodities in India. The company was founded in 1965 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 69.31,
-  "pe_ratio": 3.31,
+  "market_cap_cr": 70.21,
+  "pe_ratio": 3.35,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 26.23,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:46:44.800093",
-  "provider_reported_pb_ratio": 0.5,
-  "statements_retrieved_at": "2026-12-23T21:46:44.800093",
+  "retrieval_time": "2026-12-24T20:26:06.630907",
+  "provider_reported_pb_ratio": 0.51,
+  "statements_retrieved_at": "2026-12-24T20:26:06.630907",
   "retained_fields": []
 }

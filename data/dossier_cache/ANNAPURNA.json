@@ -5,14 +5,14 @@
   "industry": "Packaged Foods",
   "business_summary": "Annapurna Swadisht Limited manufactures and sells food products in India. It offers potato chips, fryums, namkeen, extruded snacks, noodles, biscuits, candy, and sweets. The company was incorporated in 2015 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 191.62,
-  "pe_ratio": 4.99,
+  "market_cap_cr": 183.53,
+  "pe_ratio": 4.76,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 144.34,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.182,
-  "fifty_two_week_high": 223.8,
+  "fifty_two_week_high": 220.0,
   "fifty_two_week_low": 82.25,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:41:20.672221",
-  "provider_reported_pb_ratio": 0.61,
-  "statements_retrieved_at": "2026-12-23T21:41:20.672221",
+  "retrieval_time": "2026-12-24T20:19:50.410546",
+  "provider_reported_pb_ratio": 0.58,
+  "statements_retrieved_at": "2026-12-24T20:19:50.410546",
   "retained_fields": []
 }

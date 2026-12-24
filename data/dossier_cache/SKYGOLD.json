@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Sky Gold and Diamonds Limited designs, manufactures, assembles, cuts, polishes, deals, markets, and sells gold and silver Jewellery in India. The company offers American diamonds, natural diamonds, lab-grown diamonds and colour gemstones. It operates through wholesalers, showrooms, and retailers. The company was formerly known as Sky Gold Limited and changed its name to Sky Gold and Diamonds Limited in March 2025. Sky Gold and Diamonds Limited was founded in 2005 and is headquartered in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 15787.59,
-  "pe_ratio": 35.33,
+  "market_cap_cr": 15710.6,
+  "pe_ratio": 35.15,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 90.79,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:33:03.983825",
-  "provider_reported_pb_ratio": 9.94,
-  "statements_retrieved_at": "2026-12-23T22:33:03.983825",
+  "retrieval_time": "2026-12-24T21:20:12.760573",
+  "provider_reported_pb_ratio": 9.89,
+  "statements_retrieved_at": "2026-12-24T21:20:12.760573",
   "retained_fields": []
 }

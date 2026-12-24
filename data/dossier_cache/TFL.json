@@ -5,14 +5,14 @@
   "industry": "Mortgage Finance",
   "business_summary": "Transwarranty Finance Limited, a non-banking finance company, provides financial services in India. The company offers advisory services like investment banking, corporate finance, project finance, trade finance, and provides business and retail loans digitally both secured and unsecured. It serves small, medium, and large companies, as well as retail clients. Transwarranty Finance Limited was incorporated in 1994 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 60.35,
+  "market_cap_cr": 59.42,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 5.1,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.5116,
-  "fifty_two_week_high": 18.5,
+  "fifty_two_week_high": 18.0,
   "fifty_two_week_low": 10.21,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:37:40.903159",
-  "provider_reported_pb_ratio": 2.15,
-  "statements_retrieved_at": "2026-12-23T22:37:40.903159",
+  "retrieval_time": "2026-12-24T21:25:40.450479",
+  "provider_reported_pb_ratio": 2.11,
+  "statements_retrieved_at": "2026-12-24T21:25:40.450479",
   "retained_fields": []
 }

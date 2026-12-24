@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Valor Estate Limited, together with its subsidiaries, operates as a real estate development company in India. The company's portfolio consists of residential, commercial, retail, office, luxury and mass housing, cluster redevelopment, hospitality, and other projects. It serves individuals and entities. The company was formerly known as D B Realty Limited and changed its name to Valor Estate Limited in March 2024. Valor Estate Limited was incorporated in 2007 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4112.53,
-  "pe_ratio": 157.96,
+  "market_cap_cr": 4131.51,
+  "pe_ratio": 158.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 62.96,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:51:28.336578",
-  "provider_reported_pb_ratio": 1.2,
-  "statements_retrieved_at": "2026-12-23T21:51:28.336578",
+  "retrieval_time": "2026-12-24T20:31:39.942655",
+  "provider_reported_pb_ratio": 1.21,
+  "statements_retrieved_at": "2026-12-24T20:31:39.942655",
   "retained_fields": []
 }

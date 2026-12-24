@@ -5,14 +5,14 @@
   "industry": "Utilities - Independent Power Producers",
   "business_summary": "Surana Telecom and Power Limited engages in the generation of renewable energy in India. The company operates through Renewable Energy (Solar & Wind); and Trading & Others segments. It is involved in the trading of solar related products; wind power generation; and infrastructure leasing. The company also provides cable, solar photovoltaic, aluminum rods, jelly filled cables, CDMA mobile handsets, and optic cable and accessories, as well as heat shrinkable jointing kits. It owns a total installed capacity of 15 MW. The company was formerly known as Surana Telecom Ltd and changed its name to Surana Telecom and Power Limited in October 2007. Surana Telecom and Power Limited was incorporated in 1989 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 177.44,
-  "pe_ratio": 5.83,
+  "market_cap_cr": 176.9,
+  "pe_ratio": 5.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 13.76,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 13.576,
-  "fifty_two_week_high": 23.0,
+  "fifty_two_week_high": 21.59,
   "fifty_two_week_low": 12.17,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:35:46.443293",
+  "retrieval_time": "2026-12-24T21:23:24.899383",
   "provider_reported_pb_ratio": 0.95,
-  "statements_retrieved_at": "2026-12-23T22:35:46.443293",
+  "statements_retrieved_at": "2026-12-24T21:23:24.899383",
   "retained_fields": []
 }

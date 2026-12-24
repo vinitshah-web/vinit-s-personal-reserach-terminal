@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Shringar House of Mangalsutra Limited engages in the design, manufacture, and market of mangalsutras in India and internationally. It serves corporate clients, wholesale jewellers, and retailers. The company was founded in 1963 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2074.74,
-  "pe_ratio": 15.07,
+  "market_cap_cr": 2044.84,
+  "pe_ratio": 14.85,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 77.84,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:31:48.986528",
-  "provider_reported_pb_ratio": 2.76,
-  "statements_retrieved_at": "2026-12-23T22:31:48.986528",
+  "retrieval_time": "2026-12-24T21:18:46.734536",
+  "provider_reported_pb_ratio": 2.72,
+  "statements_retrieved_at": "2026-12-24T21:18:46.734536",
   "retained_fields": []
 }

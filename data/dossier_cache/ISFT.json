@@ -5,8 +5,8 @@
   "industry": "Internet Retail",
   "business_summary": "IntraSoft Technologies Limited, through its subsidiaries, multichannel online retail platform, engages in the development and delivery of e-commerce and e-cards through internet platforms in India and internationally. The company owns and operates 123stores.com, an e-commerce retail portal that provides sports and outdoor, home and kitchen, garden and outdoor, and tool and home. It also sells its products through online marketplaces. IntraSoft Technologies Limited was incorporated in 1996 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 216.85,
-  "pe_ratio": 15.4,
+  "market_cap_cr": 215.54,
+  "pe_ratio": 15.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 170.03,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:05:59.507627",
+  "retrieval_time": "2026-12-24T20:48:35.089227",
   "provider_reported_pb_ratio": 0.78,
-  "statements_retrieved_at": "2026-12-23T22:05:59.507627",
+  "statements_retrieved_at": "2026-12-24T20:48:35.089227",
   "retained_fields": []
 }

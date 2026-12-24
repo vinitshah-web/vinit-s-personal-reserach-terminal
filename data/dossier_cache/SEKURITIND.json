@@ -5,15 +5,15 @@
   "industry": "Auto Parts",
   "business_summary": "Saint-Gobain Sekurit India Limited manufactures and sells laminated and tempered automotive glass in India. It also serves original equipment manufacturers, including 3-wheelers, and passenger and commercial vehicles, as well as replacement markets. The company was incorporated in 1973 and is based in Pune, India. Saint-Gobain Sekurit India Limited is a subsidiary of Compagnie de Saint-Gobain.",
   "business_summary_reason": null,
-  "market_cap_cr": 926.82,
-  "pe_ratio": 20.59,
+  "market_cap_cr": 923.17,
+  "pe_ratio": 20.51,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 26.43,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 9.1106,
   "fifty_two_week_high": 124.65,
-  "fifty_two_week_low": 100.15,
+  "fifty_two_week_low": 98.6,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:30:04.112403",
-  "provider_reported_pb_ratio": 3.85,
-  "statements_retrieved_at": "2026-12-23T22:30:04.112403",
+  "retrieval_time": "2026-12-24T21:16:46.992814",
+  "provider_reported_pb_ratio": 3.83,
+  "statements_retrieved_at": "2026-12-24T21:16:46.992814",
   "retained_fields": []
 }

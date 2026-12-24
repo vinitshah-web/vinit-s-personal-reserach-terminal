@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Dollex Agrotech Limited manufactures and trades in sugar and its by-products in India. It operates through Trading and Manufacturing segments. The company offers jaggery, brown sugar, and Khandsari sugar; and cane seeds to farmers. Dollex Agrotech Limited was incorporated in 2013 and is based in Datia, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 190.96,
-  "pe_ratio": 19.35,
+  "market_cap_cr": 189.52,
+  "pe_ratio": 19.68,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 31.61,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:53:08.994664",
-  "provider_reported_pb_ratio": 1.51,
-  "statements_retrieved_at": "2026-12-23T21:53:08.994664",
+  "retrieval_time": "2026-12-24T20:33:34.193279",
+  "provider_reported_pb_ratio": 1.5,
+  "statements_retrieved_at": "2026-12-24T20:33:34.193279",
   "retained_fields": []
 }

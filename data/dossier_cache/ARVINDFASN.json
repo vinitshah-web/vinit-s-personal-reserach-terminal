@@ -5,14 +5,14 @@
   "industry": "Apparel Retail",
   "business_summary": "Arvind Fashions Limited engages in the wholesale and retail trading of ready-made garments and accessories in India and internationally. The company offers a portfolio of owned and licensed international brands, such as US Polo, Arrow, Tommy Hilfiger, Flying Machine, Calvin Klein, and others. It also provides footwear and accessories, including belts, bags, etc. It sells its menswear, womenswear, and kids wear products through retail and departmental stores, brand outlets, and e-commerce platforms. The company was formerly known as Arvind J&M Limited. Arvind Fashions Limited was incorporated in 2016 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4081.42,
-  "pe_ratio": 30.92,
+  "market_cap_cr": 4060.03,
+  "pe_ratio": 30.76,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 73.29,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 13.3705,
-  "fifty_two_week_high": 530.5,
+  "fifty_two_week_high": 523.0,
   "fifty_two_week_low": 272.4,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:42:37.112914",
-  "provider_reported_pb_ratio": 4.16,
-  "statements_retrieved_at": "2026-12-23T21:42:37.112914",
+  "retrieval_time": "2026-12-24T20:21:23.792769",
+  "provider_reported_pb_ratio": 4.14,
+  "statements_retrieved_at": "2026-12-24T20:21:23.792769",
   "retained_fields": []
 }

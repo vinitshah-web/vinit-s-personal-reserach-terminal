@@ -5,8 +5,8 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Kirloskar Brothers Limited provides fluid management solutions worldwide. The company manufactures various pumps, including utility, solid handling, process, split-case, multi-stage, sump, vertical inline and turbine, non-clog submersible, special engineered, firefighting, and nuclear pumps; and sluice/gate, non-return/check, globe, air, ball, suction diffuser, triple duty, and butterfly valves. It also provides francis turbines, kaplan turbines, pelton wheel turbines, and micro hydro power generators, as well as pump as turbine; hydro pneumatic systems, HVAC, autoprime pumps, containerised fire pump sets, fire sprinkler pump sets, and watermist systems; automation and internet of thing products; and solutions. The company's products are used in building and construction, irrigation, marine and defense, oil and gas, power, process, retail pumps, valves, and water resource management industries. Kirloskar Brothers Limited was founded in 1888 and is headquartered in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 12889.66,
-  "pe_ratio": 34.27,
+  "market_cap_cr": 12756.25,
+  "pe_ratio": 33.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 323.45,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:09:17.090960",
-  "provider_reported_pb_ratio": 5.02,
-  "statements_retrieved_at": "2026-12-23T22:09:17.090960",
+  "retrieval_time": "2026-12-24T20:52:23.690033",
+  "provider_reported_pb_ratio": 4.97,
+  "statements_retrieved_at": "2026-12-24T20:52:23.690033",
   "retained_fields": []
 }

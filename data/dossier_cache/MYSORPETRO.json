@@ -5,7 +5,7 @@
   "industry": "Chemicals",
   "business_summary": "Mysore Petro Chemicals Limited engages in the manufacturing and trading of petrochemical products in India. The company offers ortho xylene, phthalic anhydride, maleic anhydride, benzoic acid, and other petrochemical products. It also manufactures recycled PET flakes from PET waste bottles that are used in thermoforming applications of food packaging, textiles polyester, and straps. The company was incorporated in 1969 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 77.69,
+  "market_cap_cr": 77.68,
   "pe_ratio": 3.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:17:30.925335",
+  "retrieval_time": "2026-12-24T21:02:00.440010",
   "provider_reported_pb_ratio": 0.32,
-  "statements_retrieved_at": "2026-12-23T22:17:30.925335",
+  "statements_retrieved_at": "2026-12-24T21:02:00.440010",
   "retained_fields": []
 }

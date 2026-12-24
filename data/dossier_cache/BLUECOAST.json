@@ -5,7 +5,7 @@
   "industry": "Lodging",
   "business_summary": "Blue Coast Hotels Limited does not have significant operations. Previously, the company was engaged in the hotel business. The company was formerly known as Blue Coast Hotels and Resorts Ltd. and changed its name to Blue Coast Hotels Limited in October 2009. Blue Coast Hotels Limited was incorporated in 1992 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 40.56,
+  "market_cap_cr": 39.52,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:46:55.320877",
-  "provider_reported_pb_ratio": -1.8,
-  "statements_retrieved_at": "2026-12-23T21:46:55.320877",
+  "retrieval_time": "2026-12-24T20:26:18.992913",
+  "provider_reported_pb_ratio": -1.75,
+  "statements_retrieved_at": "2026-12-24T20:26:18.992913",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Billionbrains Garage Ventures Limited develops a direct-to-customer digital investment platform that provides wealth creation opportunities through multiple financial products and services in India. Its platform Groww, allows users to invest in and trade stocks, including cash, intraday, and IPO; equity and commodity derivatives; bonds; mutual funds; margin trading facility; exchange traded funds; personal loans, loan against securities; and other products. The company also offers Groww Lite, a secure, lightweight, web-based trading platform accessible on both desktop and mobile browsers; as well as Groww Charts, a mobile charting platform that helps users trade smarter. In addition, it provides content, such as financial literacy resources, news, and information through Groww Digest, blogs and newsletters. Billionbrains Garage Ventures Limited was founded in 2016 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 150257.19,
-  "pe_ratio": 56.7,
+  "market_cap_cr": 148486.41,
+  "pe_ratio": 56.03,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 18.65,
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:59:57.671425",
-  "provider_reported_pb_ratio": 13.01,
-  "statements_retrieved_at": "2026-12-23T21:59:57.671425",
+  "retrieval_time": "2026-12-24T20:41:35.673126",
+  "provider_reported_pb_ratio": 12.86,
+  "statements_retrieved_at": "2026-12-24T20:41:35.673126",
   "retained_fields": []
 }

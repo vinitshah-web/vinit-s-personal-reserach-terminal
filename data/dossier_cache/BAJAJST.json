@@ -5,15 +5,15 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Bajaj Steel Industries Limited manufactures and sells cotton ginning and pressing machinery in India. The company provides industrial conveyors, HVAC systems, fire-fighting solutions, steel doors, hydraulic systems, and turnkey engineering services, as well as prefabricated building structure, heavy engineering products, firefighting, doors, electrical panels, conveyors components, and allied products. It also offers fire alarm and detection systems, fire extinguishers, and fire hydrant pumps; steel doors; fire-rated doors; industrial fans; hydraulics solutions; specialty conveyors; duct systems and cyclone solution laser cutting machines; and trades cotton and power transmission products. The company was incorporated in 1961 and is headquartered in Nagpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 518.44,
-  "pe_ratio": 31.79,
+  "market_cap_cr": 584.9,
+  "pe_ratio": 37.8,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 206.53,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.08,
   "fifty_two_week_high": 378.0,
-  "fifty_two_week_low": 244.2,
+  "fifty_two_week_low": 243.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:44:35.644016",
-  "provider_reported_pb_ratio": 1.21,
-  "statements_retrieved_at": "2026-12-23T21:44:35.644016",
+  "retrieval_time": "2026-12-24T20:23:38.551934",
+  "provider_reported_pb_ratio": 1.36,
+  "statements_retrieved_at": "2026-12-24T20:23:38.551934",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Software - Infrastructure",
   "business_summary": "Vertoz Limited operates as a digital advertising and media technology company that provides digital advertising, marketing, media, and monetization solutions in India. The company offers Ingenious Plex, a marketing and advertising technology cloud platform that uses advanced AI technology, machine learning, and programmatic advertising for data-driven decisions, automate workflows, and real-time optimize campaigns; IncrementX, a media representation platform; Webimax that operates as digital advertising and performance services provider; Qualispace, a cloud infrastructure platform that delivers web-presence solutions comprising cloud servers, web hosting, advanced enterprise email solutions, security certificates, etc.; and ConnectReseller, which offers domain registration services for resellers, and SSL certificates. It serves BFSI, education, real estate, e-commerce, and automobile sectors. The company was formerly known as Vertoz Advertising Limited and changed its name to Vertoz Limited in July 2024. Vertoz Limited was incorporated in 2012 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 273.84,
-  "pe_ratio": 9.74,
+  "market_cap_cr": 270.43,
+  "pe_ratio": 9.62,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 33.45,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 8.523,
-  "fifty_two_week_high": 76.8,
+  "fifty_two_week_high": 75.65,
   "fifty_two_week_low": 27.02,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:41:08.660182",
-  "provider_reported_pb_ratio": 0.96,
-  "statements_retrieved_at": "2026-12-23T22:41:08.660182",
+  "retrieval_time": "2026-12-24T21:29:42.527879",
+  "provider_reported_pb_ratio": 0.95,
+  "statements_retrieved_at": "2026-12-24T21:29:42.527879",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Electrical Equipment & Parts",
   "business_summary": "Laser Power & Infra Limited manufactures and distributes power cables, conductors, and other components for the power transmission and distribution industry in India and internationally. The company operates in 2 segments, manufacturing and EPC (engineering, procurement, and construction). The company's products include galvanized steel earth wire, aluminum alloy wire rods, MV aerial bunched cables, PVC insulated copper cables, conductors, underground jelly-filled quad cables, railway power cables, and railway signaling cables. The company was incorporated in 1988 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2844.28,
-  "pe_ratio": 21.84,
+  "market_cap_cr": 2807.23,
+  "pe_ratio": 21.55,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 96.18,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:10:52.237970",
-  "provider_reported_pb_ratio": 2.11,
-  "statements_retrieved_at": "2026-12-23T22:10:52.237970",
+  "retrieval_time": "2026-12-24T20:54:15.482068",
+  "provider_reported_pb_ratio": 2.08,
+  "statements_retrieved_at": "2026-12-24T20:54:15.482068",
   "retained_fields": []
 }

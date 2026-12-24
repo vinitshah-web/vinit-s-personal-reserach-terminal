@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Arihant Superstructures Limited operates as a real estate development company in India. The company develops residential properties, including residences, villas, hospitality and mixed-use developments, and apartments. The company was formerly known as Shaktiman Constructions Limited and changed its name to Arihant Superstructures Limited in August 2009. Arihant Superstructures Limited was incorporated in 1983 and is based in Navi Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 740.61,
-  "pe_ratio": 20.0,
+  "market_cap_cr": 739.66,
+  "pe_ratio": 22.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 56.13,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T21:42:18.161311",
+  "retrieval_time": "2026-12-24T20:21:01.110876",
   "provider_reported_pb_ratio": 3.05,
-  "statements_retrieved_at": "2026-12-23T21:42:18.161311",
+  "statements_retrieved_at": "2026-12-24T20:21:01.110876",
   "retained_fields": []
 }

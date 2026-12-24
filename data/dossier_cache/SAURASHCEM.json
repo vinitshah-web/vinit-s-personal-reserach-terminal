@@ -5,8 +5,8 @@
   "industry": "Building Materials",
   "business_summary": "Saurashtra Cement Limited engages in the manufacture and sale of cement and paints in India. It operates through Cement & Cement Related Products, and Paints segments. The company offers ordinary portland cement, portland pozzolana cement, and SRPC cement, as well as clinker products. It sells its cement products under the HATHI brand name. The company also exports its products. Saurashtra Cement Limited was incorporated in 1956 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 490.17,
-  "pe_ratio": 54.37,
+  "market_cap_cr": 499.3,
+  "pe_ratio": 55.38,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.48,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:29:14.912730",
-  "provider_reported_pb_ratio": 0.51,
-  "statements_retrieved_at": "2026-12-23T22:29:14.912730",
+  "retrieval_time": "2026-12-24T21:15:49.169881",
+  "provider_reported_pb_ratio": 0.52,
+  "statements_retrieved_at": "2026-12-24T21:15:49.169881",
   "retained_fields": []
 }

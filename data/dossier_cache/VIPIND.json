@@ -5,15 +5,15 @@
   "industry": "Footwear & Accessories",
   "business_summary": "V.I.P. Industries Limited manufactures and retails luggage, backpacks, handbags, and accessories in India and internationally. It offers hard luggage, soft luggage, duffle bags, backpacks, business satchels, and ladies' handbags. The company sells its products under the VIP, Caprese, Carlton, Skybags, Alfa, and Aristocrat brands through exclusive brand outlets and e-commerce platforms. It also exports its products. The company was incorporated in 1968 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3151.93,
+  "market_cap_cr": 3105.05,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.69,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 14.2055,
-  "fifty_two_week_high": 435.0,
-  "fifty_two_week_low": 219.69,
+  "fifty_two_week_high": 409.9,
+  "fifty_two_week_low": 215.87,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:41:49.859833",
-  "provider_reported_pb_ratio": 15.11,
-  "statements_retrieved_at": "2026-12-23T22:41:49.859833",
+  "retrieval_time": "2026-12-24T21:30:33.409156",
+  "provider_reported_pb_ratio": 14.88,
+  "statements_retrieved_at": "2026-12-24T21:30:33.409156",
   "retained_fields": []
 }

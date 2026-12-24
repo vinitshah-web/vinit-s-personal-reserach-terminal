@@ -5,15 +5,15 @@
   "industry": "Information Technology Services",
   "business_summary": "GVP Infotech Limited provides information technology goods and services in India. The company offers payment aggregation and merchant acquiring services; UPI and digital payment processing; and QR-based payment acceptance solutions. It also provides project management; consulting and solutioning for deployment of IT, network, IoT, and power infrastructure solutions; cyber and network security solutions for IT and network devices; and document management solutions for legal, administrative, and operational documents. The company was formerly known as Fourth Dimension Solutions Limited and changed its name to GVP Infotech Limited in July 2023. GVP Infotech Limited was incorporated in 2011 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 100.85,
+  "market_cap_cr": 98.09,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 5.21,
-  "dividend_yield_pct": 3.5587,
+  "dividend_yield_pct": 3.6496,
   "shares_outstanding_cr": 18.2644,
   "fifty_two_week_high": 9.56,
-  "fifty_two_week_low": 5.22,
+  "fifty_two_week_low": 5.08,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-23T22:01:00.019136",
-  "provider_reported_pb_ratio": 1.05,
-  "statements_retrieved_at": "2026-12-23T22:01:00.019136",
+  "retrieval_time": "2026-12-24T20:42:47.581864",
+  "provider_reported_pb_ratio": 1.02,
+  "statements_retrieved_at": "2026-12-24T20:42:47.581864",
   "retained_fields": []
 }
