@@ -6,7 +6,7 @@
   "business_summary": "The Indian Wood Products Company Limited engages in the manufacture and trading of Katha in India. It offers cutch and catechins products, as well as processed Gambier. The company also trades in spices. The Indian Wood Products Company Limited was incorporated in 1919 and is based in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 207.66,
-  "pe_ratio": 42.16,
+  "pe_ratio": 42.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 57.46,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:31:15.040274",
+  "retrieval_time": "2026-12-25T22:12:55.434003",
   "provider_reported_pb_ratio": 0.56,
-  "statements_retrieved_at": "2026-12-25T20:31:15.040274",
+  "statements_retrieved_at": "2026-12-25T22:12:55.434003",
   "retained_fields": []
 }

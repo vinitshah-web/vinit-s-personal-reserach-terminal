@@ -6,7 +6,7 @@
   "business_summary": "LKP Securities Limited engages in the securities broking business in India. The company offers equity, derivatives, commodity, and currency broking services; investment advisory and research services; and distribution of mutual funds and other financial products. It also provides margin trading facility and depository services. The company was founded in 1948 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 109.79,
-  "pe_ratio": 18.43,
+  "pe_ratio": 18.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 15.35,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:35:37.173555",
+  "retrieval_time": "2026-12-25T22:19:18.079750",
   "provider_reported_pb_ratio": 0.86,
-  "statements_retrieved_at": "2026-12-25T20:35:37.173555",
+  "statements_retrieved_at": "2026-12-25T22:19:18.079750",
   "retained_fields": []
 }

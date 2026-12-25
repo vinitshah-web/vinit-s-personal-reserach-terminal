@@ -6,7 +6,7 @@
   "business_summary": "Narmada Agrobase Limited manufactures and sells cotton seeds and cattle feeds in India. The company offers cotton seed meal, bleached cotton linters, gwar korma, maize meal, multi grain meal, maize oil cakes, cotton seed oil cakes, cotton linters, poultry feeds, mesh and pellet cattle feed, compound cattle feed, and delinted cotton seeds. Its products are used for fertilizers and animal feed, as well as various industries, including furniture, paper, yarns, absorbent cotton, etc. under the Churma, and Gaay Chhaap Narmada Pashu Aahar brands. The company was incorporated in 2013 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
   "market_cap_cr": 53.57,
-  "pe_ratio": 16.81,
+  "pe_ratio": 20.17,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 7.57,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:40:28.871464",
+  "retrieval_time": "2026-12-25T22:26:24.041576",
   "provider_reported_pb_ratio": 0.93,
-  "statements_retrieved_at": "2026-12-25T20:40:28.871464",
+  "statements_retrieved_at": "2026-12-25T22:26:24.041576",
   "retained_fields": []
 }

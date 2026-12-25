@@ -6,7 +6,7 @@
   "business_summary": "BF Investment Limited engages in investment and financing businesses in India. BF Investment Limited was incorporated in 2009 and is based in Pune, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1534.2,
-  "pe_ratio": 3.88,
+  "pe_ratio": 3.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2531.49,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:14:21.919095",
+  "retrieval_time": "2026-12-25T21:48:29.673007",
   "provider_reported_pb_ratio": 0.16,
-  "statements_retrieved_at": "2026-12-25T20:14:21.919095",
+  "statements_retrieved_at": "2026-12-25T21:48:29.673007",
   "retained_fields": []
 }

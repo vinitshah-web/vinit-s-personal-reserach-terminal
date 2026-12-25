@@ -6,7 +6,7 @@
   "business_summary": "Transcorp International Limited engages in the foreign exchange and remittance business in India. It provides foreign exchange services, such as buy and sell currency, foreign currency travel card, outward remittance, international money transfer for overseas education and family maintenance, and emigration; and domestic money transfer, mobile and DTH recharge, Aadhaar enabled payment system, bill payment, and Indo-Nepal money transfer services. The company also offers travel, motor, commercial vehicle, and health insurance; prepaid card and wallets; student loans; and ticketing, vehicle rentals, tours, and hotel services, as well as rents properties. In addition, it provides hotels, flights, cars, buses, trains, and international tour booking services. Transcorp International Limited was incorporated in 1994 and is headquartered in Jaipur, India.",
   "business_summary_reason": null,
   "market_cap_cr": 64.96,
-  "pe_ratio": 7.8,
+  "pe_ratio": 7.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 23.29,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:57:58.413037",
+  "retrieval_time": "2026-12-25T22:52:04.598986",
   "provider_reported_pb_ratio": 0.87,
-  "statements_retrieved_at": "2026-12-25T20:57:58.413037",
+  "statements_retrieved_at": "2026-12-25T22:52:04.598986",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "Addi Industries Limited, together with its subsidiary, Aum Texfab Private Limited, manufactures, markets, sells, and exports knitwear fabrics and readymade garments in India. The company was incorporated in 1980 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
   "market_cap_cr": 71.82,
-  "pe_ratio": 42.1,
+  "pe_ratio": 41.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 79.21,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:08:34.804921",
+  "retrieval_time": "2026-12-25T21:40:02.976947",
   "provider_reported_pb_ratio": 0.84,
-  "statements_retrieved_at": "2026-12-25T20:08:34.804921",
+  "statements_retrieved_at": "2026-12-25T21:40:02.976947",
   "retained_fields": []
 }

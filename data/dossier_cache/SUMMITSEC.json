@@ -6,7 +6,7 @@
   "business_summary": "Summit Securities Limited, a non-banking financial company, engages in investment and financial activities. The investments of the firm are typically long term in nature and predominantly in the equity markets. The firm typically invests in companies in real estate sector. Summit Securities Limited was formerly known as RPG Itochu Finance Limited. The company was incorporated on January 30, 1997 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": 1429.76,
-  "pe_ratio": 11.37,
+  "pe_ratio": 11.3,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 7168.39,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:55:00.992776",
+  "retrieval_time": "2026-12-25T22:47:43.179198",
   "provider_reported_pb_ratio": 0.18,
-  "statements_retrieved_at": "2026-12-25T20:55:00.992776",
+  "statements_retrieved_at": "2026-12-25T22:47:43.179198",
   "retained_fields": []
 }

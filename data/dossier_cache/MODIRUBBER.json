@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:38:48.357161",
+  "retrieval_time": "2026-12-25T22:23:55.543978",
   "provider_reported_pb_ratio": 0.39,
-  "statements_retrieved_at": "2026-12-25T20:38:48.357161",
-  "previous_retrieval_time": "2026-12-24T22:12:40.773467",
+  "statements_retrieved_at": "2026-12-25T22:23:55.543978",
+  "previous_retrieval_time": "2026-12-25T20:38:48.357161",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

@@ -6,7 +6,7 @@
   "business_summary": "Siemens Energy India Limited engages in energy business. The company offers air insulated and gas insulated switchgears, bushings, instrument transformers and coils, power transformers, reactors, and traction transformers; gas turbines and steam turbines; hydrogen-powered hybrid power plants; and power generators. It also provides engineering procurement and construction services for projects; operation and maintenance; modernization and upgradation; plant flexibilization; control and digitalization services; and professional consulting. Siemens Energy India Limited was founded in 1922 and is based in Mumbai, India. Siemens Energy India Limited operates as a subsidiary of Siemens Aktiengesellschaft.",
   "business_summary_reason": null,
   "market_cap_cr": 118239.13,
-  "pe_ratio": 66.39,
+  "pe_ratio": 66.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 167.72,
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:21:57.054518",
+  "retrieval_time": "2026-12-25T21:59:20.169179",
   "provider_reported_pb_ratio": 19.8,
-  "statements_retrieved_at": "2026-12-25T20:21:57.054518",
+  "statements_retrieved_at": "2026-12-25T21:59:20.169179",
   "retained_fields": []
 }

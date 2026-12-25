@@ -6,7 +6,7 @@
   "business_summary": "N.B.I. Industrial Finance Company Limited, a non-banking financial company, engages in the investing in shares, securities, and financial activities in India. The company was formerly known as The New Bank of India Limited and changed its name to N.B.I. Industrial Finance Company Limited in May 1951. N.B.I. Industrial Finance Company Limited was incorporated in 1936 and is based in Kolkata, India.",
   "business_summary_reason": null,
   "market_cap_cr": 533.94,
-  "pe_ratio": 37.85,
+  "pe_ratio": 37.88,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 8805.23,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:40:42.606512",
+  "retrieval_time": "2026-12-25T22:26:45.000529",
   "provider_reported_pb_ratio": 0.21,
-  "statements_retrieved_at": "2026-12-25T20:40:42.606512",
+  "statements_retrieved_at": "2026-12-25T22:26:45.000529",
   "retained_fields": []
 }

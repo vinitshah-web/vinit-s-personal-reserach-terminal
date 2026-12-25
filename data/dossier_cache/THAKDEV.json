@@ -6,7 +6,7 @@
   "business_summary": "Thakkers Developers Limited, together with its subsidiaries, operates as a real estate and construction company in India. It operates through Construction and Contract Related Activity, and Estate Dealing and Development Activity segments. The company is involved in various activities, such as plots/land development, commercial construction, residential, and agricultural. Thakkers Developers Limited was founded in 1962 and is based in Nashik, India.",
   "business_summary_reason": null,
   "market_cap_cr": 108.0,
-  "pe_ratio": 7.05,
+  "pe_ratio": 6.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 187.8,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:57:09.373286",
+  "retrieval_time": "2026-12-25T22:50:53.187768",
   "provider_reported_pb_ratio": 0.64,
-  "statements_retrieved_at": "2026-12-25T20:57:09.373286",
+  "statements_retrieved_at": "2026-12-25T22:50:53.187768",
   "retained_fields": []
 }

@@ -6,7 +6,7 @@
   "business_summary": "eMudhra Limited provides trust and enterprise solutions to individuals and organizations in India, North America, Europe, the Middle East, Africa, and the Asia Pacific. The company provides solutions such as emSigner paperless workflow, SecurePass identity and authentication management, Certinext certificate issuance and life cycle management; ID broker; data discovery and management platform; and emSign trust services. It serves corporate, retail, and private banking sectors. eMudhra Limited was incorporated in 2008 and is based in Bengaluru, India.",
   "business_summary_reason": null,
   "market_cap_cr": 4759.82,
-  "pe_ratio": 39.15,
+  "pe_ratio": 39.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 119.15,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T20:21:44.590330",
+  "retrieval_time": "2026-12-25T21:59:01.856559",
   "provider_reported_pb_ratio": 4.86,
-  "statements_retrieved_at": "2026-12-25T20:21:44.590330",
+  "statements_retrieved_at": "2026-12-25T21:59:01.856559",
   "retained_fields": []
 }
