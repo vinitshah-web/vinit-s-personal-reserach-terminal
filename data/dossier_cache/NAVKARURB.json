@@ -5,15 +5,15 @@
   "industry": "Building Materials",
   "business_summary": "Navkar Urbanstructure Limited engages in the construction and development of infrastructure projects in India. The company constructs drainage works, classrooms, sewage treatment plants and pumping stations, sewage and drinking water transmission pipelines, industrial and commercial projects, and residential bungalows, etc., as well as involved in the laying of 4G cable networking. It also provides ready-mix concrete and reinforced cement concrete pipes. The company was formerly known as Navkar Builders Limited and changed its name to Navkar Urbanstructure Limited in September 2021. Navkar Urbanstructure Limited was incorporated in 1992 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 95.38,
-  "pe_ratio": 12.14,
+  "market_cap_cr": 88.65,
+  "pe_ratio": 11.29,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1.43,
   "dividend_yield_pct": 0.5882,
   "shares_outstanding_cr": 112.209,
   "fifty_two_week_high": 1.95,
-  "fifty_two_week_low": 0.7,
+  "fifty_two_week_low": 0.68,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:26:38.977284",
-  "provider_reported_pb_ratio": 0.6,
-  "statements_retrieved_at": "2026-12-25T22:26:38.977284",
+  "retrieval_time": "2026-12-29T00:32:52.571705",
+  "provider_reported_pb_ratio": 0.55,
+  "statements_retrieved_at": "2026-12-29T00:32:52.571705",
   "retained_fields": []
 }

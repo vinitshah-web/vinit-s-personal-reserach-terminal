@@ -5,15 +5,15 @@
   "industry": "Real Estate - Development",
   "business_summary": "Art Nirman Limited engages in the real estate development and allied activities in India. The company is involved in the construction and development of residential, commercial, and plotting projects. It also engages in the construction and development of office spaces, showrooms, and shops. In addition, the company offers maintenance services. The company was formerly known as Vishnudhara Buildcon Private Limited and changed its name to Art Nirman Limited in October 2011. Art Nirman Limited was incorporated in 2011 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 89.17,
-  "pe_ratio": 70.06,
+  "market_cap_cr": 93.98,
+  "pe_ratio": 73.84,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.67,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.4956,
   "fifty_two_week_high": 54.84,
-  "fifty_two_week_low": 29.39,
+  "fifty_two_week_low": 29.0,
   "financial_statements": [
     {
       "period": "FY25 (2025)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:44:24.678987",
-  "provider_reported_pb_ratio": 2.44,
-  "statements_retrieved_at": "2026-12-25T21:44:24.678987",
+  "retrieval_time": "2026-12-29T00:02:41.277951",
+  "provider_reported_pb_ratio": 2.57,
+  "statements_retrieved_at": "2026-12-29T00:02:41.277951",
   "retained_fields": []
 }

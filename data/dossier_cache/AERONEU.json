@@ -5,14 +5,14 @@
   "industry": "Packaging & Containers",
   "business_summary": "Aeroflex Neu Limited manufactures and sells packaging solutions in India and internationally. The company operates in three business segments: Manufacturing of Fabrics & Woven Sacks, etc.; Consignment Stockist; and Financing Activities. It offers polypropylene (PP)/high density polyethylene (HDPE) woven fabrics and bags, biaxially oriented polypropylene (BOPP) laminated bags, flexible intermediate bulk containers (FIBCs), PP Woven ground cover, PP woven silt fence, HDPE/PP woven fabrics and sacks, and other flexible packaging products, as well as a range of technical textile products. The company also exports its products. It serves chemicals, pharmaceuticals, fertilizers, food products, textiles, cement, metals and agriculture industries. The company was formerly known as Sah Polymers and changed its name to Aeroflex Neu Limited in July 2025. The company was incorporated in 1992 and is based in Udaipur, India. Aeroflex Neu Limited is a subsidiary of Aeroflex Enterprises Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 310.12,
+  "market_cap_cr": 324.29,
   "pe_ratio": 260.58,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 37.8,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.0596,
-  "fifty_two_week_high": 105.5,
+  "fifty_two_week_high": 106.42,
   "fifty_two_week_low": 63.21,
   "financial_statements": [
     {
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:40:32.890363",
-  "provider_reported_pb_ratio": 2.68,
-  "statements_retrieved_at": "2026-12-25T21:40:32.890363",
-  "previous_retrieval_time": "2026-12-25T20:08:55.449590",
+  "retrieval_time": "2026-12-28T23:59:56.231985",
+  "provider_reported_pb_ratio": 2.8,
+  "statements_retrieved_at": "2026-12-28T23:59:56.231985",
+  "previous_retrieval_time": "2026-12-25T21:40:32.890363",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

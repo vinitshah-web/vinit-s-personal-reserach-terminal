@@ -5,8 +5,8 @@
   "industry": "Electronics & Computer Distribution",
   "business_summary": "Optiemus Infracom Limited, together with its subsidiaries, trades in mobile handset and mobile accessories in India and internationally. The company offers electronic products like mobile phones, hearables & wearables, telecom products, IOT devices, modules, PCBA, cameras, and other products, as well as trading and distribution of electronics goods and drones. It markets its products under Optisafe, Zen, Kult, and BlackBerry brand names. The company was formerly known as Akanksha Cellular Limited and changed its name to Optiemus Infracom Limited in June 2011. Optiemus Infracom Limited was incorporated in 1993 and is based in Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6481.16,
-  "pe_ratio": 82.53,
+  "market_cap_cr": 6434.73,
+  "pe_ratio": 81.93,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 103.06,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:30:00.295759",
-  "provider_reported_pb_ratio": 6.97,
-  "statements_retrieved_at": "2026-12-25T22:30:00.295759",
+  "retrieval_time": "2026-12-29T00:35:15.170855",
+  "provider_reported_pb_ratio": 6.92,
+  "statements_retrieved_at": "2026-12-29T00:35:15.170855",
   "retained_fields": []
 }

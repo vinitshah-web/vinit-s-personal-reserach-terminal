@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - General",
   "business_summary": "Symbiotec Pharmalab Limited develops, manufactures, and markets active pharmaceutical ingredients (APIs) in India. The company provides cortico-steroid and hormone (Steroid) APIs; nutraceuticals; and other services. The company was founded in 1995 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 11681.12,
-  "pe_ratio": 91.4,
+  "market_cap_cr": 11319.36,
+  "pe_ratio": 88.57,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 215.75,
@@ -78,13 +78,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:49:03.000971",
-  "provider_reported_pb_ratio": 8.43,
-  "statements_retrieved_at": "2026-12-25T22:49:03.000971",
-  "previous_retrieval_time": "2026-12-25T20:55:55.621861",
+  "retrieval_time": "2026-12-29T00:48:40.292685",
+  "provider_reported_pb_ratio": 8.17,
+  "statements_retrieved_at": "2026-12-29T00:48:40.292685",
+  "previous_retrieval_time": "2026-12-25T22:49:03.000971",
   "retained_fields": [
-    "market_cap_cr",
-    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

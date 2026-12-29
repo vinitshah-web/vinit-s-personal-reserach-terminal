@@ -5,13 +5,13 @@
   "industry": "Steel",
   "business_summary": "Vardhman Special Steels Limited engages in the manufacture and sale of billets, steel bars, and bright bars of various categories of special and alloy steels in India and internationally. Its customers include passenger vehicles, two wheelers, commercial vehicles, tractors, off-highway vehicles,and railways, as well as engineering, bearing, and allied industries. The company was founded in 1973 and is headquartered in Ludhiana, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4106.72,
-  "pe_ratio": 25.5,
+  "market_cap_cr": 4100.61,
+  "pe_ratio": 25.45,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 138.44,
   "dividend_yield_pct": 0.0,
-  "shares_outstanding_cr": 9.6686,
+  "shares_outstanding_cr": 9.6701,
   "fifty_two_week_high": 437.0,
   "fifty_two_week_low": 206.4,
   "financial_statements": [
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:56:32.699712",
-  "provider_reported_pb_ratio": 3.07,
-  "statements_retrieved_at": "2026-12-25T22:56:32.699712",
+  "retrieval_time": "2026-12-29T00:54:10.194000",
+  "provider_reported_pb_ratio": 3.06,
+  "statements_retrieved_at": "2026-12-29T00:54:10.194000",
   "retained_fields": []
 }

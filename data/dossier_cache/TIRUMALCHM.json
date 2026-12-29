@@ -5,7 +5,7 @@
   "industry": "Specialty Chemicals",
   "business_summary": "Thirumalai Chemicals Limited, together with its subsidiaries, manufactures and sells organic chemicals in India and internationally. The company offers phthalic anhydride, diethyl phthalate, malic acid, fumaric acid, and fine chemicals. It serves the food and beverages, pharmaceuticals, animal nutrition, fragrances, cosmetics, resins, industrial formulations, plastics, and paints industries. The company was founded in 1944 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1175.15,
+  "market_cap_cr": 1117.64,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 12.0553,
   "fifty_two_week_high": 242.0,
-  "fifty_two_week_low": 96.4,
+  "fifty_two_week_low": 92.13,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:51:28.492987",
-  "provider_reported_pb_ratio": 0.77,
-  "statements_retrieved_at": "2026-12-25T22:51:28.492987",
+  "retrieval_time": "2026-12-29T00:50:25.031342",
+  "provider_reported_pb_ratio": 0.73,
+  "statements_retrieved_at": "2026-12-29T00:50:25.031342",
   "retained_fields": []
 }

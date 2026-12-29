@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Davangere Sugar Company Limited manufactures and sells sugar and molasses primarily in India. The company operates through four segments: Sugar, Co-Generation, Aviation, and Distillery. It engages in the co-generation of electricity related activities with a capacity of 24.45 megawatts. The company is also involved in the production of ethanol products, as well as aviation related business that consists of a fleet of helicopters. Davangere Sugar Company Limited was incorporated in 1970 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 281.52,
-  "pe_ratio": 33.2,
+  "market_cap_cr": 273.04,
+  "pe_ratio": 32.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.17,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:54:47.835168",
-  "provider_reported_pb_ratio": 0.4,
-  "statements_retrieved_at": "2026-12-25T21:54:47.835168",
+  "retrieval_time": "2026-12-29T00:10:11.264390",
+  "provider_reported_pb_ratio": 0.39,
+  "statements_retrieved_at": "2026-12-29T00:10:11.264390",
   "retained_fields": []
 }

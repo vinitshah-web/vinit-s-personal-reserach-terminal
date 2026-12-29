@@ -5,14 +5,14 @@
   "industry": "Paper & Paper Products",
   "business_summary": "Shrenik Limited engages in processing and trading of paper, pulp, and paperboard products in India. Shrenik Limited was incorporated in 2012 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14.08,
-  "pe_ratio": 11.5,
+  "market_cap_cr": 13.46,
+  "pe_ratio": 11.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -5.35,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 61.2,
-  "fifty_two_week_high": 0.51,
+  "fifty_two_week_high": 0.5,
   "fifty_two_week_low": 0.19,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:43:30.839244",
+  "retrieval_time": "2026-12-29T00:44:42.362716",
   "provider_reported_pb_ratio": -0.04,
-  "statements_retrieved_at": "2026-12-25T22:43:30.839244",
+  "statements_retrieved_at": "2026-12-29T00:44:42.362716",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Sadbhav Engineering Limited engages in the engineering, procurement, construction, and infrastructure development projects business in India. It undertakes infrastructure facilities in areas of canals, irrigations projects, roads, bridge, mining activities on contract basis, dams that includes civil, electrical and mechanical contractor, designer and engineers, structural contractor, earthwork contractor for repairing, reconstruction, renovation, demolitions and construction. The company also undertakes roads and highway development projects; and establishes, maintains, operates, leases, and transfers infrastructure facilities on BOT, BOLT, and BOOT basis. In addition, it engages in the maintenance of infrastructure projects and related consulting and advisory services. Sadbhav Engineering Limited was incorporated in 1988 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 103.11,
-  "pe_ratio": 2.0,
+  "market_cap_cr": 100.88,
+  "pe_ratio": 1.96,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -3.94,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 17.1571,
-  "fifty_two_week_high": 12.18,
-  "fifty_two_week_low": 5.9,
+  "fifty_two_week_high": 11.79,
+  "fifty_two_week_low": 5.85,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:39:02.713678",
-  "provider_reported_pb_ratio": -1.52,
-  "statements_retrieved_at": "2026-12-25T22:39:02.713678",
+  "retrieval_time": "2026-12-29T00:41:37.189390",
+  "provider_reported_pb_ratio": -1.49,
+  "statements_retrieved_at": "2026-12-29T00:41:37.189390",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Entertainment",
   "business_summary": "Tips Films Limited engages in the production and distribution of films, web-series, and related content in India and internationally. The company was incorporated in 2009 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 159.02,
+  "market_cap_cr": 160.66,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:51:25.860000",
-  "provider_reported_pb_ratio": 20436.11,
-  "statements_retrieved_at": "2026-12-25T22:51:25.860000",
+  "retrieval_time": "2026-12-29T00:50:23.003390",
+  "provider_reported_pb_ratio": 20647.22,
+  "statements_retrieved_at": "2026-12-29T00:50:23.003390",
   "retained_fields": []
 }

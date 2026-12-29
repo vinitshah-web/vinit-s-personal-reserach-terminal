@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Lexus Granito (India) Limited engages in the manufacturing, trading, and marketing of vitrified ceramic tiles and wall tiles in the domestic and international market in India and internationally. The company offers wall tiles, floor, and decorative elevation tiles. It serves homeowners and commercial facilities. The company also exports its products. Lexus Granito (India) Limited was founded in 2007 and is based in Rajkot, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 13.83,
-  "pe_ratio": 8.15,
+  "market_cap_cr": 13.04,
+  "pe_ratio": 7.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 5.62,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:18:33.671754",
-  "provider_reported_pb_ratio": 1.22,
-  "statements_retrieved_at": "2026-12-25T22:18:33.671754",
+  "retrieval_time": "2026-12-29T00:27:06.065091",
+  "provider_reported_pb_ratio": 1.15,
+  "statements_retrieved_at": "2026-12-29T00:27:06.065091",
   "retained_fields": []
 }

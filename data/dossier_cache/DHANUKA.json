@@ -5,8 +5,8 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Dhanuka Agritech Limited operates as an agro-chemical company in India. The company offers herbicides, insecticides, fungicides, and plant growth regulators in various forms, such as liquid, dust, powder, and granules. It also provides biological and efficacy enhancers. Dhanuka Agritech Limited was founded in 1980 and is headquartered in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3727.64,
-  "pe_ratio": 13.26,
+  "market_cap_cr": 3710.48,
+  "pe_ratio": 13.37,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 390.9,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:55:58.968300",
-  "provider_reported_pb_ratio": 2.14,
-  "statements_retrieved_at": "2026-12-25T21:55:58.968300",
+  "retrieval_time": "2026-12-29T00:11:02.677340",
+  "provider_reported_pb_ratio": 2.13,
+  "statements_retrieved_at": "2026-12-29T00:11:02.677340",
   "retained_fields": []
 }

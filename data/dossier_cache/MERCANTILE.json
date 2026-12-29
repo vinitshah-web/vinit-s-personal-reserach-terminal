@@ -5,15 +5,15 @@
   "industry": "Real Estate Services",
   "business_summary": "Mercantile Ventures Limited provides security services in India. It operates through Rent and Maintenance of Immovable Properties; Manpower Services; and Investment Activities segments. The company acquires immovable properties for letting out on lease or mounting them for resale; and leases and maintains immovable properties. It also offers facility management, manpower supply, and security services. The company was formerly known as MCC Finance Limited and changed its name to Mercantile Ventures Limited in March 2013. Mercantile Ventures Limited was incorporated in 1985 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 224.14,
-  "pe_ratio": 44.44,
+  "market_cap_cr": 225.94,
+  "pe_ratio": 44.8,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 25.94,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 11.2071,
   "fifty_two_week_high": 29.37,
-  "fifty_two_week_low": 19.65,
+  "fifty_two_week_low": 19.63,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:22:35.968448",
-  "provider_reported_pb_ratio": 0.77,
-  "statements_retrieved_at": "2026-12-25T22:22:35.968448",
+  "retrieval_time": "2026-12-29T00:30:01.064622",
+  "provider_reported_pb_ratio": 0.78,
+  "statements_retrieved_at": "2026-12-29T00:30:01.064622",
   "retained_fields": []
 }

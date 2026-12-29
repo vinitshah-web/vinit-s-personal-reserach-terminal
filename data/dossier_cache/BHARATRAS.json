@@ -5,14 +5,14 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Bharat Rasayan Limited engages in the manufacture and sale of technical grade pesticides and chemical intermediates in India. It offers insecticides, herbicides, fungicides, and intermediates. The company also exports its products through multinational agrochemical companies and other traders. Bharat Rasayan Limited was incorporated in 1989 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1519.91,
-  "pe_ratio": 5.9,
+  "market_cap_cr": 1538.03,
+  "pe_ratio": 5.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 801.53,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.6621,
-  "fifty_two_week_high": 2424.0,
+  "fifty_two_week_high": 2310.0,
   "fifty_two_week_low": 790.25,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:48:46.574400",
-  "provider_reported_pb_ratio": 1.14,
-  "statements_retrieved_at": "2026-12-25T21:48:46.574400",
+  "retrieval_time": "2026-12-29T00:05:50.991409",
+  "provider_reported_pb_ratio": 1.15,
+  "statements_retrieved_at": "2026-12-29T00:05:50.991409",
   "retained_fields": []
 }

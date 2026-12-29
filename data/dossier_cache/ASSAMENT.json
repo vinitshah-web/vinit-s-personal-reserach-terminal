@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Assam Entrade Limited operates as a non-banking financial company in India. The company trades in shares and securities, mutual fund units, debentures, and bonds; offers loans and advances; and develops integrated residential townships. It is also involved in the real estate activities, as well as acts as a real estate agent. The company serves body corporates, individuals, and other entities. Assam Entrade Limited was founded in 1985 and is based in Kanpur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 113.02,
-  "pe_ratio": 84.32,
+  "market_cap_cr": 112.3,
+  "pe_ratio": 83.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 465.62,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:45:05.018733",
-  "provider_reported_pb_ratio": 1.69,
-  "statements_retrieved_at": "2026-12-25T21:45:05.018733",
+  "retrieval_time": "2026-12-29T00:03:11.523334",
+  "provider_reported_pb_ratio": 1.68,
+  "statements_retrieved_at": "2026-12-29T00:03:11.523334",
   "retained_fields": []
 }

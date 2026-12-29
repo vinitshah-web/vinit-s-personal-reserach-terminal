@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Alpa Laboratories Limited engages in the manufacture and sale of drugs and chemicals in India. It offers ethical, generic, and over the counter medicines. The company provides tablets, capsules, injections, syrups, ointments, creams, eye drops, and other dosage forms for human and veterinary healthcare, as well as aquaculture products, including probiotics, deodorizer, minerals, feed supplements, and disinfectant. The company was founded in 1967 and is based in Indore, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 101.79,
-  "pe_ratio": 62.83,
+  "market_cap_cr": 111.39,
+  "pe_ratio": 67.87,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 85.64,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T21:42:04.747147",
-  "provider_reported_pb_ratio": 0.56,
-  "statements_retrieved_at": "2026-12-25T21:42:04.747147",
+  "retrieval_time": "2026-12-29T00:01:01.177733",
+  "provider_reported_pb_ratio": 0.62,
+  "statements_retrieved_at": "2026-12-29T00:01:01.177733",
   "retained_fields": []
 }

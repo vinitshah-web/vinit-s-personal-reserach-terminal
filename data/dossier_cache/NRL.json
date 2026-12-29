@@ -5,8 +5,8 @@
   "industry": "Waste Management",
   "business_summary": "Nupur Recyclers Limited engages in the import, processing, and trading of ferrous and non-ferrous metals in India. The company imports metal scrap, such as shredded zinc scrap and brass, zinc die cast scrap, Zurik scrap, and aluminium zorba grades. It is also involved in the manufacture and trade of metals. Nupur Recyclers Limited was incorporated in 2019 and is based in Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1424.27,
-  "pe_ratio": 66.95,
+  "market_cap_cr": 1430.56,
+  "pe_ratio": 67.25,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 21.43,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-25T22:28:50.394230",
-  "provider_reported_pb_ratio": 9.62,
-  "statements_retrieved_at": "2026-12-25T22:28:50.394230",
+  "retrieval_time": "2026-12-29T00:34:25.819266",
+  "provider_reported_pb_ratio": 9.66,
+  "statements_retrieved_at": "2026-12-29T00:34:25.819266",
   "retained_fields": []
 }
