@@ -5,8 +5,8 @@
   "industry": "Capital Markets",
   "business_summary": "Algoquant Fintech Limited engages in the trading of financial instruments in India. The company was formerly known as Hindustan Everest Tools Limited and changed its name to Algoquant Fintech Limited in November 2021. The company was incorporated in 1962 and is based in New Delhi, India. Algoquant Fintech Limited is a subsidiary of Algoquant Financial LLP.",
   "business_summary_reason": null,
-  "market_cap_cr": 1951.09,
-  "pe_ratio": 43.11,
+  "market_cap_cr": 1906.11,
+  "pe_ratio": 42.12,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 5.6,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:00:48.964749",
-  "provider_reported_pb_ratio": 12.4,
-  "statements_retrieved_at": "2026-12-29T00:00:48.964749",
+  "retrieval_time": "2026-12-29T21:36:43.411662",
+  "provider_reported_pb_ratio": 12.11,
+  "statements_retrieved_at": "2026-12-29T21:36:43.411662",
   "retained_fields": []
 }

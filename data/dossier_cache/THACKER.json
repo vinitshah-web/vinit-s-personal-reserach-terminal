@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "Thacker and Company Limited trades in scanners and related products in India. It operates through Investment & Finance; Business Centre; and Trading Business segments. The company also engages in real estate activities with owned or leased properties. In addition, it provides investment and financing services. Thacker and Company Limited was incorporated in 1878 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 108.76,
-  "pe_ratio": 5.47,
+  "market_cap_cr": 107.68,
+  "pe_ratio": 5.42,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 1764.02,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:49:58.823702",
-  "provider_reported_pb_ratio": 0.57,
-  "statements_retrieved_at": "2026-12-29T00:49:58.823702",
+  "retrieval_time": "2026-12-29T22:32:14.853189",
+  "provider_reported_pb_ratio": 0.56,
+  "statements_retrieved_at": "2026-12-29T22:32:14.853189",
   "retained_fields": []
 }

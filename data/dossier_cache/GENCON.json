@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Generic Engineering Construction and Projects Limited engages in the construction of commercial, residential, industrial, health and leisure, and institutional buildings in India. The company offers architectural, structural, electrical, mechanical, HVAC, plumbing and sewage, fire protection services, building management systems, infrastructure works, procurement services, project management, and construction services. It also provides general contracting services, including core and shell construction, such as civil and structural works; internal and external finishes; roads and landscaping infrastructure; electrical, plumbing, sanitary, fire fighting, and alarm systems; and specialized services. In addition, the company offers project management consulting services. It serves renewable energy, industrial, residential, residential-high rise, commercial spaces, health and leisure, educational institutes, special projects, MEP and HVAC, government infrastructures, steel structures, pre-cast in-situ, and interior project sectors. Generic Engineering Construction and Projects Limited is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 87.87,
-  "pe_ratio": 19.77,
+  "market_cap_cr": 79.1,
+  "pe_ratio": 17.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 52.5,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.6986,
   "fifty_two_week_high": 59.96,
-  "fifty_two_week_low": 15.42,
+  "fifty_two_week_low": 13.88,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:15:44.875925",
-  "provider_reported_pb_ratio": 0.29,
-  "statements_retrieved_at": "2026-12-29T00:15:44.875925",
+  "retrieval_time": "2026-12-29T21:53:34.649382",
+  "provider_reported_pb_ratio": 0.26,
+  "statements_retrieved_at": "2026-12-29T21:53:34.649382",
   "retained_fields": []
 }

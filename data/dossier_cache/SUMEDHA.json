@@ -5,15 +5,15 @@
   "industry": "Capital Markets",
   "business_summary": "Sumedha Fiscal Services Limited provides investment banking services in India. The company offers merchant banking, debt syndication, financial restructuring, stressed assets resolution, merger and takeover, equity placement, techno-economic viability study, lenders independent engineers report, employee stock option plans advisory, and corporate consulting services, as well as public issues of equities and debt. It also provides capital market services, such as corporate advisory, private placement, delisting and buyback, initial public offer, and valuation; and wealth management services comprising distribution of mutual funds, as well as a digital platform for mutual fund transactions. In addition, the company offers various fee-based services consisting of fund mobilization through debt, quasi equity, and structured hybrid instruments. It serves public and private corporates. The company was incorporated in 1989 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 28.9,
-  "pe_ratio": 24.96,
+  "market_cap_cr": 29.18,
+  "pe_ratio": 25.2,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 88.54,
-  "dividend_yield_pct": 2.7137,
+  "dividend_yield_pct": 2.7632,
   "shares_outstanding_cr": 0.7984,
   "fifty_two_week_high": 48.1,
-  "fifty_two_week_low": 36.01,
+  "fifty_two_week_low": 36.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:47:38.873170",
+  "retrieval_time": "2026-12-29T22:29:38.384157",
   "provider_reported_pb_ratio": 0.41,
-  "statements_retrieved_at": "2026-12-29T00:47:38.873170",
+  "statements_retrieved_at": "2026-12-29T22:29:38.384157",
   "retained_fields": []
 }

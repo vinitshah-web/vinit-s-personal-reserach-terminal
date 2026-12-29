@@ -5,8 +5,8 @@
   "industry": "Confectioners",
   "business_summary": "Avadh Sugar & Energy Limited manufactures and sells sugar and its by-products in India. The company operates through Sugar, Distillery, Co-generation, and Others segments. It offers molasses, bagasse, and press-mud products. In addition, the company provides industrial spirits, including ethanol and fusel oils. Further, the company is involved in generation and transmission of power, as well as trading of petroleum products. Avadh Sugar & Energy Limited was incorporated in 2015 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1593.97,
-  "pe_ratio": 19.3,
+  "market_cap_cr": 1596.47,
+  "pe_ratio": 19.33,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 559.1,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:03:45.183374",
-  "provider_reported_pb_ratio": 1.42,
-  "statements_retrieved_at": "2026-12-29T00:03:45.183374",
+  "retrieval_time": "2026-12-29T21:39:59.323042",
+  "provider_reported_pb_ratio": 1.43,
+  "statements_retrieved_at": "2026-12-29T21:39:59.323042",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Akash Infra-Projects Limited engages in the civil construction business in India. The company undertakes various government contracts for the construction, resurfacing, widening, and repair of roads and bridges. It also constructs and develops commercial complex, hotels, and hospitals, as well as trades in lubricants. The company was incorporated in 1999 and is based in Gandhinagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 38.01,
-  "pe_ratio": 18.94,
+  "market_cap_cr": 38.21,
+  "pe_ratio": 19.04,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 52.02,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:00:34.979225",
-  "provider_reported_pb_ratio": 0.43,
-  "statements_retrieved_at": "2026-12-29T00:00:34.979225",
+  "retrieval_time": "2026-12-29T21:36:26.520188",
+  "provider_reported_pb_ratio": 0.44,
+  "statements_retrieved_at": "2026-12-29T21:36:26.520188",
   "retained_fields": []
 }

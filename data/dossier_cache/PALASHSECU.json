@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "Palash Securities Limited, an investment company, engages in the food processing business in India and internationally. It operates through two segments, Investing business and Food Processing Business. The company offers canned fruits, vegetables, and food products, such as jams, squashes, crushes, vegetable sauces, juices, and breakfast cereals, as well as tomato ketchup, pasta, and vermicelli under the Morton brand name. It also invests in and deals in shares and securities; and immovable properties. The company was incorporated in 2015 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 77.33,
-  "pe_ratio": 4.41,
+  "market_cap_cr": 78.42,
+  "pe_ratio": 4.47,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 483.62,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:35:50.833042",
+  "retrieval_time": "2026-12-29T22:16:20.896010",
   "provider_reported_pb_ratio": 0.16,
-  "statements_retrieved_at": "2026-12-29T00:35:50.833042",
+  "statements_retrieved_at": "2026-12-29T22:16:20.896010",
   "retained_fields": []
 }

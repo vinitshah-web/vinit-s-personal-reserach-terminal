@@ -5,14 +5,14 @@
   "industry": "Confectioners",
   "business_summary": "Prudential Sugar Corporation Ltd. engages in trading of sugar and allied products in India. The company was incorporated in 1990 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 40.77,
-  "pe_ratio": 7.1,
+  "market_cap_cr": 40.44,
+  "pe_ratio": 7.04,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": null,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.2252,
-  "fifty_two_week_high": 22.79,
+  "fifty_two_week_high": 22.41,
   "fifty_two_week_low": 11.26,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:38:27.964585",
+  "retrieval_time": "2026-12-29T22:19:17.955610",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-29T00:38:27.964585",
+  "statements_retrieved_at": "2026-12-29T22:19:17.955610",
   "retained_fields": []
 }

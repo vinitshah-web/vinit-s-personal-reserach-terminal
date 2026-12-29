@@ -5,15 +5,15 @@
   "industry": "Household & Personal Products",
   "business_summary": "Procter & Gamble Hygiene and Health Care Limited manufactures and sells branded packaged fast-moving consumer goods in the feminine care and healthcare businesses in India and internationally. It operates through Health care Products and Hygiene Products segments. The company offers health care products, including ointments and creams, cough drops, and tablets; and hygiene products, such as feminine hygiene and other skin care hygiene products, as well as feminine care pads. It also provides baby care products comprising nappies, pants, and baby wipes; grooming products; laundry products; hair care products; home, personal and skin care, and oral products. The company sells its products under the Vicks, Whisper, Pampers, Ariel, Tide, Gillette, Head & Shoulders, Herbal Essences, Pantene, Ambi Pur, Oral-B, Olay, and Old Spice brands through mass merchandisers, as well as grocery, membership club, drug, department, and high frequency stores. The company was incorporated in 1964 and is based in Mumbai, India. Procter & Gamble Hygiene and Health Care Limited operates as a subsidiary of The Procter & Gamble Company.",
   "business_summary_reason": null,
-  "market_cap_cr": 21346.18,
-  "pe_ratio": 27.48,
+  "market_cap_cr": 21351.05,
+  "pe_ratio": 27.49,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 272.35,
-  "dividend_yield_pct": 0.9064,
+  "dividend_yield_pct": 0.9124,
   "shares_outstanding_cr": 3.2461,
-  "fifty_two_week_high": 13156.0,
-  "fifty_two_week_low": 6570.0,
+  "fifty_two_week_high": 13143.0,
+  "fifty_two_week_low": 6550.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:36:45.054025",
+  "retrieval_time": "2026-12-29T22:17:21.945525",
   "provider_reported_pb_ratio": 24.15,
-  "statements_retrieved_at": "2026-12-29T00:36:45.054025",
+  "statements_retrieved_at": "2026-12-29T22:17:21.945525",
   "retained_fields": []
 }

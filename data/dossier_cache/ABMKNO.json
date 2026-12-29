@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "ABM Knowledgeware Limited, together with its subsidiaries, provides e-governance information security, technology-enabled applications through cloud services, and other software services in India. It also provides cloud-based security-as-a-service solutions that enable mobile and remote workforces to securely access corporate applications, email, and web resources from any device, over any network, and from any location. ABM Knowledgeware Limited was incorporated in 1993 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 300.03,
-  "pe_ratio": 34.8,
+  "market_cap_cr": 297.21,
+  "pe_ratio": 34.48,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 121.05,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-28T23:59:04.661739",
-  "provider_reported_pb_ratio": 1.24,
-  "statements_retrieved_at": "2026-12-28T23:59:04.661739",
+  "retrieval_time": "2026-12-29T21:34:43.975042",
+  "provider_reported_pb_ratio": 1.23,
+  "statements_retrieved_at": "2026-12-29T21:34:43.975042",
   "retained_fields": []
 }

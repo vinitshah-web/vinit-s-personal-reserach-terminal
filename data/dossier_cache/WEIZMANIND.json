@@ -5,14 +5,14 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Weizmann Limited engages in the textile processing business in India and Africa. It offers cotton voiles, pracales, and african prints. The company was formerly known as Weizmann Industries Ltd and changed its name to Weizmann Limited in 1994. Weizmann Limited was incorporated in 1985 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 91.74,
-  "pe_ratio": 18.86,
+  "market_cap_cr": 94.08,
+  "pe_ratio": 19.34,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 43.28,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.5494,
-  "fifty_two_week_high": 99.97,
+  "fifty_two_week_high": 99.5,
   "fifty_two_week_low": 58.9,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:54:27.919624",
-  "provider_reported_pb_ratio": 1.37,
-  "statements_retrieved_at": "2026-12-29T00:54:27.919624",
+  "retrieval_time": "2026-12-29T22:37:20.389321",
+  "provider_reported_pb_ratio": 1.4,
+  "statements_retrieved_at": "2026-12-29T22:37:20.389321",
   "retained_fields": []
 }

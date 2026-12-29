@@ -6,14 +6,14 @@
   "business_summary": null,
   "business_summary_reason": "The secondary provider returned no company overview.",
   "market_cap_cr": 1195.16,
-  "pe_ratio": 15.9,
+  "pe_ratio": 21.52,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 117.88,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.4801,
   "fifty_two_week_high": 371.9,
-  "fifty_two_week_low": 129.0,
+  "fifty_two_week_low": 128.05,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:15:54.605213",
+  "retrieval_time": "2026-12-29T21:53:45.626843",
   "provider_reported_pb_ratio": 4.09,
-  "statements_retrieved_at": "2026-12-29T00:15:54.605213",
+  "statements_retrieved_at": "2026-12-29T21:53:45.626843",
   "retained_fields": []
 }

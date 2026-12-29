@@ -5,8 +5,8 @@
   "industry": "Agricultural Inputs",
   "business_summary": "Kaveri Seed Company Limited engages in the research, production, processing, and marketing of hybrid seeds in India. The company operates through three segments: Seeds, Micronutrients, and Vegetables. Its product portfolio includes seeds for various field crops, such as maize, paddy, cotton, sunflower, mustard, sorghum, pulses, bajra, and wheat; and vegetables, including tomatoes, okra, chilies, watermelon, gourds, and brinjal. The company also engages in the sale of micronutrients, as well as exports its products. It serves farmers, retailers, and distributors. The company was founded in 1976 and is headquartered in Secunderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4022.79,
-  "pe_ratio": 15.98,
+  "market_cap_cr": 3972.26,
+  "pe_ratio": 15.78,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 397.04,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:26:22.842757",
-  "provider_reported_pb_ratio": 1.99,
-  "statements_retrieved_at": "2026-12-29T00:26:22.842757",
+  "retrieval_time": "2026-12-29T22:05:33.617999",
+  "provider_reported_pb_ratio": 1.96,
+  "statements_retrieved_at": "2026-12-29T22:05:33.617999",
   "retained_fields": []
 }

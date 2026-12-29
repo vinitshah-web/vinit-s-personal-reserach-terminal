@@ -5,15 +5,15 @@
   "industry": "Mortgage Finance",
   "business_summary": "India Shelter Finance Corporation Limited operates as a housing finance company in India. The company offers home, purchase and construction, and home renovation loans, as well as loans against property. It also provides secured retail home and home equity loans. The company was formerly known as Satyaprakash Housing Finance India Limited and changed its name to India Shelter Finance Corporation Limited in March 2010. India Shelter Finance Corporation Limited was incorporated in 1998 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 5870.47,
-  "pe_ratio": 10.79,
+  "market_cap_cr": 5780.8,
+  "pe_ratio": 10.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 311.99,
-  "dividend_yield_pct": 1.7963,
+  "dividend_yield_pct": 1.8629,
   "shares_outstanding_cr": 10.936,
   "fifty_two_week_high": 858.0,
-  "fifty_two_week_low": 533.85,
+  "fifty_two_week_low": 527.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:21:29.930272",
-  "provider_reported_pb_ratio": 1.72,
-  "statements_retrieved_at": "2026-12-29T00:21:29.930272",
+  "retrieval_time": "2026-12-29T21:59:59.569347",
+  "provider_reported_pb_ratio": 1.69,
+  "statements_retrieved_at": "2026-12-29T21:59:59.569347",
   "retained_fields": []
 }

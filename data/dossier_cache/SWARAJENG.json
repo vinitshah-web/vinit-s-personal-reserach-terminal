@@ -5,8 +5,8 @@
   "industry": "Farm & Heavy Construction Machinery",
   "business_summary": "Swaraj Engines Limited manufactures and sells diesel engines and its components, hi-tech engine components, and spare parts for tractor application in India. The company was incorporated in 1985 and is based in Mohali, India. Swaraj Engines Limited is a subsidiary of Mahindra & Mahindra Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 4242.73,
-  "pe_ratio": 19.94,
+  "market_cap_cr": 4257.68,
+  "pe_ratio": 20.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 388.11,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:48:31.180484",
-  "provider_reported_pb_ratio": 9.0,
-  "statements_retrieved_at": "2026-12-29T00:48:31.180484",
+  "retrieval_time": "2026-12-29T22:30:37.859182",
+  "provider_reported_pb_ratio": 9.03,
+  "statements_retrieved_at": "2026-12-29T22:30:37.859182",
   "retained_fields": []
 }

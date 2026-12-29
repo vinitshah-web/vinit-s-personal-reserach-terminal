@@ -5,15 +5,15 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Alpine Texworld Limited manufactures and trades in textiles in India. The company offers grey cloth products. It also engages in the spinning of cotton yarn; and the sizing and weaving of cotton/ blended yarn. The company was formerly known as Alpine Spinweave Limited and changed its name to Alpine Texworld Limited in February 2025. Alpine Texworld Limited was incorporated in 2016 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 135.93,
-  "pe_ratio": 6.34,
+  "market_cap_cr": 135.36,
+  "pe_ratio": 6.31,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 54.61,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.8247,
   "fifty_two_week_high": 105.0,
-  "fifty_two_week_low": 34.46,
+  "fifty_two_week_low": 34.29,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:01:06.128108",
+  "retrieval_time": "2026-12-29T21:37:02.717215",
   "provider_reported_pb_ratio": 0.65,
-  "statements_retrieved_at": "2026-12-29T00:01:06.128108",
+  "statements_retrieved_at": "2026-12-29T21:37:02.717215",
   "retained_fields": []
 }

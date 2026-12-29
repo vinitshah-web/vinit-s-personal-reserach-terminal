@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "VMS TMT Limited manufactures and sells thermo-mechanically treated high-strength reinforcement steel bars in India. The company offers TMT bars under the Kamdhenu NXT brand name; and sells scrap, binding wires and billets. VMS TMT Limited was incorporated in 2013 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 176.14,
-  "pe_ratio": 10.47,
+  "market_cap_cr": 198.33,
+  "pe_ratio": 11.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 46.51,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:53:58.050593",
-  "provider_reported_pb_ratio": 0.76,
-  "statements_retrieved_at": "2026-12-29T00:53:58.050593",
+  "retrieval_time": "2026-12-29T22:36:46.334526",
+  "provider_reported_pb_ratio": 0.86,
+  "statements_retrieved_at": "2026-12-29T22:36:46.334526",
   "retained_fields": []
 }

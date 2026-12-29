@@ -5,7 +5,7 @@
   "industry": "Utilities - Renewable",
   "business_summary": "Indowind Energy Limited generates and distributes power in India. The company owns, develops, operates, and maintains wind farms and wind power generation assets. It also provides project and asset management, as well as value addition services; and trades in and sells carbon credits. The company serves private consumers, corporates, and state utilities. Indowind Energy Limited was incorporated in 1995 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 133.31,
+  "market_cap_cr": 134.44,
   "pe_ratio": 127.86,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:21:45.944700",
+  "retrieval_time": "2026-12-29T22:00:20.102360",
   "provider_reported_pb_ratio": 0.43,
-  "statements_retrieved_at": "2026-12-29T00:21:45.944700",
-  "previous_retrieval_time": "2026-12-25T22:11:07.283214",
+  "statements_retrieved_at": "2026-12-29T22:00:20.102360",
+  "previous_retrieval_time": "2026-12-29T00:21:45.944700",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

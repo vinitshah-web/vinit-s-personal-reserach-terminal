@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Morepen Laboratories Limited develops, manufactures, markets, and sells active pharmaceutical ingredients (APIs), branded and generic formulations, and home health products in India, the United States, and internationally. The company offers APIs for anti-histaminic, anti-asthmatic, anti-lipemic, anti-hypertensive, anti-diabetic, anti-coagulant, anti-ulcerative, NASH/ MASH treatment products, CKD treatment, and anti-depressant drugs; and home diagnostic and point-of-care medical devices products, such as blood glucose monitor and test strips, blood pressure monitors, respiratory devices, ortho support, digital thermometers, digital weighing scale, fertility, nebulizers, pulse oximeters, vaporizers, orthopaedic, stethoscope, and miscellaneous products. It also provides OTC healthcare products; and formulations for nutrition and probiotics, gastroenterology, antibiotics, gynecology, anti-allergic, and central nervous system, as well as cardiology, diabetology, and nutraceuticals. In addition, the company offers over the counter products under the Dr. Morepen brand name. Morepen Laboratories Limited was incorporated in 1984 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4262.53,
-  "pe_ratio": 22.68,
+  "market_cap_cr": 4235.13,
+  "pe_ratio": 22.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 25.17,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:31:43.442029",
-  "provider_reported_pb_ratio": 3.09,
-  "statements_retrieved_at": "2026-12-29T00:31:43.442029",
+  "retrieval_time": "2026-12-29T22:11:38.831820",
+  "provider_reported_pb_ratio": 3.07,
+  "statements_retrieved_at": "2026-12-29T22:11:38.831820",
   "retained_fields": []
 }

@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "STL Global Limited engages in the textile business in India. It is involved in knitting, dyeing and processing, yarn dyeing, woven processing, thread sewing, and readymade garments manufacturing activities. The company also offers men's wear, women's tops, boys and girls wear, and kids and infants wear, as well as knitted and woven bed sheets. It exports its products to the United States, the European Union, Canada, and internationally. The company was formerly known as Shivalik Global Ltd. STL Global Limited was incorporated in 1997 and is based in Faridabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 24.06,
+  "market_cap_cr": 23.57,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.6991,
   "fifty_two_week_high": 14.4,
-  "fifty_two_week_low": 8.4,
+  "fifty_two_week_low": 8.31,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:43:46.289984",
-  "provider_reported_pb_ratio": 0.97,
-  "statements_retrieved_at": "2026-12-29T00:43:46.289984",
+  "retrieval_time": "2026-12-29T22:25:19.483538",
+  "provider_reported_pb_ratio": 0.95,
+  "statements_retrieved_at": "2026-12-29T22:25:19.483538",
   "retained_fields": []
 }

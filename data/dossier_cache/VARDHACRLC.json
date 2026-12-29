@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Vardhman Acrylics Limited manufactures and supplies acrylic fibers and tows in India. The company's products are used in hosiery, weaving, home furnishing, industrial, and other applications. It offers its products under the Varlan brand name. The company was incorporated in 1990 and is headquartered in Gurugram, India. Vardhman Acrylics Limited is a subsidiary of Vardhman Textiles Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 304.74,
-  "pe_ratio": 3.59,
+  "market_cap_cr": 299.11,
+  "pe_ratio": 3.53,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 33.0,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:52:31.681634",
-  "provider_reported_pb_ratio": 1.15,
-  "statements_retrieved_at": "2026-12-29T00:52:31.681634",
+  "retrieval_time": "2026-12-29T22:35:08.913282",
+  "provider_reported_pb_ratio": 1.13,
+  "statements_retrieved_at": "2026-12-29T22:35:08.913282",
   "retained_fields": []
 }

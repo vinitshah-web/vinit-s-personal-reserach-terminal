@@ -5,14 +5,14 @@
   "industry": "Medical Devices",
   "business_summary": "Universus Photo Imagings Limited manufactures, trades, and sells photographic and other imaging products in India. The company also manufactures, sells, distributes, converts, and produces X-ray films; and non-tearable (NTR) films are used for photo albums, certificates, playing cards, gift cards, visiting cards, calendars, menu cards, wedding invitations, and modelling portfolio. The company was formerly known as Jindal Photo Imaging Limited and changed its name to Universus Photo Imagings Limited in December 2019. Universus Photo Imagings Limited was incorporated in 2011 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 738.9,
-  "pe_ratio": 63.5,
+  "market_cap_cr": 753.67,
+  "pe_ratio": 64.77,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 788.55,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.0947,
-  "fifty_two_week_high": 676.4,
+  "fifty_two_week_high": 688.5,
   "fifty_two_week_low": 180.6,
   "financial_statements": [
     {
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:52:01.550940",
-  "provider_reported_pb_ratio": 0.86,
-  "statements_retrieved_at": "2026-12-29T00:52:01.550940",
-  "previous_retrieval_time": "2026-12-25T22:53:42.047710",
+  "retrieval_time": "2026-12-29T22:34:34.376573",
+  "provider_reported_pb_ratio": 0.87,
+  "statements_retrieved_at": "2026-12-29T22:34:34.376573",
+  "previous_retrieval_time": "2026-12-29T00:52:01.550940",
   "retained_fields": [
     "previous_retrieval_time"
   ]

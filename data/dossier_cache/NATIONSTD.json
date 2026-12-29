@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "National Standard (India) Limited engages in real estate development in India. The company was formerly known as National Standard Duncan Limited. The company was incorporated in 1962 and is based in Mumbai, India. National Standard (India) Limited operates as a subsidiary of Macrotech Developers Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 228.04,
-  "pe_ratio": 22.14,
+  "market_cap_cr": 223.44,
+  "pe_ratio": 21.69,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 144.07,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:32:47.331461",
-  "provider_reported_pb_ratio": 0.79,
-  "statements_retrieved_at": "2026-12-29T00:32:47.331461",
+  "retrieval_time": "2026-12-29T22:12:51.621192",
+  "provider_reported_pb_ratio": 0.78,
+  "statements_retrieved_at": "2026-12-29T22:12:51.621192",
   "retained_fields": []
 }

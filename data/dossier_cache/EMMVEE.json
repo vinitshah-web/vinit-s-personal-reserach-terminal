@@ -5,15 +5,15 @@
   "industry": "Solar",
   "business_summary": "Emmvee Photovoltaic Power Limited manufactures and sales solar cells, photovoltaic modules, and photovoltaic systems across India and Europe. Its products include TopCon Photovoltaic Module and TopCon Photovoltaic cells. It also executes grid and off-grid photovoltaic power projects on a turnkey basis and operates solar power plants. The company serves independent power producers, entities operating in the commercial and industrial sector, and engineering, procurement and construction service providers in both public and private sectors. The company was incorporated in 2007 and is based in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 15941.24,
-  "pe_ratio": 11.08,
+  "market_cap_cr": 16000.09,
+  "pe_ratio": 11.12,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 63.43,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 69.2345,
   "fifty_two_week_high": 371.55,
-  "fifty_two_week_low": 177.0,
+  "fifty_two_week_low": 177.26,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:13:10.113865",
-  "provider_reported_pb_ratio": 3.63,
-  "statements_retrieved_at": "2026-12-29T00:13:10.113865",
+  "retrieval_time": "2026-12-29T21:50:42.799385",
+  "provider_reported_pb_ratio": 3.64,
+  "statements_retrieved_at": "2026-12-29T21:50:42.799385",
   "retained_fields": []
 }

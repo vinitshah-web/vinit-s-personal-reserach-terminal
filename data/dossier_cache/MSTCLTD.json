@@ -5,8 +5,8 @@
   "industry": "Conglomerates",
   "business_summary": "MSTC Limited engages in providing e-commerce and scrap recovery services in India. The company operates in two segments, Marketing and E-Commerce. It is involved in e-procurement, e-auction, tender, recycling, and e-sale business, as well as trading business. The company also engages in disposal of ferrous and non-ferrous scrap, surplus stores, minerals, agri and forest produces, etc. The company was incorporated in 1964 and is headquartered in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4234.91,
-  "pe_ratio": 15.67,
+  "market_cap_cr": 4145.86,
+  "pe_ratio": 15.34,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 139.22,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:32:08.044427",
-  "provider_reported_pb_ratio": 4.32,
-  "statements_retrieved_at": "2026-12-29T00:32:08.044427",
+  "retrieval_time": "2026-12-29T22:12:06.676869",
+  "provider_reported_pb_ratio": 4.23,
+  "statements_retrieved_at": "2026-12-29T22:12:06.676869",
   "retained_fields": []
 }

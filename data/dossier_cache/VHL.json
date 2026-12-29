@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "Vardhman Holdings Limited operates as a non-banking financial company in India. It primarily engages in investing activities. The company was formerly known as Vardhman Spinning and General Mills Limited and changed its name to Vardhman Holdings Limited in March 2006. Vardhman Holdings Limited was incorporated in 1962 and is based in Ludhiana, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1117.61,
-  "pe_ratio": 3.49,
+  "market_cap_cr": 1139.22,
+  "pe_ratio": 3.56,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 13009.46,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:53:00.229748",
+  "retrieval_time": "2026-12-29T22:35:41.773976",
   "provider_reported_pb_ratio": 0.27,
-  "statements_retrieved_at": "2026-12-29T00:53:00.229748",
+  "statements_retrieved_at": "2026-12-29T22:35:41.773976",
   "retained_fields": []
 }

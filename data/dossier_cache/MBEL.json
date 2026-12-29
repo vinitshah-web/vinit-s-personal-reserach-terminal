@@ -5,14 +5,14 @@
   "industry": "Engineering & Construction",
   "business_summary": "M & B Engineering Limited, an engineering company, engages in the design, manufacturing, and installation of pre-engineered metal buildings, self-supported steel roofing, and complex steel components. The company manufactures structural steel components for projects, including construction of bridges, flyovers, power plant structures, and other industrial applications. It serves general engineering and manufacturing, food and beverages, warehousing and logistics, power, textiles, and railway sectors. M & B Engineering Limited operates in India, the United States, Brazil, South Africa, Qatar, Sri Lanka, Morocco, Nigeria, Kenya, Seychelles, and internationally. The company was incorporated in 1981 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1648.59,
-  "pe_ratio": 21.16,
+  "market_cap_cr": 1664.59,
+  "pe_ratio": 21.36,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 122.19,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.7163,
-  "fifty_two_week_high": 389.8,
+  "fifty_two_week_high": 387.8,
   "fifty_two_week_low": 223.05,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:29:38.662039",
-  "provider_reported_pb_ratio": 2.36,
-  "statements_retrieved_at": "2026-12-29T00:29:38.662039",
+  "retrieval_time": "2026-12-29T22:09:16.509838",
+  "provider_reported_pb_ratio": 2.38,
+  "statements_retrieved_at": "2026-12-29T22:09:16.509838",
   "retained_fields": []
 }

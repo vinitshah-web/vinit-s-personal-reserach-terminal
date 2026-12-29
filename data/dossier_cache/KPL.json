@@ -5,8 +5,8 @@
   "industry": "Drug Manufacturers - Specialty & Generic",
   "business_summary": "Kwality Pharmaceuticals Limited, together with its subsidiary, manufactures finished pharmaceutical formulations in India and internationally. The company offers its products in various dosage forms, including capsules, eye and ear drops, ointments and creams, pouches and sachets, sanitizers, tablets, suppositories, injectable vials and ampoules, liquid orals, lyophilized products, syrups, and various other categories, such as general, beta-lactam, cephalosporins, oncology, biologics, and hormones and specialty injectables. It also provides intermediates, chemicals, extracts, alkaloids, toilet requisites, beverages, and other medical preparations. Kwality Pharmaceuticals Limited was incorporated in 1983 and is based in Amritsar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3963.6,
-  "pe_ratio": 41.32,
+  "market_cap_cr": 3683.86,
+  "pe_ratio": 38.41,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 371.63,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:26:03.881364",
-  "provider_reported_pb_ratio": 10.28,
-  "statements_retrieved_at": "2026-12-29T00:26:03.881364",
+  "retrieval_time": "2026-12-29T22:05:11.874892",
+  "provider_reported_pb_ratio": 9.55,
+  "statements_retrieved_at": "2026-12-29T22:05:11.874892",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Luxury Goods",
   "business_summary": "Rajesh Exports Limited, a gold refiner, engages in the manufacture, wholesale, and retail of gold and various gold jewellery products in India. It also owns retail showrooms under the SHUBH Jewellers brand. The company also exports its products. The company serves wholesale gold jewellery buyers, bullion dealers, and retail customers. Rajesh Exports Limited was incorporated in 1989 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1178.68,
-  "pe_ratio": 13.05,
+  "market_cap_cr": 1172.48,
+  "pe_ratio": 12.98,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 582.04,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 29.526,
-  "fifty_two_week_high": 202.15,
+  "fifty_two_week_high": 192.4,
   "fifty_two_week_low": 36.85,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:39:17.816944",
+  "retrieval_time": "2026-12-29T22:20:15.063971",
   "provider_reported_pb_ratio": 0.07,
-  "statements_retrieved_at": "2026-12-29T00:39:17.816944",
+  "statements_retrieved_at": "2026-12-29T22:20:15.063971",
   "retained_fields": []
 }

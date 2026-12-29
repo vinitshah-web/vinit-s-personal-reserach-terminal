@@ -5,8 +5,8 @@
   "industry": "Food Distribution",
   "business_summary": "Dodla Dairy Limited, together with its subsidiaries, engages in the production and sale of milk and value-added dairy products in India and internationally. The company offers flavoured, toned, standardized, full cream, ultrahigh temperature processed (UHT)-toned, UHT cow, and UHT-double toned milk; and milk products, such as butter milk, lassi, ghee, paneer, cheese, curd, flavored milk, yoghurt, butter, ice cream, and sweets. It also engages production and sale of cattle feed. The company was incorporated in 1995 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6517.82,
-  "pe_ratio": 30.22,
+  "market_cap_cr": 6555.82,
+  "pe_ratio": 30.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 285.14,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T00:11:37.398118",
-  "provider_reported_pb_ratio": 3.79,
-  "statements_retrieved_at": "2026-12-29T00:11:37.398118",
+  "retrieval_time": "2026-12-29T21:48:53.998313",
+  "provider_reported_pb_ratio": 3.81,
+  "statements_retrieved_at": "2026-12-29T21:48:53.998313",
   "retained_fields": []
 }
