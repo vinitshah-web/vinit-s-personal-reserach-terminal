@@ -5,7 +5,7 @@
   "industry": "Building Materials",
   "business_summary": "Shree Digvijay Cement Company Limited, together with its subsidiary, engages in the manufacture and sale of cement in India. It offers ordinary Portland cement, Portland Pozzolana cement, sulphate resistance Portland cement, oil well cement, and PPC, OPC, SRPC cements under the KAMAL CEMENT and CEMENT KA SARDAR brands. The company is also involved in the transportation, warehousing, fulfillment, business intelligence, logistics, technology, and supply chain solutions; and provision of break-bulk cargo import and export, chartering and freight forwarding solutions, and commodity trading services. In addition, it provides value added services, which include concrete mix design and cube testing facility services; non-destructive testing of concrete and testing facilities for building materials; training programs for masons, site supervisors, and engineers on good construction practices; mobile concrete lab services; field visits by qualified civil engineers; educating individual household builders on various aspects of building material and construction; and other customer specific services. It also exports its products. The company was founded in 1942 and is based in Jamnagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 757.03,
+  "market_cap_cr": 737.94,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 14.7914,
   "fifty_two_week_high": 91.8,
-  "fifty_two_week_low": 50.4,
+  "fifty_two_week_low": 49.41,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:26:13.299914",
-  "provider_reported_pb_ratio": 2.22,
-  "statements_retrieved_at": "2026-12-29T22:26:13.299914",
+  "retrieval_time": "2026-12-31T00:28:00.021726",
+  "provider_reported_pb_ratio": 2.16,
+  "statements_retrieved_at": "2026-12-31T00:28:00.021726",
   "retained_fields": []
 }

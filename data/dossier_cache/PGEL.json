@@ -5,8 +5,8 @@
   "industry": "Electronic Components",
   "business_summary": "PG Electroplast Limited engages in the provision of electronic manufacturing services in India and internationally. It manufactures and/or assembles various consumer electronic components and finished products, such as kitchen appliances, air conditioners sub-assemblies, air cooler, washing machines, mobile handsets, and LEDs for third parties. The company also offers automotive components; printed circuit board assemblies; LED televisions; bathroom fittings; and consumer electronics components. In addition, it provides plastic moulding and other component, as well as engages in sheet metal parts. The company was founded in 1977 and is based in Greater Noida, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 15628.26,
-  "pe_ratio": 72.38,
+  "market_cap_cr": 14944.34,
+  "pe_ratio": 69.21,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 108.26,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:17:20.883297",
-  "provider_reported_pb_ratio": 5.03,
-  "statements_retrieved_at": "2026-12-29T22:17:20.883297",
+  "retrieval_time": "2026-12-31T00:19:05.340298",
+  "provider_reported_pb_ratio": 4.81,
+  "statements_retrieved_at": "2026-12-31T00:19:05.340298",
   "retained_fields": []
 }

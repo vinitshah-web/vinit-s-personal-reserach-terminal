@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Supreme Holdings & Hospitality (India) Limited, together with its subsidiaries, constructs and develops commercial and residential projects in India. The company develops townships under the Belmac Residences, Belmac Riverside, Belmac Codename, and Belmac Infinity brands. Supreme Holdings & Hospitality (India) Limited was founded in 1982 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 121.84,
-  "pe_ratio": 112.14,
+  "market_cap_cr": 115.28,
+  "pe_ratio": 106.11,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 143.12,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:30:04.593907",
-  "provider_reported_pb_ratio": 0.22,
-  "statements_retrieved_at": "2026-12-29T22:30:04.593907",
+  "retrieval_time": "2026-12-31T00:31:53.373648",
+  "provider_reported_pb_ratio": 0.21,
+  "statements_retrieved_at": "2026-12-31T00:31:53.373648",
   "retained_fields": []
 }

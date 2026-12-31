@@ -5,15 +5,15 @@
   "industry": "Thermal Coal",
   "business_summary": "Refex Industries Limited engages in handling and disposal of fly ash in India. The company engages in solar power generation and related activities; coal trading; and providing coal yard management services and solar module trading. It also engages in providing transport services using electric vehicles. The company was formerly known as Refex Refrigerants Limited and changed its name to Refex Industries Limited in November 2013. The company was incorporated in 2002 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 2553.58,
-  "pe_ratio": 8.63,
+  "market_cap_cr": 2392.14,
+  "pe_ratio": 8.08,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 118.08,
-  "dividend_yield_pct": 0.5245,
+  "dividend_yield_pct": 0.5376,
   "shares_outstanding_cr": 13.7274,
   "fifty_two_week_high": 371.4,
-  "fifty_two_week_low": 185.0,
+  "fifty_two_week_low": 173.31,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:21:03.943150",
-  "provider_reported_pb_ratio": 1.58,
-  "statements_retrieved_at": "2026-12-29T22:21:03.943150",
+  "retrieval_time": "2026-12-31T00:22:48.899273",
+  "provider_reported_pb_ratio": 1.48,
+  "statements_retrieved_at": "2026-12-31T00:22:48.899273",
   "retained_fields": []
 }

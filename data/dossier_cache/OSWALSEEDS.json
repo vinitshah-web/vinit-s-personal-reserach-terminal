@@ -5,15 +5,15 @@
   "industry": "Agricultural Inputs",
   "business_summary": "ShreeOswal Seeds and Chemicals Limited produces, processes, and sells various agricultural seeds in India. It operates through two segments, Seed and Psyllium. The company's product portfolio includes wheat, soyabean, mustard, black gram, maize, and mung seeds, as well as isabgol. It also trades in agricultural produce. The company markets its products under the Oswal Gold, OSM-77, OSYM-55, Oswal Seeds, and 3 Star brand. It also exports its products. ShreeOswal Seeds and Chemicals Limited was incorporated in 2002 and is based in Neemuch, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 90.28,
-  "pe_ratio": 6.85,
+  "market_cap_cr": 89.09,
+  "pe_ratio": 6.76,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.75,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 9.147,
-  "fifty_two_week_high": 18.75,
-  "fifty_two_week_low": 9.65,
+  "fifty_two_week_high": 18.69,
+  "fifty_two_week_low": 9.16,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:16:12.690355",
-  "provider_reported_pb_ratio": 1.46,
-  "statements_retrieved_at": "2026-12-29T22:16:12.690355",
+  "retrieval_time": "2026-12-31T00:17:58.825360",
+  "provider_reported_pb_ratio": 1.44,
+  "statements_retrieved_at": "2026-12-31T00:17:58.825360",
   "retained_fields": []
 }

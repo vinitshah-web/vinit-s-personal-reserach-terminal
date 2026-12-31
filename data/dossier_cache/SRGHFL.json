@@ -5,7 +5,7 @@
   "industry": "Mortgage Finance",
   "business_summary": "SRG Housing Finance Limited operates as a housing finance company in India. The company offers home loans, including construction, repair renovation and extension, new purchase, resale home purchase, plot and construction, and builder/project loans; loans against residential and commercial properties; balance transfer loan; and top-up loans. The company was incorporated in 1999 and is headquartered in Udaipur, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 123.96,
+  "market_cap_cr": 124.23,
   "pe_ratio": 3.63,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:28:46.354622",
+  "retrieval_time": "2026-12-31T00:30:34.958251",
   "provider_reported_pb_ratio": 0.42,
-  "statements_retrieved_at": "2026-12-29T22:28:46.354622",
+  "statements_retrieved_at": "2026-12-31T00:30:34.958251",
   "retained_fields": []
 }

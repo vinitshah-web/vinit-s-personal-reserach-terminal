@@ -5,15 +5,15 @@
   "industry": "Steel",
   "business_summary": "Prakash Steelage Limited manufactures and trades in stainless steel welded pipes and tubes in India. The company offers stainless steel large diameter pipes; stainless steel welded tubes; stainless steel instrumentation tubes; stainless steel welded heat exchanger tubes, condenser tubes, and tubes for critical applications; and stainless steel welded EFW pipes. It serves the boilers, automobiles, breweries, chemical and fertilizers, condensers, pharmaceuticals, and pump valves industries. The company exports its products. Prakash Steelage Limited was incorporated in 1991 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 51.63,
-  "pe_ratio": 59.0,
+  "market_cap_cr": 50.4,
+  "pe_ratio": 57.6,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 0.71,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 17.5,
-  "fifty_two_week_high": 6.57,
-  "fifty_two_week_low": 2.91,
+  "fifty_two_week_high": 6.0,
+  "fifty_two_week_low": 2.82,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:18:31.125707",
-  "provider_reported_pb_ratio": 4.13,
-  "statements_retrieved_at": "2026-12-29T22:18:31.125707",
+  "retrieval_time": "2026-12-31T00:20:14.066809",
+  "provider_reported_pb_ratio": 4.03,
+  "statements_retrieved_at": "2026-12-31T00:20:14.066809",
   "retained_fields": []
 }

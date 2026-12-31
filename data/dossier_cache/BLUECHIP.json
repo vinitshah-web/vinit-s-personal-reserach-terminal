@@ -5,7 +5,7 @@
   "industry": "Capital Markets",
   "business_summary": "Blue Chip India Limited provides inter corporate deposits in India. It also invests in equity and preference shares, mutual and alternative investment funds, corporate deposits and loans to corporate bodies and individuals. Blue Chip India Limited was incorporated in 1993 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 6.8,
+  "market_cap_cr": 6.69,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.5304,
   "fifty_two_week_high": 3.09,
-  "fifty_two_week_low": 1.23,
+  "fifty_two_week_low": 1.21,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T21:42:55.014151",
-  "provider_reported_pb_ratio": -6.68,
-  "statements_retrieved_at": "2026-12-29T21:42:55.014151",
+  "retrieval_time": "2026-12-30T23:44:47.741047",
+  "provider_reported_pb_ratio": -6.58,
+  "statements_retrieved_at": "2026-12-30T23:44:47.741047",
   "retained_fields": []
 }

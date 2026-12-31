@@ -5,7 +5,7 @@
   "industry": "Industrial Distribution",
   "business_summary": "DCM Shriram International Limited engages in the manufacturing and sales of industrial fiber in India. The company offers Rayons, such as yarn, tyre cord, and treated rayon fabric. It also manufactures multi-role armoured vehicles unmanned aerial vehicles (uavs), communication equipment, and opto-electronic systems; and robust container systems for industrial, logistics, offshore, power, defence, and infrastructure applications, as well as provides end-to-end manufacturing solutions from prototype to large-scale production. The company serves Industrial Fibres, Shipping Container Manufacturing, Defence Armoured Vehicles, UAVs, Engineering Services, and Industrial Research sector. The company was incorporated in 2022 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 431.48,
+  "market_cap_cr": 420.52,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 8.6992,
   "fifty_two_week_high": 105.27,
-  "fifty_two_week_low": 49.47,
+  "fifty_two_week_low": 47.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T21:47:33.386794",
-  "provider_reported_pb_ratio": 1.18,
-  "statements_retrieved_at": "2026-12-29T21:47:33.386794",
+  "retrieval_time": "2026-12-30T23:49:25.334864",
+  "provider_reported_pb_ratio": 1.15,
+  "statements_retrieved_at": "2026-12-30T23:49:25.334864",
   "retained_fields": []
 }

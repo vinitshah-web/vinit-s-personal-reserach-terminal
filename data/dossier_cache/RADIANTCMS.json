@@ -5,15 +5,15 @@
   "industry": "Specialty Business Services",
   "business_summary": "Radiant Cash Management Services Limited engages in the provision of cash logistics and other related services in India. The company offers cash pick-up and delivery, network currency management, cash processing, cash vans/cash-in-transit services, technology & digital solutions, fintech & financial inclusion, as well as other value-added services. It also provides Radiant Insta Credit App, a platform that offers instant credit services. The company serves restaurants, auto parts suppliers, jewelry stores, electronics retailers, petrol pumps, furniture stores, supermarkets, salons, sports goods retailers, footwear retailers, pharmacies, diagnostics/labs, hospitals, caf\u00e9s, sweet shops, banks, NBFCs, microfinance institutions, logistics companies, e-commerce businesses, apparel and lifestyle retailers, grocery stores, auto service stations, retail stores, MSME businesses, and cinemas. Radiant Cash Management Services Limited was incorporated in 2005 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 315.11,
-  "pe_ratio": 12.3,
+  "market_cap_cr": 305.82,
+  "pe_ratio": 11.94,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 24.16,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.6708,
   "fifty_two_week_high": 52.49,
-  "fifty_two_week_low": 29.0,
+  "fifty_two_week_low": 28.16,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:20:07.993477",
-  "provider_reported_pb_ratio": 1.22,
-  "statements_retrieved_at": "2026-12-29T22:20:07.993477",
+  "retrieval_time": "2026-12-31T00:21:52.893286",
+  "provider_reported_pb_ratio": 1.19,
+  "statements_retrieved_at": "2026-12-31T00:21:52.893286",
   "retained_fields": []
 }

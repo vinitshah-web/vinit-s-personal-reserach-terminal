@@ -5,7 +5,7 @@
   "industry": "Real Estate Services",
   "business_summary": "Modi Rubber Limited, together with its subsidiaries, manufactures and sells automobile tyres, tubes, and flaps in India. It also manufactures and sells resin coated sand. In addition, it operates salons. The company was incorporated in 1971 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 267.68,
+  "market_cap_cr": 260.65,
   "pe_ratio": 11154.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.5041,
   "fifty_two_week_high": 152.0,
-  "fifty_two_week_low": 105.01,
+  "fifty_two_week_low": 102.1,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,10 +78,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:10:45.105147",
-  "provider_reported_pb_ratio": 0.39,
-  "statements_retrieved_at": "2026-12-29T22:10:45.105147",
-  "previous_retrieval_time": "2026-12-29T00:30:57.256471",
+  "retrieval_time": "2026-12-31T00:12:36.011826",
+  "provider_reported_pb_ratio": 0.38,
+  "statements_retrieved_at": "2026-12-31T00:12:36.011826",
+  "previous_retrieval_time": "2026-12-29T22:10:45.105147",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

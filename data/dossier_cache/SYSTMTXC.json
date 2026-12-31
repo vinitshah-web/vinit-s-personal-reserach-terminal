@@ -5,14 +5,14 @@
   "industry": "Capital Markets",
   "business_summary": "Systematix Corporate Services Limited, together with its subsidiaries, provides merchant banking services in India. The company provides merchant banking services, including open offers/delisting/buy-backs, IPOs/right issues, follow-on public offers, equity/debt placements, valuations, ESOP advisory, and other corporate advisory services. It also offers financing against shares and margin funding services. In addition, the company provides broking, wealth management, portfolio advisory and management services; commodities and currency trading services; and research services. Further, it distributes third party products, such as insurance, mutual funds, and IPO, as well as offers online marketing services. The company was incorporated in 1985 and is based in Mumbai, India. Systematix Corporate Services Limited operates as a subsidiary of Systematix Holdings Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 1305.93,
+  "market_cap_cr": 1343.26,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 23.57,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 13.6538,
-  "fifty_two_week_high": 167.0,
+  "fifty_two_week_high": 149.54,
   "fifty_two_week_low": 51.89,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:30:56.633362",
-  "provider_reported_pb_ratio": 4.05,
-  "statements_retrieved_at": "2026-12-29T22:30:56.633362",
+  "retrieval_time": "2026-12-31T00:32:44.246983",
+  "provider_reported_pb_ratio": 4.17,
+  "statements_retrieved_at": "2026-12-31T00:32:44.246983",
   "retained_fields": []
 }

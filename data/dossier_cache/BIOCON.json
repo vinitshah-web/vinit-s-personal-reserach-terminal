@@ -5,14 +5,14 @@
   "industry": "Biotechnology",
   "business_summary": "Biocon Limited, together with its subsidiaries, manufactures biotechnology products and offers research services in India, the United States, Ireland, rest of the European Union, and internationally. It operates through Generics; Biosimilars; and Contract Research, Development and Manufacturing Organization (CRDMO) segments. The company offers generic formulations and API products, including cardiovascular, anti-diabetics, obesity, central nervous system, anti-cancer/oncology, multiple sclerosis, immunosuppressants, and specialty molecules; and biosimilars products for oncology, diabetes, and immunology therapeutic areas. It also provides integrated discovery, development, and manufacturing services to pharmaceutical, biotechnology, animal health, consumer goods, and specialty chemical industries, as well as academic institutions, non-profit organizations, and government agencies. In addition, the company offers enzyme, biopharmaceutical, and medicinal goods; contract research and manufacturing services; clinical research; and business support and development, and marketing services. Biocon Limited was incorporated in 1978 and is headquartered in Bengaluru, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 70750.97,
-  "pe_ratio": 144.97,
+  "market_cap_cr": 73436.89,
+  "pe_ratio": 150.47,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 210.91,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 163.7754,
-  "fifty_two_week_high": 447.15,
+  "fifty_two_week_high": 448.4,
   "fifty_two_week_low": 318.4,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T21:42:35.618670",
-  "provider_reported_pb_ratio": 2.05,
-  "statements_retrieved_at": "2026-12-29T21:42:35.618670",
+  "retrieval_time": "2026-12-30T23:44:28.484325",
+  "provider_reported_pb_ratio": 2.13,
+  "statements_retrieved_at": "2026-12-30T23:44:28.484325",
   "retained_fields": []
 }

@@ -5,14 +5,14 @@
   "industry": "Conglomerates",
   "business_summary": "Landsmill Green Limited engages in the IT-enabled BPO, infrastructure, and general trading businesses in India. The company provides customer care services, as well as handles the business relations of clients on their behalf. It also develops infrastructure facilities. The company was formerly known as Excel Realty N Infra Limited and changed its name to Landsmill Green Limited in December 2025. The company was incorporated in 2003 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 84.64,
-  "pe_ratio": 60.0,
+  "market_cap_cr": 83.23,
+  "pe_ratio": 59.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 0.9,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 141.0695,
-  "fifty_two_week_high": 1.49,
+  "fifty_two_week_high": 1.48,
   "fifty_two_week_low": 0.52,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:06:02.815787",
-  "provider_reported_pb_ratio": 0.67,
-  "statements_retrieved_at": "2026-12-29T22:06:02.815787",
+  "retrieval_time": "2026-12-31T00:07:55.627699",
+  "provider_reported_pb_ratio": 0.65,
+  "statements_retrieved_at": "2026-12-31T00:07:55.627699",
   "retained_fields": []
 }

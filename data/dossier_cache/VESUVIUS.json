@@ -5,8 +5,8 @@
   "industry": "Specialty Industrial Machinery",
   "business_summary": "Vesuvius India Limited manufactures and sells refractory products and services in India. The company offers engineered consumable ceramic products, systems, and robotics; molten metal handling solution; and foundry, aimed at improving casting quality and operation. It serves steel, cement, refineries, hydrocarbon processing, and aluminum industries. It also exports its products. Vesuvius India Limited was incorporated in 1991 and is headquartered in Kolkata, India. Vesuvius India Limited operates as a subsidiary of Vesuvius Group Limited, United Kingdom.",
   "business_summary_reason": null,
-  "market_cap_cr": 7159.44,
-  "pe_ratio": 28.45,
+  "market_cap_cr": 7113.78,
+  "pe_ratio": 28.27,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 86.08,
@@ -74,27 +74,12 @@
       "total_equity_cr": 997.79,
       "total_debt_cr": 0.0,
       "cash_cr": 131.9
-    },
-    {
-      "period": "FY21 (2021)",
-      "period_end": "2021-12-31",
-      "cash_flow_basis": "Operating cash flow less capital expenditure; not unlevered FCFF",
-      "revenue_cr": null,
-      "ebitda_cr": null,
-      "net_income_cr": null,
-      "operating_cash_flow_cr": null,
-      "capex_cr": null,
-      "fcff_cr": null,
-      "total_assets_cr": null,
-      "total_equity_cr": null,
-      "total_debt_cr": null,
-      "cash_cr": null
     }
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:35:34.436979",
-  "provider_reported_pb_ratio": 4.1,
-  "statements_retrieved_at": "2026-12-29T22:35:34.436979",
+  "retrieval_time": "2026-12-31T00:37:22.060357",
+  "provider_reported_pb_ratio": 4.07,
+  "statements_retrieved_at": "2026-12-31T00:37:22.060357",
   "retained_fields": []
 }

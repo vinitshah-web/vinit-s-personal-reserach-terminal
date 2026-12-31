@@ -5,14 +5,14 @@
   "industry": "Engineering & Construction",
   "business_summary": "Niraj Cement Structurals Limited engages in the civil construction and infrastructure business in India. The company engages in construction of highways, expressways, turnkey projects, roads, bridges, and tunnels, etc. It is also involved in water supply and drainage, irrigation, storm water drainage, and other infrastructural work. Niraj Cement Structurals Limited was founded in 1972 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 152.28,
-  "pe_ratio": 6.68,
+  "market_cap_cr": 149.24,
+  "pe_ratio": 6.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 46.67,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.9694,
-  "fifty_two_week_high": 42.5,
+  "fifty_two_week_high": 41.25,
   "fifty_two_week_low": 20.15,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:14:16.795011",
-  "provider_reported_pb_ratio": 0.55,
-  "statements_retrieved_at": "2026-12-29T22:14:16.795011",
+  "retrieval_time": "2026-12-31T00:16:05.377206",
+  "provider_reported_pb_ratio": 0.54,
+  "statements_retrieved_at": "2026-12-31T00:16:05.377206",
   "retained_fields": []
 }

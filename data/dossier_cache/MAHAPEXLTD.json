@@ -5,7 +5,7 @@
   "industry": "Credit Services",
   "business_summary": "Maha Rashtra Apex Corporation Limited does not have significant operations. Previously, the company was engaged in the hire purchase and leasing business. Maha Rashtra Apex Corporation Limited was formerly known as Maharashtra Apex Bank Ltd. The company was incorporated in 1943 and is based in Manipal, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 122.46,
+  "market_cap_cr": 115.24,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 2.8184,
   "fifty_two_week_high": 117.89,
-  "fifty_two_week_low": 42.0,
+  "fifty_two_week_low": 40.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:07:56.178944",
-  "provider_reported_pb_ratio": 0.14,
-  "statements_retrieved_at": "2026-12-29T22:07:56.178944",
+  "retrieval_time": "2026-12-31T00:09:47.631366",
+  "provider_reported_pb_ratio": 0.13,
+  "statements_retrieved_at": "2026-12-31T00:09:47.631366",
   "retained_fields": []
 }

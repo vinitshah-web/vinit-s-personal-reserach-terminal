@@ -5,8 +5,8 @@
   "industry": "Communication Equipment",
   "business_summary": "Sterlite Technologies Limited, together with its subsidiaries, manufactures and sells telecom products in India and internationally. It operates through Optical Networking Business and Digital and Technology Solutions segments. The company designs and manufactures optical fibres, optical fibre cables and specialty cables, optical connectivity, and optical inter connect products. It also provides STL neuralis data center solutions; sensron, a fibre optic sensing solution; FTTH and enterprise solutions; STL store; and operates Neox communication platform, as well as enabling digital transformation of telcos and enterprises. Sterlite Technologies Limited was founded in 1988 and is based in Pune, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 30220.16,
-  "pe_ratio": 42.73,
+  "market_cap_cr": 29988.73,
+  "pe_ratio": 42.41,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 88.38,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:29:19.077160",
-  "provider_reported_pb_ratio": 6.65,
-  "statements_retrieved_at": "2026-12-29T22:29:19.077160",
+  "retrieval_time": "2026-12-31T00:31:07.414153",
+  "provider_reported_pb_ratio": 6.6,
+  "statements_retrieved_at": "2026-12-31T00:31:07.414153",
   "retained_fields": []
 }

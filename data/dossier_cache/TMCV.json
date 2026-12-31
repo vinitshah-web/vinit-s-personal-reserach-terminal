@@ -5,8 +5,8 @@
   "industry": "Auto Manufacturers",
   "business_summary": "Tata Motors Limited engages in the design, manufacture, and sale of automotive vehicles in India, South Korea, and internationally. The company offers pick-ups, trucks, buses, small commercial vehicles, and electric vehicles. It also provides related spare parts, accessories, and distribution and services of vehicles. The company was formerly known as TML Commercial Vehicles Limited and changed its name to Tata Motors Limited in October 2025. Tata Motors Limited was founded in 1961 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 144607.32,
-  "pe_ratio": 22.55,
+  "market_cap_cr": 140758.75,
+  "pe_ratio": 21.95,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 41.47,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:32:50.715415",
-  "provider_reported_pb_ratio": 9.47,
-  "statements_retrieved_at": "2026-12-29T22:32:50.715415",
+  "retrieval_time": "2026-12-31T00:34:39.228423",
+  "provider_reported_pb_ratio": 9.22,
+  "statements_retrieved_at": "2026-12-31T00:34:39.228423",
   "retained_fields": []
 }

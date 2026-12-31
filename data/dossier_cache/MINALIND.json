@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Minal Industries Limited operates as a diamantaire, and jewelry and engineering company worldwide. The company is involved in the manufacture and export of diamond studded gold and silver jewelry. It also provides dropshipping and custom jewelry design services. Minal Industries Limited was incorporated in 1988 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 66.01,
-  "pe_ratio": 34.4,
+  "market_cap_cr": 64.86,
+  "pe_ratio": 33.8,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2.77,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-29T22:10:21.032973",
-  "provider_reported_pb_ratio": 1.24,
-  "statements_retrieved_at": "2026-12-29T22:10:21.032973",
+  "retrieval_time": "2026-12-31T00:12:11.194629",
+  "provider_reported_pb_ratio": 1.22,
+  "statements_retrieved_at": "2026-12-31T00:12:11.194629",
   "retained_fields": []
 }
