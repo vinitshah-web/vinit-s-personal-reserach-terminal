@@ -5,7 +5,7 @@
   "industry": "Textile Manufacturing",
   "business_summary": "Delta Manufacturing Limited manufactures and sells hard ferrites, soft ferrites, textile woven labels, heat transfer labels, fabric printed labels, and elastic/woven tape in India and internationally. The company provides sector magnets for use in automotive magnetos and alternators; motor magnets for starter motors of automotive and motorcycles; ferrofluid-liquid magnets for applications in loudspeakers, electronic devices, mechanical engineering, aerospace, analytical instrumentation, biomedical, heat transfer-cooling, and display and education kits; and ring magnets for loudspeakers and lifting devices, etc. It also offers isotropic magnets for toys games and micro motors; low energy embedding powder magnets for use in bonded applications; and rare earth magnets that are used in electric vehicle drive motors, solar pumps, and drone motors. The company was formerly known as Delta Magnets Limited and changed its name to Delta Manufacturing Limited in October 2008. Delta Manufacturing Limited was incorporated in 1982 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 45.49,
+  "market_cap_cr": 45.4,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.0851,
   "fifty_two_week_high": 73.38,
-  "fifty_two_week_low": 40.5,
+  "fifty_two_week_low": 39.0,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:49:47.766339",
-  "provider_reported_pb_ratio": 66.96,
-  "statements_retrieved_at": "2026-12-30T23:49:47.766339",
+  "retrieval_time": "2026-12-31T21:18:40.384305",
+  "provider_reported_pb_ratio": 66.84,
+  "statements_retrieved_at": "2026-12-31T21:18:40.384305",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Auto Parts",
   "business_summary": "Remsons Industries Limited, together with its subsidiaries, manufactures and sells automotive components parts and related products in India and internationally. The company offers cables, such as parking brake, clutch, door, seat, throttle, sunroof, retainer, window regulator, and winch cables; hood and fuel flap release cable with mechanism, and boot release mechanism with cable; flexible shafts, pull to stop, decompressor, and choke; handle assemblies; and brake slack adjusters, air brake components for wagons, defense brakes, and steering systems. It also provides gear shift and combi brake systems; parking brake mechanisms; winches; jack kits; pedal box assemblies; sensors, including contactless, panel setting, brush mounting, angle sensing, hollow shaft, linear, and multi turn pots, as well as joystick controllers, resenso, advance control sensors, and other automotive products; automotive exterior and interior lighting; and other electronics. The company's products are used in two and three-wheelers, passenger and commercial vehicles, and off-highway vehicles. It exports its products to United States, Brazil, the United Kingdom, France, Germany, Austria, Sweden, Italy, Spain, Turkey, Kenya, Nepal, Bangladesh, Bhutan, Sri Lanka, and Singapore, and others. Remsons Industries Limited was founded in 1959 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 260.17,
-  "pe_ratio": 14.41,
+  "market_cap_cr": 261.64,
+  "pe_ratio": 14.49,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 44.8,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 3.4879,
   "fifty_two_week_high": 132.8,
-  "fifty_two_week_low": 73.7,
+  "fifty_two_week_low": 73.01,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:23:01.345349",
-  "provider_reported_pb_ratio": 1.66,
-  "statements_retrieved_at": "2026-12-31T00:23:01.345349",
+  "retrieval_time": "2026-12-31T21:53:53.267688",
+  "provider_reported_pb_ratio": 1.67,
+  "statements_retrieved_at": "2026-12-31T21:53:53.267688",
   "retained_fields": []
 }

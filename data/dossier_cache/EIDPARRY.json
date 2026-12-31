@@ -5,14 +5,14 @@
   "industry": "Agricultural Inputs",
   "business_summary": "E.I.D.- Parry (India) Limited, together with its subsidiaries, engages in the manufacture and sale of sugar, ethanol, cogeneration, nutraceuticals, and consumer products in India, North America, Europe, and internationally. The company offers sugar for use in food, bakery, confectioneries, beverage, and pharmaceutical industries; and grains, such as millets and dals, as well as rice. It also provides nutraceuticals products, such as organic spirulina and chlorella, carotenoid, astaxanthin, and lutein and zeaxanthin; and distillery products, including extra neutral alcohol, ethanol, etc. In addition, the company offers generates and sells approximately 140 MW of power for state electricity grids and private energy. E.I.D.- Parry (India) Limited was founded in 1788 and is headquartered in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 10717.38,
-  "pe_ratio": 37.48,
+  "market_cap_cr": 10809.92,
+  "pe_ratio": 36.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 513.75,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 17.7956,
-  "fifty_two_week_high": 1044.0,
+  "fifty_two_week_high": 1038.3,
   "fifty_two_week_low": 594.35,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:51:50.088188",
-  "provider_reported_pb_ratio": 1.17,
-  "statements_retrieved_at": "2026-12-30T23:51:50.088188",
+  "retrieval_time": "2026-12-31T21:20:52.351256",
+  "provider_reported_pb_ratio": 1.18,
+  "statements_retrieved_at": "2026-12-31T21:20:52.351256",
   "retained_fields": []
 }

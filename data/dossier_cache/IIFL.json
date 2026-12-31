@@ -5,8 +5,8 @@
   "industry": "Credit Services",
   "business_summary": "IIFL Finance Limited, a non-banking financial company, provides financial services in India and internationally. The company offers mortgage and gold loans; business loans, including business loans for manufacturers, women, and e-commerce; loans to micro, small, and medium enterprises; loans against securities; and digital finance loans, as well as supply chain finance. It also provides construction and real estate financing; capital market financing; and lending, broking, and wealth management services. The company was formerly known as IIFL Holdings Limited and changed its name to IIFL Finance Limited in May 2019. IIFL Finance Limited was incorporated in 1995 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18880.22,
-  "pe_ratio": 7.66,
+  "market_cap_cr": 19817.51,
+  "pe_ratio": 7.97,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 362.44,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:01:27.917698",
-  "provider_reported_pb_ratio": 1.22,
-  "statements_retrieved_at": "2026-12-31T00:01:27.917698",
+  "retrieval_time": "2026-12-31T21:31:05.403785",
+  "provider_reported_pb_ratio": 1.28,
+  "statements_retrieved_at": "2026-12-31T21:31:05.403785",
   "retained_fields": []
 }

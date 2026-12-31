@@ -5,15 +5,15 @@
   "industry": "Drug Manufacturers - General",
   "business_summary": "Pfizer Limited engages in manufacturing, marketing, trading, and distribution of pharmaceutical products in India and internationally. It offers therapy area and products, such as vaccines, injectables and anti-infectives, inflammation and immunology, and internal medicine for cardiovascular care, oncology, respiratory, multivitamins and multimineral, neuroscience, women's health, gastroenterology, pain management, and nutrition, addressing. The company also offers anti-infectives services to hospitals and nursing homes. It sells its products through a network of independent distributors. Pfizer Limited was incorporated in 1950 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 16455.92,
-  "pe_ratio": 21.61,
+  "market_cap_cr": 16375.86,
+  "pe_ratio": 21.5,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 958.56,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 4.5748,
   "fifty_two_week_high": 5257.0,
-  "fifty_two_week_low": 3589.0,
+  "fifty_two_week_low": 3570.3,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:19:02.147374",
-  "provider_reported_pb_ratio": 3.75,
-  "statements_retrieved_at": "2026-12-31T00:19:02.147374",
+  "retrieval_time": "2026-12-31T21:49:42.842679",
+  "provider_reported_pb_ratio": 3.73,
+  "statements_retrieved_at": "2026-12-31T21:49:42.842679",
   "retained_fields": []
 }

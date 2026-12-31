@@ -5,15 +5,15 @@
   "industry": "Leisure",
   "business_summary": "Nicco Parks & Resorts Limited primarily engages in the operation of theme-based entertainment businesses in India. It operates through three segments: Park Operations; Consultancy, Contracts and Sale of Rides Components; and F&B and Other Recreational Facilities. The company operates theme parks, water parks, and recreational and associated facilities and activities. It also offers technical consultancy, project execution, and the supply of amusement ride components, as well as provides in-park food and beverage operations, events and banqueting services, and leased and licensed recreational facilities. The company also manufactures and supplies rides for large amusement parks in the United Kingdom, the rest of Europe, Dubai, and Japan. Nicco Parks & Resorts Limited was incorporated in 1989 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 317.49,
-  "pe_ratio": 78.88,
+  "market_cap_cr": 306.4,
+  "pe_ratio": 77.02,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 22.79,
-  "dividend_yield_pct": 0.7143,
+  "dividend_yield_pct": 0.737,
   "shares_outstanding_cr": 4.68,
   "fifty_two_week_high": 98.99,
-  "fifty_two_week_low": 63.17,
+  "fifty_two_week_low": 62.08,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:15:37.160734",
-  "provider_reported_pb_ratio": 2.98,
-  "statements_retrieved_at": "2026-12-31T00:15:37.160734",
+  "retrieval_time": "2026-12-31T21:46:07.361818",
+  "provider_reported_pb_ratio": 2.87,
+  "statements_retrieved_at": "2026-12-31T21:46:07.361818",
   "retained_fields": []
 }

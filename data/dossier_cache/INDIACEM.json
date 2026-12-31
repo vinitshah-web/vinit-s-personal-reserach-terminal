@@ -5,15 +5,15 @@
   "industry": "Building Materials",
   "business_summary": "The India Cements Limited manufactures and sells cement and cement-related products in India. The company offers grey and white cement, ready mix concrete, and clinkers. It also engages in the generation of power from windmills and thermal power plants; and provision of freight services, including ship hiring and chartering services. The company was incorporated in 1946 and is based in Chennai, India. The India Cements Limited operates as a subsidiary of UltraTech Cement Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 7439.11,
-  "pe_ratio": 60.77,
+  "market_cap_cr": 7477.85,
+  "pe_ratio": 61.09,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 328.09,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 30.9897,
   "fifty_two_week_high": 485.8,
-  "fifty_two_week_low": 239.0,
+  "fifty_two_week_low": 234.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:01:46.158526",
-  "provider_reported_pb_ratio": 0.73,
-  "statements_retrieved_at": "2026-12-31T00:01:46.158526",
+  "retrieval_time": "2026-12-31T21:31:24.889869",
+  "provider_reported_pb_ratio": 0.74,
+  "statements_retrieved_at": "2026-12-31T21:31:24.889869",
   "retained_fields": []
 }

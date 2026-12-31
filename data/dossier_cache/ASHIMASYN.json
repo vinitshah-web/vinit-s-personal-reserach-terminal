@@ -5,7 +5,7 @@
   "industry": "Real Estate - Development",
   "business_summary": "Ashima Limited engages in real estate business in India. It operates through Real Estate and Investment segments. The company provides portfolio management services, as well as develops residential and commercial properties. Ashima Limited was incorporated in 1982 and is based in Ahmedabad, India. Ashima Limited is a subsidiary of Navchintan Trust.",
   "business_summary_reason": null,
-  "market_cap_cr": 213.51,
+  "market_cap_cr": 206.8,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 19.166,
   "fifty_two_week_high": 20.5,
-  "fifty_two_week_low": 11.02,
+  "fifty_two_week_low": 10.61,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:40:58.330910",
-  "provider_reported_pb_ratio": 0.83,
-  "statements_retrieved_at": "2026-12-30T23:40:58.330910",
+  "retrieval_time": "2026-12-31T21:09:18.674265",
+  "provider_reported_pb_ratio": 0.8,
+  "statements_retrieved_at": "2026-12-31T21:09:18.674265",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Oriental Trimex Limited engages in importing and processing of natural stones in India. The company offers marble, granite, quartzite, travertine, quartz, tiles, onyx, and marble artifact products. It sells its products to developers, contractors, hotels, and institutional buyers. The company was incorporated in 1996 and is based in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 27.27,
-  "pe_ratio": 7.0,
+  "market_cap_cr": 26.61,
+  "pe_ratio": 6.83,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 18.13,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 7.3507,
   "fifty_two_week_high": 8.35,
-  "fifty_two_week_low": 3.55,
+  "fifty_two_week_low": 3.4,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:17:37.475762",
+  "retrieval_time": "2026-12-31T21:48:14.948886",
   "provider_reported_pb_ratio": 0.2,
-  "statements_retrieved_at": "2026-12-31T00:17:37.475762",
+  "statements_retrieved_at": "2026-12-31T21:48:14.948886",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Farm Products",
   "business_summary": "Sharat Industries Limited engages in shrimp aquaculture activities in India. The company offers raw and cooked white shrimps, cultured marine worms, and vannamei seedlings. It is also involved in the manufacture and sale of shrimp feeds under the VANNASTAR and AQUAASTAR brand names; and frozen shrimp under the Sharat Star brand name. The company also exports its products. In addition, its customers include retailers, importers, and food service partners. Sharat Industries Limited was incorporated in 1990 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 566.37,
-  "pe_ratio": 30.15,
+  "market_cap_cr": 563.67,
+  "pe_ratio": 30.01,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 42.86,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:27:43.517802",
-  "provider_reported_pb_ratio": 3.37,
-  "statements_retrieved_at": "2026-12-31T00:27:43.517802",
+  "retrieval_time": "2026-12-31T21:58:47.292047",
+  "provider_reported_pb_ratio": 3.35,
+  "statements_retrieved_at": "2026-12-31T21:58:47.292047",
   "retained_fields": []
 }

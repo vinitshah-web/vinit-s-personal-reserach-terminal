@@ -5,8 +5,8 @@
   "industry": "Textile Manufacturing",
   "business_summary": "VTM Limited manufactures and sells textile products in India. It offers fabrics, such as drills, twills, sateens, piques, jacquards, dobbies, plain weaves, structured fabrics, specialty woven fabrics; home textiles, including bed sheets, bed linen, duvet covers, comforters, blankets, pillow covers, cushions, hospitality linen, spa linen, table linen, bath linen, and window furnishings; sustainable and specialty fibres, comprising cotton, organic cotton, linen, bamboo, TENCEL, lyocell, modal, polyester blends, and CVC blends. The company also exports its products. The company was incorporated in 1946 and is based in Virudhunagar, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 396.24,
-  "pe_ratio": 43.3,
+  "market_cap_cr": 388.4,
+  "pe_ratio": 43.39,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 31.71,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:38:53.135067",
-  "provider_reported_pb_ratio": 1.24,
-  "statements_retrieved_at": "2026-12-31T00:38:53.135067",
+  "retrieval_time": "2026-12-31T22:10:34.505731",
+  "provider_reported_pb_ratio": 1.22,
+  "statements_retrieved_at": "2026-12-31T22:10:34.505731",
   "retained_fields": []
 }

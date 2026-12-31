@@ -5,15 +5,15 @@
   "industry": "Agricultural Inputs",
   "business_summary": "PI Industries Limited, together with its subsidiaries, manufactures and distributes of agricultural chemicals in India, rest of Asia, North America, Europe, and internationally. It operates through Agro Chemicals and Pharma segments. The company offers agrochemicals, including insecticides, fungicides, herbicides, and biologicals; crop solutions for soybeans, chili, sugarcane, rice, wheat, cotton, and corn, as well as horticulture products; and plant nutrients and specialty chemicals. It also provides custom synthesis and manufacturing services to other companies; and pharmaceuticals, medicinal chemical, and botanical products. The company sells its products to farmers, distributors, retailers, and sellers. It also exports its products. PI Industries Limited was incorporated in 1946 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 18963.27,
-  "pe_ratio": 21.6,
+  "market_cap_cr": 19113.46,
+  "pe_ratio": 21.77,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 754.76,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 15.1706,
   "fifty_two_week_high": 3400.0,
-  "fifty_two_week_low": 1236.2,
+  "fifty_two_week_low": 1229.3,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:19:18.764818",
-  "provider_reported_pb_ratio": 1.66,
-  "statements_retrieved_at": "2026-12-31T00:19:18.764818",
+  "retrieval_time": "2026-12-31T21:50:01.550957",
+  "provider_reported_pb_ratio": 1.67,
+  "statements_retrieved_at": "2026-12-31T21:50:01.550957",
   "retained_fields": []
 }

@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Capacit'e Infraprojects Limited, together with its subsidiaries, engages in the engineering, procurement, and construction business in India. The company offers design, build, and contracting services for high-rise and super high-rise structures, retail and commercial complexes, institutional buildings, office spaces, gated communities, hospitals, malls, factories, hotels, data centers, industrial facilities, mass housing, and multi-level car parks. Capacit'e Infraprojects Limited was incorporated in 2012 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1200.7,
-  "pe_ratio": 6.62,
+  "market_cap_cr": 1204.42,
+  "pe_ratio": 6.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 235.17,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 8.4604,
   "fifty_two_week_high": 287.0,
-  "fifty_two_week_low": 140.93,
+  "fifty_two_week_low": 138.51,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:46:02.256266",
-  "provider_reported_pb_ratio": 0.6,
-  "statements_retrieved_at": "2026-12-30T23:46:02.256266",
+  "retrieval_time": "2026-12-31T21:14:43.253836",
+  "provider_reported_pb_ratio": 0.61,
+  "statements_retrieved_at": "2026-12-31T21:14:43.253836",
   "retained_fields": []
 }

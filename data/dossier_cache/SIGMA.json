@@ -5,15 +5,15 @@
   "industry": "Information Technology Services",
   "business_summary": "Sigma Solve Limited, together with its subsidiary, Sigma Solve Inc., engages in the enterprise software development business worldwide. The company offers IT and turnkey consultancy services to customers in their business domain. It also provides web and e-commerce development, mobile app and real-time application development, cloud solutions, business intelligence analytics, CRM development, digital marketing, UI and UX design, automation testing, and quality assurance services. Sigma Solve Limited was incorporated in 2010 and is based in Ahmedabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 371.22,
-  "pe_ratio": 11.8,
+  "market_cap_cr": 369.68,
+  "pe_ratio": 11.91,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 8.92,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 10.2775,
   "fifty_two_week_high": 64.2,
-  "fifty_two_week_low": 35.0,
+  "fifty_two_week_low": 34.5,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:28:37.220073",
-  "provider_reported_pb_ratio": 4.05,
-  "statements_retrieved_at": "2026-12-31T00:28:37.220073",
+  "retrieval_time": "2026-12-31T21:59:42.131906",
+  "provider_reported_pb_ratio": 4.03,
+  "statements_retrieved_at": "2026-12-31T21:59:42.131906",
   "retained_fields": []
 }

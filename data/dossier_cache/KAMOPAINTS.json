@@ -5,7 +5,7 @@
   "industry": "Steel",
   "business_summary": "Kamdhenu Ventures Limited manufactures and supplies paint products in India. The company provides dual paints series, designer finishes, exterior emulsion range, interior emulsion range, acrylic washable distemper, textured paints, premium enamel paint, wood coating products, and water-proofing solutions. It offers its products through dealers, distributors, and painters. Kamdhenu Ventures Limited was founded in 2008 and is based in Gurugram, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 128.31,
+  "market_cap_cr": 128.66,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 34.4,
   "fifty_two_week_high": 7.95,
-  "fifty_two_week_low": 3.6,
+  "fifty_two_week_low": 3.32,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:05:24.568767",
+  "retrieval_time": "2026-12-31T21:35:19.609250",
   "provider_reported_pb_ratio": 0.71,
-  "statements_retrieved_at": "2026-12-31T00:05:24.568767",
+  "statements_retrieved_at": "2026-12-31T21:35:19.609250",
   "retained_fields": []
 }

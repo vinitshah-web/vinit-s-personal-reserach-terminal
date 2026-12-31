@@ -5,7 +5,7 @@
   "industry": "Insurance - Diversified",
   "business_summary": "The New India Assurance Company Limited, together with its subsidiaries, engages in the general insurance industry in India and internationally. The company offers motor, health, travel, rural, credit, engineering, aviation, personal accident, liability, marine hull, fire, marine cargo, and miscellaneous insurances, as well as rural micro products, such as cattle, sheep, goat, pig, and agriculture pumpset Sukshma Bima policies. It also provides reinsurance, bancassurance, state insurance plan, and parametric insurances. The New India Assurance Company Limited was incorporated in 1919 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 21333.36,
+  "market_cap_cr": 21784.91,
   "pe_ratio": 33.09,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,10 +93,10 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:15:33.895565",
-  "provider_reported_pb_ratio": 0.51,
-  "statements_retrieved_at": "2026-12-31T00:15:33.895565",
-  "previous_retrieval_time": "2026-12-29T22:13:45.046280",
+  "retrieval_time": "2026-12-31T21:46:03.159214",
+  "provider_reported_pb_ratio": 0.52,
+  "statements_retrieved_at": "2026-12-31T21:46:03.159214",
+  "previous_retrieval_time": "2026-12-31T00:15:33.895565",
   "retained_fields": [
     "pe_ratio",
     "previous_retrieval_time"

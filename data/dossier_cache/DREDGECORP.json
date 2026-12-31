@@ -5,8 +5,8 @@
   "industry": "Engineering & Construction",
   "business_summary": "Dredging Corporation of India Limited provides dredging services to various ports, the Indian navy, fishing harbors, and other maritime organizations in India. The company offers capital dredging, maintenance dredging, beach nourishment, land reclamation, inland/shallow water dredging, project management consultancy, hydrographic and survey services, and marine construction services. It operates through a fleet of 10 trailer suction hopper dredgers, one cutter suction dredger, one backhoe dredger, and one inland cutter suction dredger, as well as other ancillary crafts. Dredging Corporation of India Limited was incorporated in 1976 and is headquartered in Visakhapatnam, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1932.14,
-  "pe_ratio": 21.27,
+  "market_cap_cr": 1916.88,
+  "pe_ratio": 21.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 445.95,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:51:01.381982",
-  "provider_reported_pb_ratio": 1.55,
-  "statements_retrieved_at": "2026-12-30T23:51:01.381982",
+  "retrieval_time": "2026-12-31T21:19:58.727571",
+  "provider_reported_pb_ratio": 1.54,
+  "statements_retrieved_at": "2026-12-31T21:19:58.727571",
   "retained_fields": []
 }

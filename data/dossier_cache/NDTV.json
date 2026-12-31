@@ -5,7 +5,7 @@
   "industry": "Broadcasting",
   "business_summary": "New Delhi Television Limited, together with its subsidiaries, operates as a news television and digital journalism company in India, the United States, Europe, and internationally. Its channels include NDTV 24X7, an English news channel; NDTV India, a Hindi news channel; NDTV Profit, a business news channel; NDTV World, a digital platform for global news; and regional channels, including NDTV Madhya Pradesh and Chhattisgarh, NDTV Rajasthan, and NDTV Marathi. The company was incorporated in 1988 and is based in Noida, India. New Delhi Television Limited operates as a subsidiary of RRPR Holding Private Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 623.92,
+  "market_cap_cr": 630.35,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 11.2825,
   "fifty_two_week_high": 102.0,
-  "fifty_two_week_low": 55.1,
+  "fifty_two_week_low": 54.2,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:14:58.652724",
-  "provider_reported_pb_ratio": -40.72,
-  "statements_retrieved_at": "2026-12-31T00:14:58.652724",
+  "retrieval_time": "2026-12-31T21:45:25.543211",
+  "provider_reported_pb_ratio": -41.14,
+  "statements_retrieved_at": "2026-12-31T21:45:25.543211",
   "retained_fields": []
 }

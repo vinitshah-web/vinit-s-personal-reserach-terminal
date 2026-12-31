@@ -5,15 +5,15 @@
   "industry": "Information Technology Services",
   "business_summary": "Magellanic Cloud Limited provides IT solutions in India. It operates through IT-Surveillance, IT/ITES Services, and Drone segments. The company offers artificial intelligence, cloud computing, data engineering, platform development, and digital transformation. It also provides product engineering, product development, quality assurance, DevOps, data analytics, multi-cloud and DevOps automation, process automation, drone solutions, e-security and surveillance, enterprise security, and human capital solutions. The company was formerly known as South India Projects Limited. Magellanic Cloud Limited was incorporated in 1981 and is based in Hyderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 1155.75,
-  "pe_ratio": 10.55,
+  "market_cap_cr": 924.84,
+  "pe_ratio": 8.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 12.54,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 58.9067,
   "fifty_two_week_high": 34.55,
-  "fifty_two_week_low": 19.14,
+  "fifty_two_week_low": 15.7,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:11:13.064863",
-  "provider_reported_pb_ratio": 1.56,
-  "statements_retrieved_at": "2026-12-31T00:11:13.064863",
+  "retrieval_time": "2026-12-31T21:41:23.484365",
+  "provider_reported_pb_ratio": 1.25,
+  "statements_retrieved_at": "2026-12-31T21:41:23.484365",
   "retained_fields": []
 }

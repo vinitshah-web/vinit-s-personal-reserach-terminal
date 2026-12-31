@@ -5,15 +5,15 @@
   "industry": "Auto Manufacturers",
   "business_summary": "Mercury Ev-Tech Limited manufactures and trades electronic vehicles and other related parts in India. It offers electric cars, two-wheelers, commercial vehicles, and industrial fleets. The company was formerly known as Mercury Metals Limited and changed its name to Mercury Ev-Tech Limited in March 2023. Mercury Ev-Tech Limited was incorporated in 1986 and is based in Vadodara, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 528.69,
-  "pe_ratio": 115.96,
+  "market_cap_cr": 563.27,
+  "pe_ratio": 128.91,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 14.78,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 18.9973,
   "fifty_two_week_high": 44.05,
-  "fifty_two_week_low": 27.71,
+  "fifty_two_week_low": 27.56,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:11:33.974641",
-  "provider_reported_pb_ratio": 1.88,
-  "statements_retrieved_at": "2026-12-31T00:11:33.974641",
+  "retrieval_time": "2026-12-31T21:41:45.799762",
+  "provider_reported_pb_ratio": 2.01,
+  "statements_retrieved_at": "2026-12-31T21:41:45.799762",
   "retained_fields": []
 }

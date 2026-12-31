@@ -5,15 +5,15 @@
   "industry": "Engineering & Construction",
   "business_summary": "Hindustan Construction Company Limited provides engineering and construction services in India and internationally. The company constructs roads, highways, expressways, bridges, elevated corridors, railways, metro rails, ports, and marine structures; dams, barrages, tunnels, powerhouses, shafts, and various underground works; and reactors, auxiliary buildings, spent fuel buildings, safety pump houses, and control buildings. It also constructs integrated water supply systems, bulk water transmission and irrigation projects, water treatment and sewage treatment plants, and aqueducts; hydrocarbon, and metals and process plants and factories; and residential and commercial buildings, institutional buildings, and station buildings. In addition, the company provides toll management, real estate development, and information technology consulting services. It serves state and central government departments, ministries, and municipal bodies. Hindustan Construction Company Limited was incorporated in 1926 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3604.39,
-  "pe_ratio": 23.32,
+  "market_cap_cr": 3596.53,
+  "pe_ratio": 23.27,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 8.65,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 261.9468,
   "fifty_two_week_high": 28.5,
-  "fifty_two_week_low": 13.65,
+  "fifty_two_week_low": 13.48,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:58:53.399100",
+  "retrieval_time": "2026-12-31T21:28:17.635520",
   "provider_reported_pb_ratio": 1.59,
-  "statements_retrieved_at": "2026-12-30T23:58:53.399100",
+  "statements_retrieved_at": "2026-12-31T21:28:17.635520",
   "retained_fields": []
 }

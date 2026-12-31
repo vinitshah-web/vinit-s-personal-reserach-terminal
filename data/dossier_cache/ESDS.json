@@ -5,8 +5,8 @@
   "industry": "Information Technology Services",
   "business_summary": "ESDS Software Solution Limited operates as a provider of cloud and data center services, offering integrated solutions across cloud infrastructure, managed services, and software platforms. The company provides cloud infrastructure solutions, including Infrastructure as a Service (IaaS), Software as a Service (SaaS), and managed services. It offers government community cloud (GCC) and enterprise community cloud (ECC) platforms, managed security services, advanced IT assistance, and pay-per-use models. Its digital IT solutions include ERP, CRM, mobile applications, digital twins, IoT integration, SAP HANA services, cloud customer portals, and near-line disaster recovery services. The company operates data centers and supports IT operations for clients. The company serves banking and financial services, government and public sector bodies, healthcare providers, commercial, residential, facility management, retail, and manufacturing enterprises, as well as small to mid-sized businesses. The company was founded in 2005 and is based in Thane, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 11656.82,
-  "pe_ratio": 86.76,
+  "market_cap_cr": 11921.12,
+  "pe_ratio": 88.73,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 110.4,
@@ -63,8 +63,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:53:10.587327",
-  "provider_reported_pb_ratio": 9.11,
-  "statements_retrieved_at": "2026-12-30T23:53:10.587327",
+  "retrieval_time": "2026-12-31T21:22:17.194900",
+  "provider_reported_pb_ratio": 9.32,
+  "statements_retrieved_at": "2026-12-31T21:22:17.194900",
   "retained_fields": []
 }

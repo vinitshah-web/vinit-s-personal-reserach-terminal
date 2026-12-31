@@ -5,7 +5,7 @@
   "industry": "Chemicals",
   "business_summary": "Gem Aromatics Limited manufactures and sells specialty ingredients in India, the United States, China, Brazil, Singapore, and internationally. The company offers mint and mint derivatives, such as peppermint, spearmint, and menthol; clove and clove derivatives, including clove oil, and eugenol and eugenol derivatives; phenol comprising anethole; and other ingredients, such as eucalyptus and eucalyptol, lemongrass, and other products for use in oral care, cosmetics, nutraceuticals, pharmaceuticals, wellness, personal care, and other applications. The company was incorporated in 1997 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 582.76,
+  "market_cap_cr": 575.55,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.2237,
   "fifty_two_week_high": 228.0,
-  "fifty_two_week_low": 110.61,
+  "fifty_two_week_low": 108.2,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:55:21.031915",
-  "provider_reported_pb_ratio": 1.34,
-  "statements_retrieved_at": "2026-12-30T23:55:21.031915",
+  "retrieval_time": "2026-12-31T21:24:36.097959",
+  "provider_reported_pb_ratio": 1.32,
+  "statements_retrieved_at": "2026-12-31T21:24:36.097959",
   "retained_fields": []
 }

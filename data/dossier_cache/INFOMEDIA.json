@@ -5,7 +5,7 @@
   "industry": "Shell Companies",
   "business_summary": "Infomedia Press Limited does not have significant operations. Previously, it was involved in the printing business. The company was formerly known as Infomedia 18 Limited and changed its name to Infomedia Press Limited in July 2012. The company was incorporated in 1955 and is based in Mumbai, India.Infomedia Press Limited is a subsidiary of Network18 Media & Investments Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 24.6,
+  "market_cap_cr": 21.63,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 5.0194,
   "fifty_two_week_high": 7.09,
-  "fifty_two_week_low": 4.5,
+  "fifty_two_week_low": 3.92,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:02:24.320407",
-  "provider_reported_pb_ratio": -0.39,
-  "statements_retrieved_at": "2026-12-31T00:02:24.320407",
+  "retrieval_time": "2026-12-31T21:32:07.243960",
+  "provider_reported_pb_ratio": -0.34,
+  "statements_retrieved_at": "2026-12-31T21:32:07.243960",
   "retained_fields": []
 }

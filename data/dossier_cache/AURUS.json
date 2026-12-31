@@ -5,8 +5,8 @@
   "industry": "Luxury Goods",
   "business_summary": "Aurus Gem Corporation Limited trades cut and polished diamonds, and diamond-studded jewellery in India and internationally. It sells its products through wholesale channels. The company was formerly known as Lypsa Gems & Jewellery Limited and changed its name to Aurus Gem Corporation Limited in May 2026. Aurus Gem Corporation Limited was incorporated in 1995 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 11.76,
-  "pe_ratio": 6.48,
+  "market_cap_cr": 11.44,
+  "pe_ratio": 6.36,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 6.67,
@@ -93,13 +93,11 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-30T23:41:43.486148",
-  "provider_reported_pb_ratio": 0.59,
-  "statements_retrieved_at": "2026-12-30T23:41:43.486148",
-  "previous_retrieval_time": "2026-12-29T21:39:50.478724",
+  "retrieval_time": "2026-12-31T21:10:07.755967",
+  "provider_reported_pb_ratio": 0.58,
+  "statements_retrieved_at": "2026-12-31T21:10:07.755967",
+  "previous_retrieval_time": "2026-12-30T23:41:43.486148",
   "retained_fields": [
-    "market_cap_cr",
-    "shares_outstanding_cr",
     "previous_retrieval_time"
   ]
 }

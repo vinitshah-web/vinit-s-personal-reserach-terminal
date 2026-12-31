@@ -5,8 +5,8 @@
   "industry": "Building Products & Equipment",
   "business_summary": "Orient Bell Limited manufactures, trades in, and sells ceramic, wall, and floor tiles in India and internationally. The company also offers bathroom, kitchen, room, marble, vitrified, flexi, and subway tiles. It sells its products through channel partners. The company was incorporated in 1977 and is headquartered in New Delhi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 449.15,
-  "pe_ratio": 14.87,
+  "market_cap_cr": 472.53,
+  "pe_ratio": 15.64,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 236.87,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T00:17:38.516780",
-  "provider_reported_pb_ratio": 1.29,
-  "statements_retrieved_at": "2026-12-31T00:17:38.516780",
+  "retrieval_time": "2026-12-31T21:48:16.175047",
+  "provider_reported_pb_ratio": 1.35,
+  "statements_retrieved_at": "2026-12-31T21:48:16.175047",
   "retained_fields": []
 }
