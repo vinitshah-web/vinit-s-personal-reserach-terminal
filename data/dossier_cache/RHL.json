@@ -5,8 +5,8 @@
   "industry": "Lodging",
   "business_summary": "Robust Hotels Limited engages in the hotel business in India. The company operates Hyatt Regency Chennai hotel. It also provides concierge and spa, electric vehicle charging stations, fitness center, multi-cuisine restaurants, pet-friendly stays, pool and room service, and conference and banquet facilities. The company serves business travelers, global guests and grand events. Robust Hotels Limited was incorporated in 2007 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 274.94,
-  "pe_ratio": 8.68,
+  "market_cap_cr": 270.46,
+  "pe_ratio": 8.54,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 458.26,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:17:53.937964",
-  "provider_reported_pb_ratio": 0.35,
-  "statements_retrieved_at": "2026-12-31T23:17:53.937964",
+  "retrieval_time": "2027-01-01T22:20:13.731066",
+  "provider_reported_pb_ratio": 0.34,
+  "statements_retrieved_at": "2027-01-01T22:20:13.731066",
   "retained_fields": []
 }

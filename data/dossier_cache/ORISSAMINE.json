@@ -5,8 +5,8 @@
   "industry": "Steel",
   "business_summary": "The Orissa Minerals Development Company Limited mines and markets iron ore and manganese ore in India. It produces and sells sponge iron. The company was incorporated in 1918 and is headquartered in Bhubaneswar, India. The Orissa Minerals Development Company Limited is a subsidiary of Eastern Investments Limited.",
   "business_summary_reason": null,
-  "market_cap_cr": 1866.42,
-  "pe_ratio": 560.49,
+  "market_cap_cr": 1842.3,
+  "pe_ratio": 554.24,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": -91.08,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:10:51.166647",
-  "provider_reported_pb_ratio": -34.15,
-  "statements_retrieved_at": "2026-12-31T23:10:51.166647",
+  "retrieval_time": "2027-01-01T22:14:20.399306",
+  "provider_reported_pb_ratio": -33.71,
+  "statements_retrieved_at": "2027-01-01T22:14:20.399306",
   "retained_fields": []
 }

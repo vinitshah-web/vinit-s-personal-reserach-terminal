@@ -5,8 +5,8 @@
   "industry": "Packaged Foods",
   "business_summary": "Krishival Foods Limited engages in the processing, selling, and trading of dry fruits and nuts. The company offers cashews, almonds, dry figs, peanuts, raisins, and pistachios, as well as related dry fruit products. It also sells its products through online. The company was formerly known as Empyrean Cashews Limited and changed its name to Krishival Foods Limited in May 2023. Krishival Foods Limited was founded in 1989 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 866.24,
-  "pe_ratio": 34.38,
+  "market_cap_cr": 884.18,
+  "pe_ratio": 35.1,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 106.19,
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T22:57:01.142975",
-  "provider_reported_pb_ratio": 3.18,
-  "statements_retrieved_at": "2026-12-31T22:57:01.142975",
+  "retrieval_time": "2027-01-01T22:02:50.450245",
+  "provider_reported_pb_ratio": 3.25,
+  "statements_retrieved_at": "2027-01-01T22:02:50.450245",
   "retained_fields": []
 }

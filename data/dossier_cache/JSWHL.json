@@ -5,14 +5,14 @@
   "industry": "Asset Management",
   "business_summary": "JSW Holdings Limited engages in investing and financing activities in India. The company grants loans; and provides securities, as well as invests in securities. JSW Holdings Limited was incorporated in 2001 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 14053.74,
-  "pe_ratio": 69.89,
+  "market_cap_cr": 13630.87,
+  "pe_ratio": 67.79,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 32250.97,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.1099,
-  "fifty_two_week_high": 20540.0,
+  "fifty_two_week_high": 20080.0,
   "fifty_two_week_low": 10237.0,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T22:54:01.227272",
-  "provider_reported_pb_ratio": 0.39,
-  "statements_retrieved_at": "2026-12-31T22:54:01.227272",
+  "retrieval_time": "2027-01-01T22:00:17.432480",
+  "provider_reported_pb_ratio": 0.38,
+  "statements_retrieved_at": "2027-01-01T22:00:17.432480",
   "retained_fields": []
 }

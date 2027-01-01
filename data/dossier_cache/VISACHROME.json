@@ -5,7 +5,7 @@
   "industry": "Steel",
   "business_summary": "VISA Chrome Limited manufactures and sells ferro alloys in India. The company offers high carbon ferro chrome products. Its products are used in stainless steel and special steel manufacturing applications. The company was formerly known as VISA Steel Limited and changed its name to VISA Chrome Limited in April 2026. VISA Chrome Limited was incorporated in 1996 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 421.19,
+  "market_cap_cr": 415.65,
   "pe_ratio": 0.34,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:38:06.107066",
-  "provider_reported_pb_ratio": -3.77,
-  "statements_retrieved_at": "2026-12-31T23:38:06.107066",
+  "retrieval_time": "2027-01-01T22:36:21.201598",
+  "provider_reported_pb_ratio": -3.72,
+  "statements_retrieved_at": "2027-01-01T22:36:21.201598",
   "retained_fields": []
 }

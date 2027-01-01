@@ -6,7 +6,7 @@
   "business_summary": "Amal Ltd manufactures and markets bulk chemicals in India. It offers oleum, sulphuric acid, Sulphur dioxide, and Sulphur trioxide for use in dyestuff, fertilizer, personal care, petrochemical, pharmaceutical, and textile industries. The company was formerly known as Amal Products Limited and changed its name to Amal Ltd in September 2003. Amal Ltd was incorporated in 1974 and is based in Mumbai, India.",
   "business_summary_reason": null,
   "market_cap_cr": null,
-  "pe_ratio": 25.54,
+  "pe_ratio": 26.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 114.31,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T22:20:32.932865",
-  "provider_reported_pb_ratio": 5.39,
-  "statements_retrieved_at": "2026-12-31T22:20:32.932865",
+  "retrieval_time": "2027-01-01T21:32:20.722455",
+  "provider_reported_pb_ratio": 5.58,
+  "statements_retrieved_at": "2027-01-01T21:32:20.722455",
   "retained_fields": []
 }

@@ -5,8 +5,8 @@
   "industry": "Asset Management",
   "business_summary": "SIL Investments Limited, a non-banking financial company, engages in the business of investment and lending activities in India. It invests in the shares, securities, debts, etc. The company was formerly known as Sutlej Industries Limited and changed its name to SIL Investments Limited in March 2007. SIL Investments Limited was incorporated in 1934 and is based in Bhawanimandi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 438.19,
-  "pe_ratio": 7.36,
+  "market_cap_cr": 441.37,
+  "pe_ratio": 7.44,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 2540.75,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:24:56.799749",
+  "retrieval_time": "2027-01-01T22:26:09.866900",
   "provider_reported_pb_ratio": 0.16,
-  "statements_retrieved_at": "2026-12-31T23:24:56.799749",
+  "statements_retrieved_at": "2027-01-01T22:26:09.866900",
   "retained_fields": []
 }

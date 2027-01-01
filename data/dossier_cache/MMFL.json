@@ -5,15 +5,15 @@
   "industry": "Metal Fabrication",
   "business_summary": "M M Forgings Limited, together with its subsidiaries, manufactures and sells steel forgings in India. It offers sprocket, flange housing, connecting rod, connecting rod integral, rail forging, hub, knuckle, front axle beam, universal joint cross, steering and pivot arm, planetary wheel carrier, upper arm shaft, shifter fork, and rear axle spindle. The company also provides yoke shaft, double yoke, crankshaft, link, yoke, fit yoke, lever, and high pressure valves, such as body and bonnet. Its products are used for passenger cars, commercial vehicles, off highway vehicles, value/oilfield, agriculture, and engineering components. The company offers its products to commercial vehicle, passenger vehicle, tractor OEs, and others customers. It exports its products. The company was formerly known as The Madras Motors Ltd and changed its name to M M Forgings Limited in 1993. M M Forgings Limited was founded in 1945 and is based in Chennai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 3391.78,
-  "pe_ratio": 16.4,
+  "market_cap_cr": 3408.92,
+  "pe_ratio": 17.4,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 230.01,
-  "dividend_yield_pct": 0.5869,
+  "dividend_yield_pct": 0.5694,
   "shares_outstanding_cr": 4.8282,
   "fifty_two_week_high": 750.0,
-  "fifty_two_week_low": 356.35,
+  "fifty_two_week_low": 359.4,
   "financial_statements": [
     {
       "period": "FY26 (2026)",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:03:42.192889",
-  "provider_reported_pb_ratio": 3.05,
-  "statements_retrieved_at": "2026-12-31T23:03:42.192889",
+  "retrieval_time": "2027-01-01T22:08:24.034601",
+  "provider_reported_pb_ratio": 3.07,
+  "statements_retrieved_at": "2027-01-01T22:08:24.034601",
   "retained_fields": []
 }

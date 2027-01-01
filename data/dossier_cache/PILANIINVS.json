@@ -5,14 +5,14 @@
   "industry": "Asset Management",
   "business_summary": "Pilani Investment and Industries Corporation Limited, a non-banking financial company, engages in the investment and financing activities in India. It holds investments in shares and securities, loans and trade accounts receivable, and invests in mutual funds. The company was incorporated in 1948 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4408.75,
-  "pe_ratio": 13.07,
+  "market_cap_cr": 4286.51,
+  "pe_ratio": 12.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 16327.6,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.1072,
-  "fifty_two_week_high": 5225.0,
+  "fifty_two_week_high": 5204.5,
   "fifty_two_week_low": 3672.1,
   "financial_statements": [
     {
@@ -78,8 +78,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:12:46.998869",
+  "retrieval_time": "2027-01-01T22:15:57.749039",
   "provider_reported_pb_ratio": 0.24,
-  "statements_retrieved_at": "2026-12-31T23:12:46.998869",
+  "statements_retrieved_at": "2027-01-01T22:15:57.749039",
   "retained_fields": []
 }

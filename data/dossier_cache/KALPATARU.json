@@ -5,8 +5,8 @@
   "industry": "Real Estate - Development",
   "business_summary": "Kalpataru Limited, through its subsidiaries, operates as a real estate development company in India. It engages in the real estate development, leasing, renting business; development lifecycle; and residential, comprising premium high-rise developments, integrated townships, and redevelopment projects in the Mumbai metropolitan region and Pune. The company was formerly known as Kalpataru Homes Limited and changed its name to Kalpataru Limited in February 2008. Kalpataru Limited was founded in 1969 and is headquartered in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 4760.82,
-  "pe_ratio": 85.63,
+  "market_cap_cr": 4932.36,
+  "pe_ratio": 88.71,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 195.57,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T22:54:34.993848",
-  "provider_reported_pb_ratio": 1.18,
-  "statements_retrieved_at": "2026-12-31T22:54:34.993848",
+  "retrieval_time": "2027-01-01T22:00:46.993718",
+  "provider_reported_pb_ratio": 1.22,
+  "statements_retrieved_at": "2027-01-01T22:00:46.993718",
   "retained_fields": []
 }

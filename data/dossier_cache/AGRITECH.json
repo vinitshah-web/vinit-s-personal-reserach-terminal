@@ -5,7 +5,7 @@
   "industry": "Farm Products",
   "business_summary": "Agri-Tech (India) Limited engages in horticulture business in India. It primarily cultivates mangoes. The company was incorporated in 1993 and is based in Mumbai, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 47.1,
+  "market_cap_cr": 47.78,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T22:19:10.607084",
+  "retrieval_time": "2027-01-01T21:31:11.118676",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-31T22:19:10.607084",
+  "statements_retrieved_at": "2027-01-01T21:31:11.118676",
   "retained_fields": []
 }

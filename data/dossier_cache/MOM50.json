@@ -17,10 +17,10 @@
   "financial_statements": [],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": false,
-  "retrieval_time": "2026-12-31T23:04:30.420714",
+  "retrieval_time": "2027-01-01T22:09:04.013722",
   "provider_reported_pb_ratio": null,
   "statements_retrieved_at": "2026-11-01T07:08:37.775542",
-  "previous_retrieval_time": "2026-12-31T21:43:16.986740",
+  "previous_retrieval_time": "2026-12-31T23:04:30.420714",
   "retained_fields": [
     "financial_statements",
     "previous_retrieval_time"

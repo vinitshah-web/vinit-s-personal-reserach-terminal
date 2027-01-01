@@ -5,14 +5,14 @@
   "industry": "Shell Companies",
   "business_summary": "Tecil Chemicals and Hydro Power Ltd. does not have significant operations. Previously, it was produced electro-chemical and electro thermal furnace products. The company was incorporated in 1945 and is based in Kochi, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 19.44,
+  "market_cap_cr": 18.47,
   "pe_ratio": null,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": null,
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.8964,
-  "fifty_two_week_high": 20.4,
+  "fifty_two_week_high": 19.54,
   "fifty_two_week_low": 6.9,
   "financial_statements": [
     {
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:31:23.228684",
+  "retrieval_time": "2027-01-01T22:31:33.853529",
   "provider_reported_pb_ratio": null,
-  "statements_retrieved_at": "2026-12-31T23:31:23.228684",
+  "statements_retrieved_at": "2027-01-01T22:31:33.853529",
   "retained_fields": []
 }

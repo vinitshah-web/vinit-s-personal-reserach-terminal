@@ -5,8 +5,8 @@
   "industry": "Software - Application",
   "business_summary": "Orchasp Limited provides computer programming, consultancy, and related services in India. The company provides application development and automation services, cloud enablement, cybersecurity, artificial intelligence, blockchain in healthcare, internet of things, business process services, mobile application, support and managed services, and staffing augmentation services. It also offers transaction processing, data management, integration with third party tools and applications, independent testing and validation, network and surveillance, and IT Support and analytics. It serves health care, telecom, manufacturing, engineering, energy, retail, and railways industries. The company was formerly known as Cybermate Infotek Limited. Orchasp Limited was incorporated in 1994 and is based in Secunderabad, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 48.5,
-  "pe_ratio": 46.67,
+  "market_cap_cr": 50.92,
+  "pe_ratio": 49.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 4.18,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:10:29.132527",
-  "provider_reported_pb_ratio": 0.34,
-  "statements_retrieved_at": "2026-12-31T23:10:29.132527",
+  "retrieval_time": "2027-01-01T22:14:02.508576",
+  "provider_reported_pb_ratio": 0.35,
+  "statements_retrieved_at": "2027-01-01T22:14:02.508576",
   "retained_fields": []
 }

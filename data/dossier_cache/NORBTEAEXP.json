@@ -5,8 +5,8 @@
   "industry": "Farm Products",
   "business_summary": "Norben Tea & Exports Limited engages in the growing, manufacturing, and marketing of tea in India. It offers flavor teas, green teas, and teabags. The company was incorporated in 1990 and is based in Kolkata, India.",
   "business_summary_reason": null,
-  "market_cap_cr": 85.96,
-  "pe_ratio": 230.42,
+  "market_cap_cr": 85.43,
+  "pe_ratio": 229.0,
   "pb_ratio": null,
   "pb_ratio_reason": "P/B unavailable because the source does not provide both a price date and a dated balance-sheet equity input.",
   "book_value": 12.81,
@@ -93,8 +93,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:08:59.158438",
-  "provider_reported_pb_ratio": 4.32,
-  "statements_retrieved_at": "2026-12-31T23:08:59.158438",
+  "retrieval_time": "2027-01-01T22:12:46.766891",
+  "provider_reported_pb_ratio": 4.29,
+  "statements_retrieved_at": "2027-01-01T22:12:46.766891",
   "retained_fields": []
 }

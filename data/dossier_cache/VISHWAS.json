@@ -13,7 +13,7 @@
   "dividend_yield_pct": 0.0,
   "shares_outstanding_cr": 1.0,
   "fifty_two_week_high": 57.7,
-  "fifty_two_week_low": 30.4,
+  "fifty_two_week_low": 28.9,
   "financial_statements": [
     {
       "period": "FY23 (2023)",
@@ -48,8 +48,8 @@
   ],
   "source": "Yahoo Finance (secondary aggregator)",
   "has_statements": true,
-  "retrieval_time": "2026-12-31T23:38:19.736704",
+  "retrieval_time": "2027-01-01T22:36:30.000274",
   "provider_reported_pb_ratio": 1.57,
-  "statements_retrieved_at": "2026-12-31T23:38:19.736704",
+  "statements_retrieved_at": "2027-01-01T22:36:30.000274",
   "retained_fields": []
 }
